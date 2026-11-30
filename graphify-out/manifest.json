@@ -1,0 +1,26 @@
+{
+  "CLAUDE.md": {
+    "mtime": 1796037441.339097,
+    "seen": 1796037442.591365,
+    "ast_hash": "4341f9e05c46ec930db621fe06b0cebb",
+    "semantic_hash": ""
+  },
+  "memory/README.md": {
+    "mtime": 1796037441.334458,
+    "seen": 1796037442.591372,
+    "ast_hash": "efbbcb3cc6d86ca316db48ceb1dfd8a8",
+    "semantic_hash": ""
+  },
+  "memory/facts.md": {
+    "mtime": 1796037441.337498,
+    "seen": 1796037442.591376,
+    "ast_hash": "5aad1c90e8a63bc14a19e7465cb2f9b6",
+    "semantic_hash": ""
+  },
+  "memory/log.md": {
+    "mtime": 1796037441.339097,
+    "seen": 1796037442.5913782,
+    "ast_hash": "b25f733a08fd7aa0292290160e75abe9",
+    "semantic_hash": ""
+  }
+}

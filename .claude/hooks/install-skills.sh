@@ -11,3 +11,5 @@ get kaomei/stickman-video-director skills/directing-stickman-videos directing-st
 get krishnagoswami52/stickman-skill skills/stickman stickman
 get mromidev/claude-animated-shorts . cartoon-3d-short
 rm -rf "$T"
+# Graphify CLI
+command -v graphify >/dev/null || { uv tool install -q graphifyy 2>/dev/null || pip install -q graphifyy; }
