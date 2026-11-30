@@ -12,6 +12,8 @@
 - ฟอนต์ไทย: Sarabun, Kanit, Prompt ใน ~/.local/share/fonts
 - สกิล unslop-ui (แก้ UI ให้ไม่ดู AI) และ unslop-writing (แก้สำนวนเขียนให้ไม่ดู AI)
 
+- Openverse SFX: `python3 tools/openverse_sfx.py search "<english>" --max-sec 3 --license cc0,by` แล้ว `get <id> --out <dir>/sfx --name x` (เขียน CREDITS.md ให้เอง) สกิล `openverse-sfx` อยู่ใน repo ไม่ต้องใช้คีย์ แต่โดน rate limit ง่าย (สคริปต์รอแล้วลองใหม่ให้)
+
 ## Network gotchas
 - edge-tts ใช้ไม่ได้ (speech.platform.bing.com ถูก proxy บล็อก)
 - github.com/raw ถูกบล็อก 403 → ใช้ cdn.jsdelivr.net/gh/... แทน
