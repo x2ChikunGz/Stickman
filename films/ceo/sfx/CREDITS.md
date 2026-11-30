@@ -1,0 +1,3 @@
+- `applause.mp3`: "Applause 2.WAV" by Sandermotions (freesound), CC0 1.0 — https://freesound.org/people/Sandermotions/sounds/277021
+- `thump.mp3`: "Thump.mp3" by mpuffenbarger (freesound), CC0 1.0 — https://freesound.org/people/mpuffenbarger/sounds/683031
+- `typing.mp3`: "typing on a laptop keyboard" by supersnd (freesound), CC0 1.0 — https://freesound.org/people/supersnd/sounds/215744
