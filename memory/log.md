@@ -1,5 +1,12 @@
 # Work log
 
+## 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด)
+- รีเสิร์จ YouTube ผ่าน agent-reach: คลิปไวรัลแนวนี้ (2.3M/457K วิว) ใช้โครง flash-forward hook → ย้อนเวลา → ลำบาก 3 จังหวะ → จุดต่ำสุดเงียบ → ประกาย → มอนทาจเร่ง → ไคลแมกซ์ → ตอนจบสะท้อนฉากแรก
+- ทำด้วยสกิล stickman (2D, 1920x1080) ไฟล์: films/ceo/film.js, audio_mix.py (ดนตรีโค้ดเปลี่ยนอารมณ์ตามช่วง), sfx/ (Openverse CC0: typing, applause, thump)
+- ผล: films/ceo/no-shortcut.mp4, -17.1 LUFS, audit เหลือแค่ pop ที่ตั้งใจ (แฟลช/สาดน้ำ/สลับวันคืน)
+- บทเรียน: build.py --out ต้องใช้ path แบบ absolute; กล้องตามคนเดินเร็ว >~350px/s ทำให้ฉากหลังกระตุก
+- ค้าง: ผู้ใช้ยังไม่ได้ฟีดแบ็ก, ยังไม่มีเวอร์ชันแนวตั้ง 9:16
+
 ## 2026-11-30 — Openverse SFX
 - สร้าง tools/openverse_sfx.py (search/get + CREDITS.md อัตโนมัติ, retry เมื่อ 429) และสกิล .claude/skills/openverse-sfx
 - ทดสอบ: ค้น "cartoon pop" ได้ 53 ผล ดาวน์โหลด CC0 สำเร็จ

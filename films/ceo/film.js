@@ -36,7 +36,7 @@ function tower(x,lit){x.fillStyle='#2A1E4E';x.fillRect(1160,-760,340,1420);x.fil
 
 // ---------- walks ----------
 const w2=makeWalk({pts:[[120,GY],[1000,GY]],t0:7.0,t1:9.35,steps:6,s:.66});
-const w5=makeWalk({pts:[[-150,GY],[1650,GY]],t0:22.0,t1:25.2,steps:9,s:.66});
+const w5=makeWalk({pts:[[150,GY],[1250,GY]],t0:22.0,t1:25.2,steps:7,s:.66});
 const w6=makeWalk({pts:[[330,985],[930,985]],t0:25.05,t1:26.9,steps:5,s:.82});
 
 // rejection letters slam in at these times

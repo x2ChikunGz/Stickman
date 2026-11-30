@@ -12,21 +12,123 @@
     "semantic_hash": ""
   },
   "memory/facts.md": {
-    "mtime": 1796045831.5205593,
-    "seen": 1796045834.1116514,
-    "ast_hash": "8355bd99fc7108dd7d74a0f138b558fe",
+    "mtime": 1796059073.7398298,
+    "seen": 1796059078.9973974,
+    "ast_hash": "21350c81b4db3f47f78c944133b9cee7",
     "semantic_hash": ""
   },
   "memory/log.md": {
-    "mtime": 1796045831.520939,
-    "seen": 1796045834.1116536,
-    "ast_hash": "5a4773591ac7d0db29f9c2f3d2473398",
+    "mtime": 1796059073.7378647,
+    "seen": 1796059078.9973996,
+    "ast_hash": "d1fd0c4582ccc9d5f332fd3df9aa8b59",
     "semantic_hash": ""
   },
   "tools/openverse_sfx.py": {
     "mtime": 1796045820.072875,
     "seen": 1796045834.1116328,
     "ast_hash": "7561c3e30b4aae486665e6287e47371f",
+    "semantic_hash": ""
+  },
+  "films/ceo/audio_mix.py": {
+    "mtime": 1796058753.7367272,
+    "seen": 1796059078.9973576,
+    "ast_hash": "ab81910f49133a3dca1067060f0590fd",
+    "semantic_hash": ""
+  },
+  "films/ceo/chars.js": {
+    "mtime": 1796025235.0000124,
+    "seen": 1796059078.9973662,
+    "ast_hash": "0132879728826b2c3f92de8b5b6aefc2",
+    "semantic_hash": ""
+  },
+  "films/ceo/core.js": {
+    "mtime": 1796025235.000027,
+    "seen": 1796059078.997369,
+    "ast_hash": "75a10212a3608b35e9163bbdcce21ef5",
+    "semantic_hash": ""
+  },
+  "films/ceo/film.js": {
+    "mtime": 1796058987.1106513,
+    "seen": 1796059078.9973707,
+    "ast_hash": "12dbb19d66aeaae8ee1f5651f048ea86",
+    "semantic_hash": ""
+  },
+  "films/ceo/motion.js": {
+    "mtime": 1796025235.000045,
+    "seen": 1796059078.9973724,
+    "ast_hash": "c577e281a02eec55bdf2064f1e00b1ae",
+    "semantic_hash": ""
+  },
+  "films/ceo/props.js": {
+    "mtime": 1796025235.0000541,
+    "seen": 1796059078.997374,
+    "ast_hash": "4a965aeafd1859203ed04269d0c94e90",
+    "semantic_hash": ""
+  },
+  "films/ceo/sets/cafe.js": {
+    "mtime": 1796025235.0000792,
+    "seen": 1796059078.9973755,
+    "ast_hash": "0c53183c33c69b3821432c44acb58597",
+    "semantic_hash": ""
+  },
+  "films/ceo/sets/room.js": {
+    "mtime": 1796025235.0000923,
+    "seen": 1796059078.997377,
+    "ast_hash": "1d10d79cc8f07d6c4a2a09e26010421e",
+    "semantic_hash": ""
+  },
+  "films/ceo/sets/street.js": {
+    "mtime": 1796025235.0001042,
+    "seen": 1796059078.9973783,
+    "ast_hash": "bdafb5f80fc1a85e314aeb9df27aed6e",
+    "semantic_hash": ""
+  },
+  "films/ceo/sets/symbolic.js": {
+    "mtime": 1796025235.0001154,
+    "seen": 1796059078.9973798,
+    "ast_hash": "e982254c0676045b8c4c4da611fd7987",
+    "semantic_hash": ""
+  },
+  "films/ceo/index.html": {
+    "mtime": 1796025235.000037,
+    "seen": 1796059078.9973905,
+    "ast_hash": "d38b22ed528789d9e4a71a37950a975d",
+    "semantic_hash": ""
+  },
+  "films/ceo/sfx/CREDITS.md": {
+    "mtime": 1796058611.088719,
+    "seen": 1796059078.9973922,
+    "ast_hash": "9b0165c59e3197d4823938d2a2b33dc1",
+    "semantic_hash": ""
+  },
+  "films/ceo/contact_sheet.jpg": {
+    "mtime": 1796059058.4367454,
+    "seen": 1796059078.9974008,
+    "ast_hash": "a4cb761042c1dd16571d42d1735fd282",
+    "semantic_hash": ""
+  },
+  "films/ceo/no-shortcut.mp4": {
+    "mtime": 1796059045.7020593,
+    "seen": 1796059078.9974024,
+    "ast_hash": "95a25e85ad2213ad9f08b3286fe919f1",
+    "semantic_hash": ""
+  },
+  "films/ceo/sfx/applause.mp3": {
+    "mtime": 1796058601.3847182,
+    "seen": 1796059078.9976275,
+    "ast_hash": "99af8ec9b114c5c5bbeab20cde7408be",
+    "semantic_hash": ""
+  },
+  "films/ceo/sfx/thump.mp3": {
+    "mtime": 1796058604.1767185,
+    "seen": 1796059078.997631,
+    "ast_hash": "053178164ae92a18dd8805a7d11453ac",
+    "semantic_hash": ""
+  },
+  "films/ceo/sfx/typing.mp3": {
+    "mtime": 1796058611.088719,
+    "seen": 1796059078.997633,
+    "ast_hash": "416efbcf4110db5fed553766229c0a9e",
     "semantic_hash": ""
   }
 }
