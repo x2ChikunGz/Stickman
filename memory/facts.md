@@ -5,5 +5,17 @@
 - Graphify (`graphifyy` บน PyPI) เป็นสมองหลัก ความจำอยู่ใน `memory/`
 - Branch หลักของ repo: `claude/charming-edison-n0hu6z`
 
+## Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin)
+- agent-reach 1.6.1: อ่าน YouTube/Reddit/X/GitHub/เว็บ (ห้ามลงจาก PyPI ใช้ GitHub release เท่านั้น)
+- yt-dlp: ดาวน์โหลดวิดีโอ/เสียง
+- whisperx (Python 3.12, CPU เท่านั้น ไม่มี GPU): ถอดเสียง+จับเวลาคำ ใช้ `--device cpu --compute_type int8 --language th`
+- ฟอนต์ไทย: Sarabun, Kanit, Prompt ใน ~/.local/share/fonts
+- สกิล unslop-ui (แก้ UI ให้ไม่ดู AI) และ unslop-writing (แก้สำนวนเขียนให้ไม่ดู AI)
+
+## Network gotchas
+- edge-tts ใช้ไม่ได้ (speech.platform.bing.com ถูก proxy บล็อก)
+- github.com/raw ถูกบล็อก 403 → ใช้ cdn.jsdelivr.net/gh/... แทน
+- apt ใช้ไม่ได้
+
 ## User preferences
 - สื่อสารภาษาไทย
