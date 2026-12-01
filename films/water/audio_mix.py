@@ -26,7 +26,9 @@ def play(p, t, g=.5, pan=0., lp=14000, hp=30, wet=.2, dur=None, off=0., fin=0., 
 def bed(p, t0, t1, g, lp=12000, fin=1., fout=1., pan=0.):
     t, a = t0, snd(p); L = len(a) / SR
     while t < t1 - .05:
-        d = min(L - .3, t1 - t); play(p, t, g, pan, lp, wet=.05, dur=d, fin=fin if t == t0 else .3, fout=fout if t + d >= t1 - .01 else .3); t += d - .3
+        d = min(L - .3, t1 - t)
+        if d < .4: break
+        play(p, t, g, pan, lp, wet=.05, dur=d, fin=fin if t == t0 else .3, fout=fout if t + d >= t1 - .01 else .3); t += d - .3
 
 # ---------------- voice: one line per file, placed on the same clock as the picture ----------------
 src = open("lines.js").read(); lines = json.loads(src[src.index("["): src.rindex("]") + 1])
@@ -90,7 +92,7 @@ cue("music/uncertain.mp3", 74.5, 113.0, -20, off=6, fin=3, fout=.4)
 cue("music/emotional.mp3", 122.0, 153.0, -17, fin=4, fout=2.5)
 cue("music/bittersweet.mp3", 151.5, D, -16, fin=2, fout=3)
 # duck: music down ~7 dB while anyone speaks
-env = np.abs(m.vo); w = int(.25 * SR); env = np.convolve(env, np.ones(w) / w, "same"); env = np.clip(env / (env.max() * .25 + 1e-9), 0, 1)
+env = np.abs(m.vo); w = int(.25 * SR); cs = np.concatenate([[0], np.cumsum(env)]); idx = np.arange(m.N); env = (cs[np.minimum(m.N, idx + w // 2)] - cs[np.maximum(0, idx - w // 2)]) / w; env = np.clip(env / (env.max() * .25 + 1e-9), 0, 1)
 duck = 1 - .55 * env
 for ch in range(2): m.mus[ch] *= duck
 m.write("audio.wav")
