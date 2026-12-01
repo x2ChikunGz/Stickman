@@ -1,17 +1,17 @@
 # Graph Report - Stickman  (2026-12-01)
 
 ## Corpus Check
-- 64 files · ~26,696 words
+- 64 files · ~26,671 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 30 file(s) not represented in the graph (top: .npy 23, (none) 3, .srt 2)
 
 ## Summary
-- 551 nodes · 907 edges · 42 communities (22 shown, 20 thin omitted)
+- 552 nodes · 908 edges · 42 communities (22 shown, 20 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `00789cac`
+- Built from commit: `cb218699`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -54,10 +54,10 @@
 ## God Nodes (most connected - your core abstractions)
 1. `Mix` - 34 edges
 2. `draw()` - 25 edges
-3. `Character director — water 113.0–168.0s (1650 frames)` - 18 edges
-4. `ffmpeg()` - 15 edges
-5. `main()` - 15 edges
-6. `Work log` - 14 edges
+3. `Character director — water 143.0–168.0s (750 frames)` - 18 edges
+4. `Work log` - 15 edges
+5. `ffmpeg()` - 15 edges
+6. `main()` - 15 edges
 7. `main()` - 11 edges
 8. `main()` - 11 edges
 9. `_lp()` - 11 edges
@@ -85,8 +85,8 @@ Cohesion: 0.29
 Nodes (6): Engine (ใช้อันนี้ทำหนังทุกเรื่อง), Facts, Network gotchas, Setup, Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin), User preferences
 
 ### Community 2 - "Work log"
-Cohesion: 0.13
-Nodes (14): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — Character director (agent + automated pose checker), 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style, 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด" (+6 more)
+Cohesion: 0.12
+Nodes (15): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — Character director (agent + automated pose checker), 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style, 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด" (+7 more)
 
 ### Community 4 - "tts.py"
 Cohesion: 0.07
@@ -162,7 +162,7 @@ Nodes (3): BEHIND(), drawPerson(), shade()
 
 ### Community 38 - "Character director — water 110.0–170.0s (1800 frames)"
 Cohesion: 0.11
-Nodes (18): ✓ [!!!] arm_face: แขน/มือพาดผ่านหน้า / arm crosses the face, ✓ [!!!] arm_hidden: แขนหายไปทั้งแขน (วาดไว้หลังลำตัวแล้วถูกบัง) / an arm hidden behind the torso, ✓ [!!] arm_locked: แขนตึงเป็นไม้ (เอื้อมเกินความยาวแขน) / locked straight arm, ✗ [!!!] balance: ยืนเสียสมดุล (ศูนย์ถ่วงไม่อยู่เหนือเท้า) / standing off-balance, Character director — water 113.0–168.0s (1650 frames), ✗ [!!] elbow_closed: ศอกพับเกินสรีระ (< 30°) / elbow over-flexed, ✓ [!!!] float: เท้าลอยจากพื้นทั้งสองข้าง (ไม่ได้เดิน/นั่ง) / both feet off the floor, ✓ [!] frozen: นิ่งเหมือนรูปปั้นเกิน 3 วิ / frozen like a statue > 3 s (+10 more)
+Nodes (18): ✓ [!!!] arm_face: แขน/มือพาดผ่านหน้า / arm crosses the face, ✓ [!!!] arm_hidden: แขนหายไปทั้งแขน (วาดไว้หลังลำตัวแล้วถูกบัง) / an arm hidden behind the torso, ✓ [!!] arm_locked: แขนตึงเป็นไม้ (เอื้อมเกินความยาวแขน) / locked straight arm, ✓ [!!!] balance: ยืนเสียสมดุล (ศูนย์ถ่วงไม่อยู่เหนือเท้า) / standing off-balance, Character director — water 143.0–168.0s (750 frames), ✗ [!!] elbow_closed: ศอกพับเกินสรีระ (< 30°) / elbow over-flexed, ✓ [!!!] float: เท้าลอยจากพื้นทั้งสองข้าง (ไม่ได้เดิน/นั่ง) / both feet off the floor, ✓ [!] frozen: นิ่งเหมือนรูปปั้นเกิน 3 วิ / frozen like a statue > 3 s (+10 more)
 
 ### Community 40 - "director.py"
 Cohesion: 0.19
@@ -170,7 +170,7 @@ Nodes (12): analyse(), has(), ik(), inner(), main(), ranges(), seg_circle(), ff(
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `STICKMAN_SCRIPTS`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 277 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 278 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
@@ -181,7 +181,7 @@ _Questions this graph is uniquely positioned to answer:_
 - **What connects `STICKMAN_SCRIPTS` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Work log` be split into smaller, more focused modules?**
-  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.125 - nodes in this community are weakly interconnected._
 - **Should `tts.py` be split into smaller, more focused modules?**
   _Cohesion score 0.06817513958272113 - nodes in this community are weakly interconnected._
 - **Should `Mix` be split into smaller, more focused modules?**

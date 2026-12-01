@@ -87,7 +87,7 @@ def analyse(frames, cuts):
                 if el and hd:
                     if inner(SH[k], el, hd) < 30: out["elbow_closed"].append((f, n, k))
                     if (seg_circle(el, hd, head, HR*.55) or seg_circle(SH[k], el, head, HR*.55)) and not has(p, "phone", "drink", "face"): out["arm_face"].append((f, n, k))
-                    if abs(hd[0]) < TW/2 - 30 and 60 < hd[1] < TH - 30 and not (p.get("behind") or {}).get(k) and not has(p, "hold", "tuck", "drink", "phone") and not (has(p, "sit") and hd[1] > 185):
+                    if abs(hd[0]) < TW/2 - 30 and 60 < hd[1] < TH - 30 and not (p.get("behind") or {}).get(k) and not has(p, "hold", "tuck", "drink", "phone") and not (has(p, "sit") and hd[1] > 160):
                         # hand deep in the middle of the shirt with the elbow behind it reads as a hand buried in the body
                         if abs(el[0]) < TW/2 - 20: out["hand_in_body"].append((f, n, k))
             # ---- spine / neck / gaze ----

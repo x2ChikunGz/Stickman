@@ -11,6 +11,7 @@
 - ฟิล์มใหม่: index.html โหลด vendor → shared → ไฟล์ของฟิล์ม (ดู films/water/index.html) · เรียก qaCam(cam) ต้น draw
 - กฎผู้ใช้: งานภาพห้ามอ้างว่าผ่านถ้าไม่ได้เรนเดอร์+ดูภาพจริง · เทสให้เรนเดอร์สั้น (~30 วิ) ไม่ต้องเต็มเรื่องถ้าไม่สั่ง
 
+- หลังเรนเดอร์ทุกครั้งให้ agent `visual-reviewer` ตรวจภาพจริง (เช็กลิสต์ที่ผู้ใช้เน้น + บั๊กที่ค้างอยู่ใน .claude/agents/visual-reviewer.md) ก่อนรายงานว่าแก้แล้ว
 - ตรวจท่าตัวละครก่อนเรนเดอร์ทุกครั้ง: `python3 engine/shared/director.py films/<f> --from --to` หรือ agent `character-director` (กฎใน engine/CHARACTER_DIRECTION.md)
 
 ## Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin)

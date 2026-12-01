@@ -1,5 +1,9 @@
 # Work log
 
+## 2026-12-02 — visual-reviewer agent
+- .claude/agents/visual-reviewer.md: final QA gate (read-only): runs director.py + qa.py, looks at contact/motion/before-after frames, checklist of everything the user stressed + known open defects; Thai report
+- director: hand_in_body allows lap hands when seated (y > 160)
+
 ## 2026-12-02 — Fix regression from director pass + 10 s test
 - User: "after" looked worse (one arm missing, stiff). Cause: far arm drawn behind the opaque ink torso = invisible arm; kneel started only after the run ended (dead stop)
 - Fix: lapHands puts both hands on the knees in front (no behind); Yai bed hands same; kneel starts on the last step (115.95) and blends 116.0-116.25; director gained rule arm_hidden (!!!)
