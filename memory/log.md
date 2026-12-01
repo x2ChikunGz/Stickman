@@ -1,5 +1,11 @@
 # Work log
 
+## 2026-12-01 — สกิล story-engine (หาหัวข้อ/บทสตอรี่/ตรวจบท) — branch test/story-engine
+- ย้ายสกิลจากรีโป vector2d-1 มาปรับ path ให้เข้ากับรีโปนี้ (films/<ชื่อ>/, memory/) + รองรับคลิปไม่มีเสียงพูด
+- ที่มา: รีเสิร์ชช่อง 2D ต่างประเทศ (Kok Bisa?, TED-Ed, Zack D. Films, Hoyos, Galloway) → โครง ฮุก→สัญญา→ความเชื่อผิด→แต่→Re-hook→เพราะงั้น→เฉลย→จบสั้น
+- เทส: tests/brainfreeze.md (บทเดิม vs บทใหม่ ทำในรีโป vector2d-1)
+- ค้าง: ยังไม่ได้รวมเข้า branch หลัก รอชิเทส; โหมด topic ยังไม่ได้รันจริง; graphify update ไม่ได้รัน (เซสชันนี้ไม่มี graphify)
+
 ## 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด"
 - สร้าง sfxlib/ (72 เสียง CC0 จาก Freesound, 12 หมวด, catalog.csv + CREDITS.md) ด้วย tools/build_sfxlib.py แล้วลงทะเบียนเป็น main library ของ real-sfx
 - บางไฟล์ในคลังผิดหมวด (ค้นแล้วเพี้ยน) → ใช้ `earshot rank "<คำอธิบาย>" files` เลือกก่อนใช้เสมอ
