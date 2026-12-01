@@ -1,28 +1,9 @@
 // ===== Acting + coverage layer for "น้ำเปล่าขวดเดียว" (visual upgrade v2) =====
 // Pose helpers: sitting, crouching and lying are built from the rig's own IK (hips, knees, ankles), not by moving hands alone.
 // toRig/h2wB understand p.bend (the hip lean), so reaching hands land on a world point even when the body leans.
-function toRig(p,w){let lx=(w[0]-p.x)/p.s,ly=(w[1]-p.y)/p.s;const b=p.bend||0;if(b){const py=TH-14,dx=lx,dy=ly-py,c=Math.cos(-b),sn=Math.sin(-b);lx=dx*c-dy*sn;ly=dx*sn+dy*c+py}return [lx,ly]}
-function h2wB(p,k){const h=p._h[k];let lx=h[0],ly=h[1];const b=p.bend||0;if(b){const py=TH-14,dx=lx,dy=ly-py,c=Math.cos(b),sn=Math.sin(b);lx=dx*c-dy*sn;ly=dx*sn+dy*c+py}return [p.x+lx*p.s,p.y+ly*p.s]}
-// sitting: thighs level and forward, shins down to the floor, weight on the seat. Seat height = SEAT_H*s.
-const SEAT_F=351,SEAT_H=SEAT_F+34-(TH-14);
-function sitPose(x,floorY,s,face,o={}){const k=o.knee??0;return Object.assign({x,y:floorY-(SEAT_F+34)*s,s,face,
- feet:{l:[-46+face*(118+k),SEAT_F+(k>0?-6:0)],r:[46+face*(132-k*.5),SEAT_F]}},o)}
-// crouch beside someone: hips dropped, both knees forward, torso leaning toward `face`. amt 0 = standing, 1 = full crouch.
-function crouchPose(p,amt){const F=STANDY-amt*(STANDY-372),dy=(STANDY-F)*p.s;p.y+=dy;p.feet={l:[-46+p.face*amt*70,F],r:[46+p.face*amt*10,F+amt*4]};p.bend=(p.bend||0)+p.face*.5*amt;return p}
-// standing weight: contrapposto (weight on one leg) with a slow shift, so a long dialogue never freezes.
-function stance(p,t,amt=1,ph=0){const w=Math.sin(t*.9+ph)*amt;p.x+=w*5*p.s;p.feet=p.feet||{l:[-52,STANDY],r:[44,STANDY]};p.feet.l=[p.feet.l[0]-4*w,p.feet.l[1]];p.bend=(p.bend||0)+w*.025;p.tilt=(p.tilt||0)-w*.03;return p}
-function seatChair(x,cx,floorY,seatH,face=1,col='#D6413C'){x.save();x.translate(cx,floorY);x.scale(face,1);x.fillStyle=col;const sy=-seatH;
- x.beginPath();x.roundRect(-58,sy-10,120,18,8);x.fill();x.beginPath();x.roundRect(-62,sy-170,22,170,10);x.fill();x.beginPath();x.roundRect(-66,sy-176,30,40,10);x.fill();
- x.beginPath();x.moveTo(-50,sy+6);x.lineTo(-60,0);x.lineTo(-42,0);x.lineTo(-30,sy+6);x.fill();x.beginPath();x.moveTo(48,sy+6);x.lineTo(60,0);x.lineTo(42,0);x.lineTo(30,sy+6);x.fill();
- x.fillStyle='rgba(0,0,0,.18)';x.fillRect(-56,sy+4,116,5);x.restore()}
+// pose helpers (toRig, h2wB, sitPose, crouchPose, stance) now live in engine/shared/pose.js
 // foreground shoulders for over-the-shoulder coverage (screen space, blurred)
-function otsShoulder(who,side,a=1,helm=true){const o=layer('ots',null);o.setTransform(1,0,0,1,0,0);const sx=side>0?W-170:170,sy=H+40;
- const ch=who==='ton'?TON:who==='yai'?YAI:GUARD;o.globalAlpha=a;o.fillStyle=ch.hood;o.beginPath();o.ellipse(sx,sy,330,250,0,0,7);o.fill();o.fillStyle=ch.cloth;o.beginPath();o.ellipse(sx+side*10,sy+20,300,230,0,0,7);o.fill();
- if(who==='ton'&&helm){o.fillStyle='#F08A24';o.beginPath();o.arc(sx-side*20,sy-290,190,Math.PI,0);o.lineTo(sx-side*20+190,sy-260);o.lineTo(sx-side*20-190,sy-260);o.fill();o.fillStyle='#1A1626';o.fillRect(sx-side*20-196,sy-300,392,22)}
- else{o.fillStyle=ch.skin;o.beginPath();o.arc(sx-side*10,sy-300,170,0,7);o.fill();o.fillStyle=ch.hair||'#2A2222';o.beginPath();o.arc(sx-side*10,sy-310,178,Math.PI*1.0,Math.PI*2.05);o.fill();o.beginPath();o.arc(sx-side*10+side*60,sy-300,150,0,7);o.fill()}
- blit(ctx,L.ots,9)}
 // light shaft from a door onto a floor
-function doorShaft(x,x0,x1,y0,y1,a){x.save();x.globalCompositeOperation='screen';const g=x.createLinearGradient(x1,0,x0,0);g.addColorStop(0,`rgba(220,255,240,${.38*a})`);g.addColorStop(1,'rgba(220,255,240,0)');x.fillStyle=g;x.beginPath();x.moveTo(x1,y0);x.lineTo(x1,y1);x.lineTo(x0,y1+60);x.lineTo(x0+260,y0+120);x.closePath();x.fill();x.restore()}
 // foreground set dressing with its own parallax (blurred in comp)
 function corridorFG(x){x.fillStyle='#22302F';x.fillRect(-520,60,120,1200);x.fillStyle='#2F4644';x.fillRect(-400,60,26,1200);
  x.fillStyle='#3A2A22';x.beginPath();x.roundRect(2280,980,170,160,20);x.fill();x.fillStyle='#2F7A4A';for(let i=0;i<7;i++){x.beginPath();x.ellipse(2365+Math.cos(i*.9)*90,900-Math.abs(Math.sin(i*1.3))*120,40,110,i*.6-1.8,0,7);x.fill()}}

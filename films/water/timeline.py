@@ -50,7 +50,7 @@ for lang, idx in (("th", 2), ("en", 3)):
         for c in rows:
             if c[idx] is None: continue
             n += 1; f.write(f"{n}\n{ts(c[0])} --> {ts(c[1])}\n{c[idx]}\n\n")
-# Burn-in style (research: bottom-centre, max 2 lines per language, spoken language on top, translation smaller below)
+# Burn-in style (mobile-safe: everything inside the 90% title-safe frame; research: bottom-centre, max 2 lines per language, spoken language on top, translation smaller below)
 HEAD = """[Script Info]
 ScriptType: v4.00+
 PlayResX: 1920
@@ -60,9 +60,9 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: TH,Sarabun,54,&H00FFFFFF,&H00FFFFFF,&H00140A1C,&H96000000,-1,0,0,0,100,100,0,0,1,3.4,1.6,2,200,200,104,1
-Style: EN,Sarabun,38,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,0,0,0,100,100,0,0,1,2.6,1.2,2,200,200,52,1
-Style: ENF,Sarabun,36,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,-1,0,0,100,100,0,0,1,2.6,1.2,8,200,200,40,1
+Style: TH,Sarabun,54,&H00FFFFFF,&H00FFFFFF,&H00140A1C,&H96000000,-1,0,0,0,100,100,0,0,1,3.4,1.6,2,200,200,160,1
+Style: EN,Sarabun,38,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,0,0,0,100,100,0,0,1,2.6,1.2,2,200,200,112,1
+Style: ENF,Sarabun,36,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,-1,0,0,100,100,0,0,1,2.6,1.2,8,200,200,64,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text

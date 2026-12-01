@@ -20,8 +20,6 @@ function stamp(str,a){if(a<=0)return;ctx.save();ctx.setTransform(1,0,0,1,0,0);ct
 function helmet(x,p,col='#F08A24'){const f=p.face||1;x.save();x.translate(p.x,p.y);x.scale(p.s,p.s);if(p.bend){x.translate(0,TH-14);x.rotate(p.bend);x.translate(0,-(TH-14))}x.translate(p.headX||0,-HR-20+(p.headY||0)+Math.sin(p.breath||0)*3);x.rotate(p.tilt||0);
  x.fillStyle=col;x.beginPath();x.arc(0,-34,HR+14,Math.PI*1.0,Math.PI*2.0);x.lineTo(HR+14,-30);x.lineTo(-HR-14,-30);x.closePath();x.fill();
  x.fillStyle='rgba(255,255,255,.25)';x.beginPath();x.ellipse(-34*f,-96,38,13,-.3*f,0,7);x.fill();x.fillStyle='#1A1626';x.beginPath();x.roundRect(-HR-16,-40,2*HR+32,14,7);x.fill();x.fillStyle='#1A1626';x.fillRect(f*(HR-6),-30,10,60);x.restore()}
-function bottle(x,cx,by,s=1,a=1){x.save();x.globalAlpha*=a;x.translate(cx,by);x.scale(s,s);x.fillStyle='rgba(190,225,245,.85)';x.beginPath();x.roundRect(-16,-74,32,74,8);x.fill();x.beginPath();x.moveTo(-16,-66);x.quadraticCurveTo(-14,-92,-6,-96);x.lineTo(6,-96);x.quadraticCurveTo(14,-92,16,-66);x.fill();
- x.fillStyle='#3E8FD0';x.fillRect(-7,-108,14,13);x.fillStyle='#2D6FB0';x.fillRect(-16,-52,32,18);x.fillStyle='rgba(255,255,255,.55)';x.fillRect(-10,-70,5,58);x.restore()}
 function stool(x,cx,fy,s=1,col='#D6413C'){x.save();x.translate(cx,fy);x.scale(s,s);x.fillStyle=col;x.beginPath();x.roundRect(-70,-150,140,22,8);x.fill();x.beginPath();x.moveTo(-62,-130);x.lineTo(-74,0);x.lineTo(-54,0);x.lineTo(-40,-130);x.fill();x.beginPath();x.moveTo(62,-130);x.lineTo(74,0);x.lineTo(54,0);x.lineTo(40,-130);x.fill();x.fillStyle='rgba(0,0,0,.18)';x.fillRect(-60,-128,120,8);x.restore()}
 // motorbike with a delivery box. cx = centre, fy = floor. face 1 = right.
 function bike(x,cx,fy,s=1,face=1,spin=0){x.save();x.translate(cx,fy);x.scale(s*face,s);
@@ -160,14 +158,6 @@ const KNOCK1=[34.0,34.35,34.7],KNOCK2=[100.3,100.62,100.94,104.4,104.7],MONT=[58
 function yaiDoor(t,o={}){return Object.assign({x:1000,y:standY(CF,.56),s:.56,face:1,breath:t*1.6,look:.55,lookY:.05,blink:blinkAt(t,[38.2,44.9,50.8,55.2]),brow:.2,sad:.35,mouth:.25,tilt:.08,headY:6,bend:.08,feet:{l:[-40,STANDY],r:[52,STANDY-2]}},o)}
 const wRush=makeWalk({pts:[[1150,RF],[790,RF]],t0:115.45,t1:116.3,steps:3,s:.66,r:.06});
 const YX=560,YY=RF-62; // Yai on the floor: pivot of the lying figure
-function yaiFallen(a,t){a.fillStyle='rgba(10,6,16,.5)';a.beginPath();a.ellipse(YX+110,RF+4,300,16,0,0,7);a.fill();
- a.save();a.translate(YX,YY);a.rotate(-Math.PI/2);const p={x:0,y:0,s:.56,face:1,breath:t*.7,look:.35,lookY:.5,blink:1,brow:.45,sad:.6,mouth:-.1,open:.06,tilt:-.28,
-  hands:{r:[30,-250],l:[110,150]},showH:{r:true,l:true},feet:{l:[10,450],r:[-30,478]}};drawPerson(a,YAI,p);a.restore();
- // a slipper off her foot and the bottle she dropped
- a.fillStyle='#5A7FB0';a.beginPath();a.roundRect(YX+330,RF-18,54,18,8);a.fill();
- a.save();a.translate(YX-250,RF-16);a.rotate(Math.PI/2);bottle(a,0,0,.5);a.restore();
- report('yai',{x:YX,y:YY,s:.56,_h:{l:[0,0],r:[0,0]}})}
-
 FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
  cam(s,u,t){const c=cov(s,t);if(c)return c;return [
   {x:960,y:540,z:1},{x:960,y:600,z:1},                                                            // 0 phone, 1 (cov)
@@ -175,9 +165,9 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
   {x:lerp(400,3400,u),y:620,z:.85},{x:960,y:600,z:1},{x:960,y:600,z:1},{x:960,y:600,z:1},{x:960,y:600,z:1}, // 6 ride fast, 7-10 (cov)
   {x:960,y:540,z:1},{x:960,y:600,z:1},{x:960,y:540,z:1}][s]},
  warm(t){return t>=133&&t<152?.7:t>=158&&t<168?.6:0},
- draw(t,cam,s,u){const C_=cov(s,t)||{};
+ draw(t,cam,s,u){qaCam(cam);const C_=cov(s,t)||{};
   if(s===0||s===11){phone(t,s===0?1:2);if(s===0)stamp('ตีสอง',seg(t,.4,.9)*(1-seg(t,6.3,6.8)));else stamp('คืนถัดมา',seg(t,152.2,152.7)*(1-seg(t,157.2,157.7)));
-   if(s===11)flash(1-seg(t,152,152.4),'255,226,180');return}
+   if(s===11)flash(.3*(1-seg(t,152,152.4)),'255,226,180');return}
   if(s===1||s===5){ // ---------- hangout ----------
    if(C_.phone){const mm=Math.floor(kf(t,[[82.3,10],[85.8,16]]));phone(t,3,`02:${String(mm).padStart(2,'0')}`);return}
    hangout(t,cam);const a=layer('act',cam);
@@ -288,42 +278,50 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
      if(t>110.4){gp.hands={r:toRig(gp,[gp.x+110,CF-280])};gp.showH={r:true}}softShadow(a,gp.x,CF,90,10);actor(a,'guard',GUARD,gp,cam,'rgba(200,245,230,1)',1);helmet(a,gp,'#26314A');
      if(t>110.4&&t<111.6){const hw=h2wB(gp,'r');a.strokeStyle='#C9B98A';a.lineWidth=4;a.beginPath();a.arc(hw[0]+10,hw[1],12,0,7);a.stroke();contact('keys',hw,hw)}}
    }
-   if(s===12){ // the mirror ending: two red chairs, two bottles, weight on the seats
-    const drinkT=t>163.2&&t<165.8,drinkY=t>163.6&&t<166.2;
-    const tp=sitPose(1235,CF,.62,-1,{breath:t*1.8,look:-.5,lookY:.05,blink:blinkAt(t,[159.6,166.2]),brow:0,sad:-.2,mouth:.5,open:mouthOf('ton',t),bend:-.04+(drinkT?.06:0),tilt:drinkT?.18:0});
-    const yp=sitPose(800,CF,.56,1,{breath:t*1.6,look:.55,lookY:.05,blink:blinkAt(t,[161.3,165.4]),brow:.05,sad:-.2,mouth:.75,tilt:drinkY?-.12:.06,headY:6,bend:.1,knee:10});
-    const kt=drinkT?ease(seg(t,163.2,163.6))*(1-ease(seg(t,165.4,165.8))):0,ky=drinkY?ease(seg(t,163.6,164))*(1-ease(seg(t,165.8,166.2))):0;
-    tp.hands={r:[lerp(-60,-55,kt),lerp(190,-70,kt)],l:[-100,200]};tp.showH={r:true};
-    yp.hands={r:[lerp(70,55,ky),lerp(185,-70,ky)],l:[40,185]};yp.showH={r:true};
-    seatChair(a,tp.x+6,CF,SEAT_H*.62,-1);seatChair(a,yp.x-6,CF,SEAT_H*.56,1);softShadow(a,tp.x,CF,100,10);softShadow(a,yp.x,CF,90,10);
+   if(s===12){ // the mirror ending: two red chairs, two bottles, weight on the seats, small living movement
+    const tp=sitPose(1235,CF,.62,-1,{breath:t*1.8,look:-.5,lookY:.05,blink:blinkAt(t,[159.6,166.2]),brow:0,sad:-.2,mouth:.5,bend:-.04});
+    const yp=sitPose(800,CF,.56,1,{breath:t*1.6,look:.55,lookY:.05,blink:blinkAt(t,[161.3,165.4]),brow:.05,sad:-.2,mouth:.75,tilt:.06,headY:6,bend:.1,knee:10});
+    tp.hands={l:soft('l',[-100,200]),r:soft('r',[-60,190])};yp.hands={l:soft('l',[40,185]),r:soft('r',[70,185])};
+    actListen(tp,t,.7);actListen(yp,t,2.1);actSpeak(tp,t,LN.ton10,'l',.6);
+    actDrink(tp,t,163.2,165.8,'r');actDrink(yp,t,163.6,166.2,'r');
+    // Yai laughs softly after Ton's line: shoulders lift
+    const lg=t>162.4&&t<163.4;if(lg){yp.laugh=true;yp.y-=Math.abs(Math.sin(t*14))*3;yp.bend+=.05}
+    seatChair(a,tp.x+6,CF,SEAT_H*.62,-1);seatChair(a,yp.x-6,CF,SEAT_H*.56,1);feetShadow(a,tp,CF);feetShadow(a,yp,CF);
     actor(a,'ton',TON,tp,cam,'rgba(255,214,150,1)',-1);actor(a,'yai',YAI,yp,cam,'rgba(255,214,150,1)',1);
-    const th=h2wB(tp,'r'),yh=h2wB(yp,'r');bottle(a,th[0]-4,th[1]+38,.48);bottle(a,yh[0]+4,yh[1]+36,.44);contact('bottleT',th,th);contact('bottleY',yh,yh);
+    drawHeld(a,tp,'r',propBottle(.48),{grip:'fixed',rot:t>163.2&&t<165.8?-.9*Math.sin(seg(t,163.2,165.8)*Math.PI):0,name:'bottleT'});
+    drawHeld(a,yp,'r',propBottle(.44),{grip:'fixed',rot:t>163.6&&t<166.2?.9*Math.sin(seg(t,163.6,166.2)*Math.PI):0,name:'bottleY'});
    }
    const fg=layer('fg',cam,1.3);corridorFG(fg);
    comp([['bg',s===12?2:1],['door',0]]);reflect('door',CF+2,cam,.08,6);reflect('act',CF+2,cam,.1,6);blit(ctx,L.act,0);blit(ctx,L.fg,8);
    if(C_.ots)otsShoulder(C_.ots,C_.side,1,!(s===4&&t>64.4)&&s!==12&&!(s===7&&t>104));
-   if(s===3)flash(1-seg(t,30.5,30.9),'230,255,245');
+   if(s===3)flash(.3*(1-seg(t,30.5,30.9)),'230,255,245');
    if(s===7&&t>112.3)dark(seg(t,112.3,113));
-   if(s===12)flash(1-seg(t,158,158.6),'255,226,180');
+   if(s===12)flash(.25*(1-seg(t,158,158.6)),'255,226,180');
    return}
   if(s===8||s===9){ // ---------- Yai's room ----------
    const morning=s===9;let x=layer('bg',cam);yaiRoom(x,t,morning?1:0);fridge(x,morning?ease(seg(t,124.4,125.6)):0);
    const a=layer('act',cam);
-   if(s===8){ // the emergency: door light on the floor, Yai fallen, Ton freezes, rushes, drops beside her
+   if(s===8){ // the emergency: surprise -> recognition -> urgency -> action (all through the shared action library)
     x.fillStyle='rgba(8,6,20,.42)';x.fillRect(-900,-300,3800,1600);doorShaft(x,300,1500,RF-420,RF+60,.55);
-    yaiFallen(a,t);let p;const q=wRush.at(t);
-    if(t<115.45){p={x:1150,y:standY(RF,.66),s:.66,face:-1,breath:t*4,look:-.6,lookY:.45,blink:0,brow:1,sad:.8,mouth:-.2,wide:1,tilt:.06};
-     const r=ease(seg(t,113.8,114.3));p.open=r*.55;p.bend=.16*r;p.hands={l:[-110*r-40,lerp(150,-10,r)],r:[-50,lerp(160,20,r)]};p.showH={l:r>.3,r:r>.3};
-     const ant=Math.sin(seg(t,115.0,115.45)*Math.PI);if(ant>0){crouchPose(p,.18*ant);p.bend=.16*r-.25*ant}}
-    else if(t<116.3){p={x:q.c[0],y:standY(q.c[1],q.s),s:q.s,face:-1,breath:t*4,look:-.6,lookY:.5,brow:1,sad:.8,mouth:-.4,open:.3,bend:-.22};walkPose(p,q)}
-    else{const amt=ease(seg(t,116.3,116.8));p={x:790,y:standY(RF,.66),s:.66,face:-1,breath:t*4.2,look:-.7,lookY:.65,blink:blinkAt(t,[118.9]),brow:1,sad:.9,mouth:-.45,open:mouthOf('ton',t),tilt:.14};
-     crouchPose(p,amt);p.feet.l[1]=Math.min(p.feet.l[1],STANDY);
-     const shoulder=[YX+40+Math.sin(t*3)*2,RF-122];p.hands={l:toRig(p,shoulder),r:[-62,-96]};p.showH={l:true,r:true}}
-    softShadow(a,p.x,RF,110,12);actor(a,'ton',TON,p,cam,'rgba(220,255,240,1)',-1);
-    if(t>=116.3){const hw=h2wB(p,'r');a.fillStyle='#101018';a.beginPath();a.roundRect(hw[0]-18,hw[1]-30,30,58,6);a.fill();contact('phone',hw,hw);contact('shoulder',h2wB(p,'l'),[YX+40,RF-122])}
-    comp([['bg',2],['act',0]]);
+    const lie=drawLying(a,YAI,YX,RF,.56,{headDir:-1,curl:.15,breath:t*.7});
+    a.fillStyle='#5A7FB0';a.beginPath();a.roundRect(YX+330,RF-18,54,18,8);a.fill();a.save();a.translate(YX-250,RF-16);a.rotate(Math.PI/2);bottle(a,0,0,.5);a.restore();report('yai',{x:YX,y:RF-60,s:.56});
+    let p;const q=wRush.at(t);
+    if(t<115.45){ // freeze in the doorway, then recoil (surprise) and lean toward her (recognition)
+     p={x:1150,y:standY(RF,.66),s:.66,face:-1,breath:t*2,look:-.6,lookY:.45,blink:blinkAt(t,[113.5]),brow:.5,sad:.6,mouth:-.2,tilt:.06};
+     actReact(p,t,114.15);const rec=ease(seg(t,114.8,115.25));p.look=lerp(p.look,-.8,rec);p.lookY=lerp(p.lookY,.7,rec);p.bend=(p.bend||0)-.12*rec;
+     const go=beat(t,115.45,{ant:.15,dur:.01,ft:0,settle:0});if(go.ant>0)crouchPose(p,.2*go.ant)}               // anticipation: a dip before the run
+    else if(t<116.3){p={x:q.c[0],y:standY(q.c[1],q.s),s:q.s,face:-1,breath:t*5,look:-.7,lookY:.6,brow:1,sad:.85,mouth:-.4,open:.35};actRun(p,q)}
+    else{ // drop to one knee beside her, hand on her shoulder (shake), then to her cheek; phone to the ear
+     p={x:790,y:standY(RF,.66),s:.66,face:-1,breath:t*4.2,look:-.75,lookY:.7,blink:blinkAt(t,[118.9]),brow:1,sad:.9,mouth:-.45,open:mouthOf('ton',t),tilt:.14};
+     actStop(p,t,116.3);actKneel(p,t,116.3,.5);
+     const tgt=t<118.6?lie.shoulder:[lie.head[0]+40,lie.head[1]-20];actHelp(p,t,tgt,'l',t<118.6?1:.2);
+     const ph=ease(seg(t,116.45,116.9));p.hands.r=soft('r',[lerp(-40,-58,ph),lerp(150,-96,ph)]);p.showH.r=true}
+    feetShadow(a,p,RF);actor(a,'ton',TON,p,cam,'rgba(220,255,240,1)',-1);
+    if(t>=116.3)drawHeld(a,p,'r',propPhone,{grip:'fixed',rot:0,name:'phone'});
+    if(t>=116.8)contact('shoulder',h2wB(p,'l'),t<118.6?lie.shoulder:[lie.head[0]+40,lie.head[1]-20]);
+    comp([['bg',2],['act',0]]);grade('night_indoor');
     const sir=seg(t,119.5,121);if(sir>0){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='screen';ctx.fillStyle=Math.sin(t*12)>0?`rgba(255,60,60,${.2*sir})`:`rgba(60,120,255,${.2*sir})`;ctx.fillRect(0,0,W,H);ctx.restore()}
-    flash(.6*(1-seg(t,113,113.25)),'230,255,245');return}
+    flash(.15*(1-seg(t,113,113.25)),'230,255,245');return}
    // morning: Ton alone, walks to the fridge, opens it: thirty bottles nobody drank
    const q=wFridge.at(t);let p;
    if(t<123.7){p={x:q.c[0],y:standY(RF,.66),s:.66,face:1,breath:t*1.8,look:.5,lookY:0,blink:blinkAt(t,[122.6]),brow:.4,sad:.6,mouth:-.25};walkPose(p,q)}
@@ -336,21 +334,25 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    if(seg(t,124.4,125.6)>0)for(let i=0;i<8;i++)bottle(a,FX+200+(i%4)*36,RF-(i>=4?80:0),.82);
    // dust in the morning light
    const d=layer('dust',cam);const r=rng(5);for(let i=0;i<40;i++){const px=200+r()*900,py=200+((r()*700+t*12*(.5+r()))%700);d.fillStyle=`rgba(255,240,210,${.15+.2*r()})`;d.beginPath();d.arc(px+Math.sin(t+i)*8,py,2+r()*2,0,7);d.fill()}
-   comp([['bg',1]]);reflect('act',RF+2,cam,.06,8);blit(ctx,L.act,0);blit(ctx,L.dust,1);flash(1-seg(t,121,121.5),'255,236,210');return}
+   comp([['bg',1]]);reflect('act',RF+2,cam,.06,8);blit(ctx,L.act,0);blit(ctx,L.dust,1);flash(.3*(1-seg(t,121,121.5)),'255,236,210');return}
   if(s===10){ // ---------- hospital ----------
    let x=layer('bg',cam);ward(x,t);bedBack(x);const a=layer('act',cam);
    // curtain on its rail (soft fabric folds) frames the left of the bed
    x.fillStyle='#9DB3AE';x.fillRect(-200,60,700,8);for(let i=0;i<7;i++){const g=x.createLinearGradient(-180+i*60,0,-130+i*60,0);g.addColorStop(0,'#C9DDD6');g.addColorStop(1,'#A9C3BB');x.fillStyle=g;x.fillRect(-180+i*60,68,62,820)}
-   const M=[660,562];const ry=ease(seg(t,146.8,147.6)),rt=ease(seg(t,147.2,147.9));
-   const yp={x:YAI_BX,y:470,s:.56,face:1,breath:t*1.4,noLegs:true,look:kf(t,[[133,.2],[134.6,.6]]),lookY:.1,blink:blinkAt(t,[136.8,143.9,148.4]),brow:.4,sad:.55,mouth:t>146.8?.55:.0,open:mouthOf('yai',t),tilt:.14,headY:8,bend:.05};
-   const yRest=[60,200],yT=toRig(yp,M);yp.hands={r:[lerp(yRest[0],yT[0],ry),lerp(yRest[1],yT[1],ry)],l:[20,190]};yp.showH={r:ry>.05};
-   const tp=sitPose(780,880,.66,-1,{breath:t*1.9,look:-.6,lookY:t>146.4&&t<149.6?.5:.2,blink:blinkAt(t,[134.9,141.5,150.2]),brow:.6,sad:.8,mouth:t>148?.2:-.3,open:mouthOf('ton',t),tilt:t>143.8?.12:.04,bend:-.08-.1*rt});
-   const tRest=[-100,205],tT=toRig(tp,[M[0]+6,M[1]-8]);tp.hands={l:[lerp(tRest[0],tT[0],rt),lerp(tRest[1],tT[1],rt)],r:[-30,190]};tp.showH={l:rt>.05};
+   // hands meet over the blanket: both lean in from the hips and shoulders (no locked arms); after contact a small squeeze, then Ton's other hand covers hers
+   const M=[668,566];
+   const yp={x:YAI_BX,y:470,s:.56,face:1,breath:t*1.4,noLegs:true,look:kf(t,[[133,.2],[134.6,.6]]),lookY:.1,blink:blinkAt(t,[136.8,143.9,148.4]),brow:.4,sad:.55,mouth:t>146.8?.55:.0,open:mouthOf('yai',t),tilt:.14,headY:8,bend:.04};
+   yp.hands={l:soft('l',[20,190]),r:soft('r',[60,200])};
+   if(t>146.6){const sq=t>148.2?Math.sin((t-148.2)*3)*4:0;actReach(yp,t,146.6,[M[0]-4,M[1]+sq],'r',.7)}else{actListen(yp,t);actSpeak(yp,t,LN.yai5,null);actSpeak(yp,t,LN.yai6,null)}
+   const tp=sitPose(780,880,.66,-1,{breath:t*1.9,look:-.6,lookY:t>146.4&&t<149.6?.5:.2,blink:blinkAt(t,[134.9,141.5,150.2]),brow:.6,sad:.8,mouth:t>148?.2:-.3,open:mouthOf('ton',t),tilt:t>143.8?.12:.04,bend:-.06});
+   tp.hands={l:soft('l',[-95,200]),r:soft('r',[-30,190])};
+   if(t>147.0){const sq=t>148.2?Math.sin((t-148.2)*3)*4:0;actReach(tp,t,147.0,[M[0]+8,M[1]-6+sq],'l',.75)}else actListen(tp,t,1.3);
+   if(t>149.0){const k=ease(seg(t,149.0,149.7));const base=rig2w(tp,[-40,190]);handTo(tp,'r',[lerp(base[0],M[0]+16,k),lerp(base[1],M[1]-14,k)])}
    if(!(C_.ots==='yai'))actor(a,'yai',YAI,yp,cam,'rgba(255,236,200,1)',1);
    const f=layer('fg',cam);bedFront(f);
    const f2=layer('fg2',cam);seatChair(f2,tp.x+6,880,SEAT_H*.66,-1,'#8E96A0');softShadow(f2,tp.x,880,110,12);if(C_.ots!=='ton')actor(f2,'ton',TON,tp,cam,'rgba(255,236,200,1)',-1);
-   if(rt>.6)contact('hands',h2wB(tp,'l'),[M[0]+6,M[1]-8]);if(ry>.6)contact('yhand',h2wB(yp,'r'),M);
-   comp([['bg',1.5],['act',0],['fg',0],['fg2',0]]);if(C_.ots)otsShoulder(C_.ots,C_.side,.95,false);flash(1-seg(t,133,133.6),'255,240,220');return}
+   if(t>147.9)contact('hands',h2wB(tp,'l'),h2wB(yp,'r'));
+   comp([['bg',1.5],['act',0],['fg',0],['fg2',0]]);if(C_.ots)otsShoulder(C_.ots,C_.side,.95,false);flash(.25*(1-seg(t,133,133.6)),'255,240,220');return}
   if(s===13){ // ---------- end card ----------
    ctx.setTransform(1,0,0,1,0,0);ctx.fillStyle='#0E0A18';ctx.fillRect(0,0,W,H);
    const b=layer('tmp',null);b.setTransform(1,0,0,1,0,0);bottle(b,W/2,640,1.6,.9);blit(ctx,L.tmp,0,seg(t,168.3,169.3));

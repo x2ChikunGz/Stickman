@@ -1,0 +1,1 @@
+Upstream: krishnagoswami52/stickman-skill (MIT). Vendored 2026-12-01 so builds do not depend on ~/.claude/skills.
