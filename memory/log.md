@@ -1,5 +1,12 @@
 # Work log
 
+## 2026-12-01 — Character director (agent + automated pose checker)
+- Research (body mechanics, joint ROM, blink rates) → engine/CHARACTER_DIRECTION.md (rules with numbers + sources)
+- engine/shared/report_ext.js (richer per-frame report), engine/shared/director.py (16 rules: knee_backward, arm_face, balance, float, elbow/knee closed, arm_locked, hand_in_body, neck, spine, pop, frozen, stare, gaze_back, twin), .claude/agents/character-director.md
+- Engine fixes: mixPose (crossfade actions), lapHands (+far arm behind), actDrink (open elbow, head tips back), auto act tags in sit/crouch/kneel/drink
+- water 110–170s: fixed float + pops + lean-before-kneel (emergency), hands buried in shirt (hospital, ending), drink elbow; examples in films/water/qa/director/example1-3.jpg (stills only, no video render)
+- Still open (director): guard off-balance 110–113 (keys reach), ton 121.0 balance, elbow <30° for 3 frames at reach/drink starts, fridge pops 123.7/125.5 (shot 9), no-blink > 6 s in several holds; director uses base-rig offsets (ink style shoulders/hips differ slightly)
+
 ## 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style
 - Installed rea-video (CLI via uv py3.12 + skill) and reanimate (skill + bun deps + chromium headless shell); persisted in .claude/hooks/install-skills.sh
 - นายจ๋อง = YouTube channel UCsMCNQZp2Sxht7cBuxzzXuA; search finds 1 public video (r4uM3eFLxng, 429K views). Video download blocked (YouTube bot check) → analysed the public thumbnail only; did not try to bypass the bot check

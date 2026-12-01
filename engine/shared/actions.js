@@ -52,8 +52,9 @@ function actHelp(p,t,shoulderW,hand='l',shake=1){const w=[shoulderW[0]+Math.sin(
 // ---------- reach / hold / drink ----------
 function actReach(p,t,t0,w,hand='l',dur=.6){const b=beat(t,t0+dur,{ant:.15,dur,ft:.2,settle:.4}),rest=rig2w(p,[(p.face||1)*70,190]),k=b.k+.04*b.ft;
  p.bend=(p.bend||0)-(p.face||1)*.05*b.ant;return leanToReach(p,hand,[lerp(rest[0],w[0],k),lerp(rest[1],w[1],k)],.4)}
-function actDrink(p,t,t0,t1,hand='r'){const up=ease(seg(t,t0,t0+.4))*(1-ease(seg(t,t1-.4,t1))),f=p.face||1;
- p.hands=Object.assign(p.hands||{},{[hand]:soft(hand,[lerp(f*60,f*35,up),lerp(190,-72,up)])});p.showH=Object.assign(p.showH||{},{[hand]:true});p.tilt=(p.tilt||0)-f*.16*up;p.bend=(p.bend||0)-f*.05*up;p.headY=(p.headY||0)-4*up;return p}
+function actDrink(p,t,t0,t1,hand='r'){if(t>t0&&t<t1)p.act=(p.act?p.act+',':'')+'drink';const up=ease(seg(t,t0,t0+.45))*(1-ease(seg(t,t1-.45,t1))),f=p.face||1;
+ // bottle up to the lips: the hand stays well in front of the face (open elbow), the head tips back to meet it
+ p.hands=Object.assign(p.hands||{},{[hand]:soft(hand,[lerp(f*70,f*92,up),lerp(200,-48,up)])});p.showH=Object.assign(p.showH||{},{[hand]:true});p.tilt=(p.tilt||0)-f*.22*up;p.bend=(p.bend||0)-f*.06*up;p.headY=(p.headY||0)-3*up;return p}
 
 // ---------- walk / run / stop ----------
 // run: a makeWalk with more lean and bounce; stop: the body keeps going for a beat after the feet stop (follow-through)

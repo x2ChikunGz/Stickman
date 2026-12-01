@@ -17,16 +17,16 @@ function leanToReach(p,k,w,max=.6){for(let i=0;i<8;i++){const r=toRig(p,w),s=SHO
 function stance(p,t,amt=1,ph=0){const w=Math.sin(t*.9+ph)*amt;p.x+=w*5*p.s;p.feet=p.feet||{l:[-52,STANDY],r:[44,STANDY]};p.feet.l=[p.feet.l[0]-4*w,p.feet.l[1]];p.bend=(p.bend||0)+w*.025;p.tilt=(p.tilt||0)-w*.03;return p}
 // ---- sitting: thighs level and forward, shins to the floor, weight on the seat. Seat top = SEAT_H*s above the floor ----
 const SEAT_F=351,SEAT_H=SEAT_F+34-(TH-14);
-function sitPose(x,floorY,s,face,o={}){const k=o.knee??0;return Object.assign({x,y:floorY-(SEAT_F+34)*s,s,face,
+function sitPose(x,floorY,s,face,o={}){const k=o.knee??0;return Object.assign({act:'sit',x,y:floorY-(SEAT_F+34)*s,s,face,
  feet:{l:[-46+face*(118+k),SEAT_F+(k>0?-6:0)],r:[46+face*(132-k*.5),SEAT_F]}},o)}
 // blend standing (0) to sitting (1); the torso leans forward on the way down (anticipation) and settles back
-function sitBlend(p,floorY,amt){const st={y:standY(floorY,p.s),feet:{l:[-52,STANDY],r:[44,STANDY]}},si=sitPose(p.x,floorY,p.s,p.face||1),k=ease(amt);
+function sitBlend(p,floorY,amt){if(amt>.5)p.act=(p.act?p.act+',':'')+'sit';const st={y:standY(floorY,p.s),feet:{l:[-52,STANDY],r:[44,STANDY]}},si=sitPose(p.x,floorY,p.s,p.face||1),k=ease(amt);
  p.y=lerp(st.y,si.y,k);p.feet={l:[lerp(st.feet.l[0],si.feet.l[0],k),lerp(st.feet.l[1],si.feet.l[1],k)],r:[lerp(st.feet.r[0],si.feet.r[0],k),lerp(st.feet.r[1],si.feet.r[1],k)]};
  p.bend=(p.bend||0)+(p.face||1)*.35*Math.sin(Math.PI*clamp(amt));return p}
 // ---- crouch: hips dropped, both knees forward, torso toward `face`. amt 0 stand .. 1 full ----
-function crouchPose(p,amt){const F=STANDY-amt*(STANDY-372),dy=(STANDY-F)*p.s;p.y+=dy;p.feet={l:[-46+p.face*amt*70,F],r:[46+p.face*amt*10,F+amt*4]};p.bend=(p.bend||0)+p.face*.5*amt;return p}
+function crouchPose(p,amt){if(amt>.3)p.act=(p.act?p.act+',':'')+'crouch';const F=STANDY-amt*(STANDY-372),dy=(STANDY-F)*p.s;p.y+=dy;p.feet={l:[-46+p.face*amt*70,F],r:[46+p.face*amt*10,F+amt*4]};p.bend=(p.bend||0)+p.face*.5*amt;return p}
 // ---- kneel on one knee: back knee on the floor (shin flat behind), front foot planted ahead. amt 0..1 ----
-function kneelPose(p,amt){const f=p.face||1,drop=amt*(THIGH*.95)*p.s;p.y+=drop;const fl=STANDY+22-amt*THIGH*.95;
+function kneelPose(p,amt){if(amt>.2)p.act=(p.act?p.act+',':'')+'kneel';const f=p.face||1,drop=amt*(THIGH*.95)*p.s;p.y+=drop;const fl=STANDY+22-amt*THIGH*.95;
  // front leg: foot ahead on the floor, knee up.  back leg: knee down to the floor, foot trailing behind
  p.feet={l:[lerp(-52,f*120,amt),lerp(STANDY,fl-22,amt)],r:[lerp(44,-f*175,amt),lerp(STANDY,fl-22,amt)]};
  p.kneeDir={l:f<0?1:-1,r:f<0?-1:1};p.bend=(p.bend||0)+f*.28*amt;return p}
@@ -44,3 +44,12 @@ function drawLying(x,ch,cx,floorY,s,o={}){const hd=o.headDir??-1,curl=o.curl??0,
 // ---- contact shadows from the actual feet (two pads + body blob), not one fixed ellipse ----
 function feetShadow(x,p,floorY,a=.42){const fw=p._w||null;softShadow(x,p.x,floorY,95*p.s/.66,11,a*.7);
  if(p.feet){for(const k of ['l','r']){const f=p.feet[k],wx=p.x+f[0]*p.s,wy=p.y+(f[1]+34)*p.s,lift=Math.max(0,floorY-wy);if(lift>40*p.s)continue;const k2=1-lift/(40*p.s);x.fillStyle=`rgba(10,6,18,${a*k2})`;x.beginPath();x.ellipse(wx,floorY+2,40*p.s/.66,7,0,0,7);x.fill()}}}
+
+// mixPose(a,b,k): blend pose b into pose a by k (0..1): position, lean, head, hands, feet. Use across an action switch (0.15-0.25 s).
+function mixPose(a,b,k){if(k<=0)return a;if(k>=1)return b;const L2=(u,v)=>u&&v?[lerp(u[0],v[0],k),lerp(u[1],v[1],k)]:(k<.5?u:v);const o=Object.assign({},k<.5?a:b);
+ for(const f of ['x','y','bend','tilt','look','lookY','headX','headY','brow','sad','mouth','open'])if(a[f]!==undefined||b[f]!==undefined)o[f]=lerp(a[f]||0,b[f]||0,k);
+ o.hands={l:L2(a.hands&&a.hands.l,b.hands&&b.hands.l),r:L2(a.hands&&a.hands.r,b.hands&&b.hands.r)};
+ if(a.feet&&b.feet)o.feet={l:L2(a.feet.l,b.feet.l),r:L2(a.feet.r,b.feet.r)};return o}
+// rest the hands on the thighs of a seated pose (arms come down from the shoulders, never into the shirt)
+function lapHands(p,spread=1){const f=p.face||1,far=f>0?'l':'r';p.hands=Object.assign(p.hands||{},{l:soft('l',[-46+f*95*spread,212]),r:soft('r',[46+f*80*spread,214])});
+ p.behind=Object.assign(p.behind||{},{[far]:true});return p}   // the far arm crosses the body: draw it behind the torso

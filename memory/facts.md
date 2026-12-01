@@ -11,6 +11,8 @@
 - ฟิล์มใหม่: index.html โหลด vendor → shared → ไฟล์ของฟิล์ม (ดู films/water/index.html) · เรียก qaCam(cam) ต้น draw
 - กฎผู้ใช้: งานภาพห้ามอ้างว่าผ่านถ้าไม่ได้เรนเดอร์+ดูภาพจริง · เทสให้เรนเดอร์สั้น (~30 วิ) ไม่ต้องเต็มเรื่องถ้าไม่สั่ง
 
+- ตรวจท่าตัวละครก่อนเรนเดอร์ทุกครั้ง: `python3 engine/shared/director.py films/<f> --from --to` หรือ agent `character-director` (กฎใน engine/CHARACTER_DIRECTION.md)
+
 ## Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin)
 - agent-reach 1.6.1: อ่าน YouTube/Reddit/X/GitHub/เว็บ (ห้ามลงจาก PyPI ใช้ GitHub release เท่านั้น)
 - yt-dlp: ดาวน์โหลดวิดีโอ/เสียง
