@@ -21,6 +21,10 @@ export PATH="$HOME/.local/bin:$PATH"
 command -v yt-dlp >/dev/null || uv tool install -q yt-dlp
 command -v whisperx >/dev/null || uv tool install -q --python 3.12 whisperx
 command -v agent-reach >/dev/null || { uv tool install -q https://github.com/Panniantong/Agent-Reach/releases/latest/download/agent-reach.zip && agent-reach setup >/dev/null; }
+# earshot (CLI + listen extra, CPU torch) and skills: earshot, real-sound (Leonxlnx/earshot), real-sfx (Clipwing/skills)
+command -v earshot >/dev/null || uv tool install -q "earshot[listen,measure,images] @ git+https://github.com/Leonxlnx/earshot" --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
+if [ ! -f "$D/earshot/SKILL.md" ] || [ ! -f "$D/real-sound/SKILL.md" ]; then T=$(mktemp -d); git clone -q --depth 1 https://github.com/Leonxlnx/earshot "$T/e" && cp -r "$T/e/skills/earshot" "$T/e/skills/real-sound" "$D/"; rm -rf "$T"; fi
+if [ ! -f "$D/real-sfx/SKILL.md" ]; then T=$(mktemp -d); git clone -q --depth 1 https://github.com/Clipwing/skills "$T/c" && cp -r "$T/c/skills/real-sfx" "$D/" && (cd "$D/real-sfx" && python3 scripts/setup.py init --uisfx --index >/dev/null 2>&1); rm -rf "$T"; fi
 # Thai fonts
 F="$HOME/.local/share/fonts"; mkdir -p "$F"
 for f in sarabun/Sarabun-Regular sarabun/Sarabun-Bold kanit/Kanit-Regular kanit/Kanit-Bold prompt/Prompt-Bold; do
