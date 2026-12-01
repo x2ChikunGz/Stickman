@@ -4,3 +4,4 @@ films/*/audio.wav
 films/*/list.txt
 films/*/film.json
 films/*/audio_v2*.wav
+graphify-out/cache/hook_sessions/
