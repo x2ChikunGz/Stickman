@@ -1,6 +1,6 @@
 # Visual QA — 
 
-frames checked: 2101 (98.0–168.0s)
+frames checked: 1741 (110.0–168.0s)
 
 ## IK reach (arm locked straight, > 8 rig units past reach)
 - ton.r: 123.70-125.47s
