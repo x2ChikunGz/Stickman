@@ -49,6 +49,7 @@ RULES = {  # id: (severity, short Thai/English description)
  "stare":         (1, "ไม่กะพริบตาเกิน 6 วิ / no blink > 6 s"),
  "gaze_back":     (1, "ตามองไปทางหลังตัว / eyes look behind the body"),
  "twin":          (1, "แขนสองข้างท่าเดียวกันเป๊ะนานเกิน 2 วิ / mirrored arms (twinning) > 2 s"),
+ "arm_hidden":    (3, "แขนหายไปทั้งแขน (วาดไว้หลังลำตัวแล้วถูกบัง) / an arm hidden behind the torso"),
  "hand_in_body":  (2, "มือจมเข้าไปในลำตัว / hand buried inside the torso"),
 }
 
@@ -77,6 +78,9 @@ def analyse(frames, cuts):
             # ---- arms ----
             ht = p.get("hands_t") or {}; head = (p.get("headX") or 0, -HR - 20 + (p.get("headY") or 0))
             for k in ("l", "r"):
+                if (p.get("behind") or {}).get(k):
+                    hd0 = (p.get("hand") or {}).get(k)
+                    if hd0 and abs(hd0[0]) < TW/2 + 10 and -20 < hd0[1] < TH + 10: out["arm_hidden"].append((f, n, k))
                 over = (p.get("over") or {}).get(k) or 0
                 if over > 8 and not has(p, "lie"): out["arm_locked"].append((f, n, k))
                 el, hd = (p.get("elbow") or {}).get(k), (p.get("hand") or {}).get(k)

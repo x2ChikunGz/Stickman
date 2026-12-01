@@ -320,14 +320,14 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
      const go=beat(t,115.45,{ant:.15,dur:.01,ft:0,settle:0});if(go.ant>0)crouchPose(p,.2*go.ant);return p};
     const P2=t=>{const w=wRush.at(Math.max(t,115.45)),p={x:w.c[0],y:standY(w.c[1],w.s),s:w.s,face:-1,breath:t*5,look:-.7,lookY:.6,brow:1,sad:.85,mouth:-.4,open:.35};return actRun(p,w)};
     const P3=t=>{const p={x:772,y:standY(RF,.66),s:.66,face:-1,breath:t*4.2,look:-.75,lookY:.7,blink:blinkAt(t,[118.9]),brow:1,sad:.9,mouth:-.45,open:mouthOf('ton',t),tilt:.14};
-     actStop(p,t,116.3);actKneel(p,t,116.3,.5);const kn=ease(seg(t,116.3,116.8));
+     actStop(p,t,116.15);actKneel(p,t,115.95,.55);const kn=ease(seg(t,116.0,116.5));
      const tgt=t<118.6?lie.shoulder:[lie.shoulder[0]-28,lie.shoulder[1]+6];const rest=rig2w(p,[-80,170]);
      actHelp(p,t,[lerp(rest[0],tgt[0],kn),lerp(rest[1],tgt[1],kn)],'l',(t<118.6?1:.35)*kn);    // the lean comes with the knee, not before it
      const ph=ease(seg(t,116.45,116.9));p.hands.r=soft('r',[lerp(-40,-58,ph),lerp(150,-96,ph)]);p.showH.r=true;if(ph>.3)tagAct(p,'phone');return p};
     let p;
     if(t<115.45)p=P1(t);
-    else if(t<116.3)p=mixPose(P1(115.44),P2(t),ease(seg(t,115.45,115.62)));
-    else p=mixPose(P2(116.29),P3(t),ease(seg(t,116.3,116.52)));
+    else if(t<116.0)p=mixPose(P1(115.44),P2(t),ease(seg(t,115.45,115.62)));
+    else p=mixPose(P2(Math.min(t,116.3)),P3(t),ease(seg(t,116.0,116.25)));
     feetShadow(a,p,RF);actor(a,'ton',TON,p,cam,'rgba(220,255,240,1)',-1);
     if(t>=116.3)drawHeld(a,p,'r',propPhone,{grip:'fixed',rot:0,name:'phone'});
     if(t>=116.8)contact('shoulder',h2wB(p,'l'),t<118.6?lie.shoulder:[lie.shoulder[0]-28,lie.shoulder[1]+6]);
@@ -354,7 +354,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    // hands meet over the blanket: both lean in from the hips and shoulders (no locked arms); after contact a small squeeze, then Ton's other hand covers hers
    const M=[668,566];
    const yp={x:YAI_BX,y:470,s:.56,face:1,breath:t*1.4,noLegs:true,look:kf(t,[[133,.2],[134.6,.6]]),lookY:.1,blink:blinkAt(t,[136.8,143.9,148.4]),brow:.4,sad:.55,mouth:t>146.8?.55:.0,open:mouthOf('yai',t),tilt:.14,headY:8,bend:.04};
-   yp.hands={l:soft('l',[60,205]),r:soft('r',[100,205])};yp.behind={l:true};tagAct(yp,'sit');
+   yp.hands={l:soft('l',[118,208]),r:soft('r',[96,214])};tagAct(yp,'sit');
    if(t>146.6){const sq=t>148.2?Math.sin((t-148.2)*3)*4:0;actReach(yp,t,146.6,[M[0]-4,M[1]+sq],'r',.7)}else{actListen(yp,t);actSpeak(yp,t,LN.yai5,null);actSpeak(yp,t,LN.yai6,null)}
    const tp=sitPose(780,880,.66,-1,{breath:t*1.9,look:-.6,lookY:t>146.4&&t<149.6?.5:.2,blink:blinkAt(t,[134.9,141.5,150.2]),brow:.6,sad:.8,mouth:t>148?.2:-.3,open:mouthOf('ton',t),tilt:t>143.8?.12:.04,bend:-.06});
    lapHands(tp);

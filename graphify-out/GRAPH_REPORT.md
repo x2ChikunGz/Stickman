@@ -1,17 +1,17 @@
 # Graph Report - Stickman  (2026-12-01)
 
 ## Corpus Check
-- 63 files · ~26,449 words
+- 64 files · ~26,696 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 30 file(s) not represented in the graph (top: .npy 23, (none) 3, .srt 2)
 
 ## Summary
-- 547 nodes · 904 edges · 40 communities (21 shown, 19 thin omitted)
+- 551 nodes · 907 edges · 42 communities (22 shown, 20 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 11 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a7f20e17`
+- Built from commit: `00789cac`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -48,14 +48,16 @@
 - make_test30.sh
 - qa_film.sh
 - Character director — water 110.0–170.0s (1800 frames)
+- director.py
+- make_test10.sh
 
 ## God Nodes (most connected - your core abstractions)
 1. `Mix` - 34 edges
 2. `draw()` - 25 edges
-3. `Character director — water 110.0–170.0s (1800 frames)` - 17 edges
+3. `Character director — water 113.0–168.0s (1650 frames)` - 18 edges
 4. `ffmpeg()` - 15 edges
 5. `main()` - 15 edges
-6. `Work log` - 13 edges
+6. `Work log` - 14 edges
 7. `main()` - 11 edges
 8. `main()` - 11 edges
 9. `_lp()` - 11 edges
@@ -64,31 +66,31 @@
 ## Surprising Connections (you probably didn't know these)
 - `draw()` --indirect_call--> `propPhone()`  [INFERRED]
   films/water/film.js → engine/shared/props.js
-- `3. Fixes that are now part of the engine` --references--> `actDrink()`  [INFERRED]
-  engine/CHARACTER_DIRECTION.md → engine/shared/actions.js
 - `API` --references--> `otsShoulder()`  [INFERRED]
   engine/STYLE_INK.md → engine/shared/camera.js
 - `Reference read-out (นายจ๋อง, public thumbnail of "บ้านเช่าเดือนละ 1,500 บาท", YouTube r4uM3eFLxng)` --references--> `inkMood()`  [INFERRED]
   engine/STYLE_INK.md → engine/shared/style_ink.js
 - `API` --references--> `otsShoulderInk()`  [INFERRED]
   engine/STYLE_INK.md → engine/shared/style_ink.js
+- `3. Fixes that are now part of the engine` --references--> `actDrink()`  [INFERRED]
+  engine/CHARACTER_DIRECTION.md → engine/shared/actions.js
 
 ## Import Cycles
 - None detected.
 
-## Communities (40 total, 19 thin omitted)
+## Communities (42 total, 20 thin omitted)
 
 ### Community 0 - "Facts"
 Cohesion: 0.29
 Nodes (6): Engine (ใช้อันนี้ทำหนังทุกเรื่อง), Facts, Network gotchas, Setup, Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin), User preferences
 
 ### Community 2 - "Work log"
-Cohesion: 0.14
-Nodes (13): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — Character director (agent + automated pose checker), 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style, 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด" (+5 more)
+Cohesion: 0.13
+Nodes (14): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — Character director (agent + automated pose checker), 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style, 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด" (+6 more)
 
 ### Community 4 - "tts.py"
-Cohesion: 0.06
-Nodes (42): analyse(), has(), ik(), inner(), main(), ranges(), seg_circle(), ff() (+34 more)
+Cohesion: 0.07
+Nodes (30): info(), main(), worker(), browser_args(), ffmpeg(), is_3d(), page_url(), pip() (+22 more)
 
 ### Community 5 - "Mix"
 Cohesion: 0.10
@@ -160,24 +162,28 @@ Nodes (3): BEHIND(), drawPerson(), shade()
 
 ### Community 38 - "Character director — water 110.0–170.0s (1800 frames)"
 Cohesion: 0.11
-Nodes (17): ✓ [!!!] arm_face: แขน/มือพาดผ่านหน้า / arm crosses the face, ✓ [!!] arm_locked: แขนตึงเป็นไม้ (เอื้อมเกินความยาวแขน) / locked straight arm, ✗ [!!!] balance: ยืนเสียสมดุล (ศูนย์ถ่วงไม่อยู่เหนือเท้า) / standing off-balance, Character director — water 110.0–170.0s (1800 frames), ✗ [!!] elbow_closed: ศอกพับเกินสรีระ (< 30°) / elbow over-flexed, ✓ [!!!] float: เท้าลอยจากพื้นทั้งสองข้าง (ไม่ได้เดิน/นั่ง) / both feet off the floor, ✓ [!] frozen: นิ่งเหมือนรูปปั้นเกิน 3 วิ / frozen like a statue > 3 s, ✓ [!] gaze_back: ตามองไปทางหลังตัว / eyes look behind the body (+9 more)
+Nodes (18): ✓ [!!!] arm_face: แขน/มือพาดผ่านหน้า / arm crosses the face, ✓ [!!!] arm_hidden: แขนหายไปทั้งแขน (วาดไว้หลังลำตัวแล้วถูกบัง) / an arm hidden behind the torso, ✓ [!!] arm_locked: แขนตึงเป็นไม้ (เอื้อมเกินความยาวแขน) / locked straight arm, ✗ [!!!] balance: ยืนเสียสมดุล (ศูนย์ถ่วงไม่อยู่เหนือเท้า) / standing off-balance, Character director — water 113.0–168.0s (1650 frames), ✗ [!!] elbow_closed: ศอกพับเกินสรีระ (< 30°) / elbow over-flexed, ✓ [!!!] float: เท้าลอยจากพื้นทั้งสองข้าง (ไม่ได้เดิน/นั่ง) / both feet off the floor, ✓ [!] frozen: นิ่งเหมือนรูปปั้นเกิน 3 วิ / frozen like a statue > 3 s (+10 more)
+
+### Community 40 - "director.py"
+Cohesion: 0.19
+Nodes (12): analyse(), has(), ik(), inner(), main(), ranges(), seg_circle(), ff() (+4 more)
 
 ## Knowledge Gaps
 - **1 isolated node(s):** `STICKMAN_SCRIPTS`
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 273 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **19 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 277 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **20 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `ffmpeg()` connect `tts.py` to `Mix`?**
-  _High betweenness centrality (0.008) - this node is a cross-community bridge._
+  _High betweenness centrality (0.007) - this node is a cross-community bridge._
 - **What connects `STICKMAN_SCRIPTS` to the rest of the system?**
   _1 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Work log` be split into smaller, more focused modules?**
-  _Cohesion score 0.14285714285714285 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
 - **Should `tts.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.05653912050256996 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06817513958272113 - nodes in this community are weakly interconnected._
 - **Should `Mix` be split into smaller, more focused modules?**
   _Cohesion score 0.09929078014184398 - nodes in this community are weakly interconnected._
 - **Should `film.js` be split into smaller, more focused modules?**

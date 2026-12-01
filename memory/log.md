@@ -1,5 +1,11 @@
 # Work log
 
+## 2026-12-02 — Fix regression from director pass + 10 s test
+- User: "after" looked worse (one arm missing, stiff). Cause: far arm drawn behind the opaque ink torso = invisible arm; kneel started only after the run ended (dead stop)
+- Fix: lapHands puts both hands on the knees in front (no behind); Yai bed hands same; kneel starts on the last step (115.95) and blends 116.0-116.25; director gained rule arm_hidden (!!!)
+- Lesson: a checker passing is not proof — always look at the frames; never hide a limb to satisfy a rule
+- Test: films/water/test/test10-master.mp4 / -delivery.mp4 (shots 8,10,12 re-rendered), sheet qa/test10_motion.jpg
+
 ## 2026-12-01 — Character director (agent + automated pose checker)
 - Research (body mechanics, joint ROM, blink rates) → engine/CHARACTER_DIRECTION.md (rules with numbers + sources)
 - engine/shared/report_ext.js (richer per-frame report), engine/shared/director.py (16 rules: knee_backward, arm_face, balance, float, elbow/knee closed, arm_locked, hand_in_body, neck, spine, pop, frozen, stare, gaze_back, twin), .claude/agents/character-director.md

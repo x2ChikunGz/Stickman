@@ -51,5 +51,5 @@ function mixPose(a,b,k){if(k<=0)return a;if(k>=1)return b;const L2=(u,v)=>u&&v?[
  o.hands={l:L2(a.hands&&a.hands.l,b.hands&&b.hands.l),r:L2(a.hands&&a.hands.r,b.hands&&b.hands.r)};
  if(a.feet&&b.feet)o.feet={l:L2(a.feet.l,b.feet.l),r:L2(a.feet.r,b.feet.r)};return o}
 // rest the hands on the thighs of a seated pose (arms come down from the shoulders, never into the shirt)
-function lapHands(p,spread=1){const f=p.face||1,far=f>0?'l':'r';p.hands=Object.assign(p.hands||{},{l:soft('l',[-46+f*95*spread,212]),r:soft('r',[46+f*80*spread,214])});
- p.behind=Object.assign(p.behind||{},{[far]:true});return p}   // the far arm crosses the body: draw it behind the torso
+function lapHands(p,spread=1){const f=p.face||1;   // both hands rest on the knees, out in front of the shirt (both arms stay visible)
+ p.hands=Object.assign(p.hands||{},{l:soft('l',[f*126*spread,206]),r:soft('r',[f*112*spread,214])});if(p.behind){delete p.behind.l;delete p.behind.r}return p}
