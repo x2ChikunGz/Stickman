@@ -1,0 +1,58 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TH,Sarabun,54,&H00FFFFFF,&H00FFFFFF,&H00140A1C,&H96000000,-1,0,0,0,100,100,0,0,1,3.4,1.6,2,200,200,104,1
+Style: EN,Sarabun,38,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,0,0,0,100,100,0,0,1,2.6,1.2,2,200,200,52,1
+Style: ENF,Sarabun,36,&H00B8E8FF,&H00FFFFFF,&H00140A1C,&H96000000,0,-1,0,0,100,100,0,0,1,2.6,1.2,2,200,200,52,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.10,0:00:06.91,TH,,0,0,0,,{\fad(80,120)}อีกแล้ว… น้ำขวดเดียว
+Dialogue: 0,0:00:03.10,0:00:06.91,EN,,0,0,0,,{\fad(80,120)}Again… one bottle of water.
+Dialogue: 0,0:00:07.90,0:00:13.19,TH,,0,0,0,,{\fad(80,120)}ยายห้อง 1204 อีกแล้วเหรอ? ค่าส่งแพงกว่าน้ำอีกนะเว้ย
+Dialogue: 0,0:00:07.90,0:00:13.19,EN,,0,0,0,,{\fad(80,120)}Room 1204 again? The delivery fee costs more than the water.
+Dialogue: 0,0:00:13.20,0:00:16.65,TH,,0,0,0,,{\fad(80,120)}สามสิบคืนติดแล้ว ตีสองตรงเป๊ะ
+Dialogue: 0,0:00:13.20,0:00:16.65,EN,,0,0,0,,{\fad(80,120)}Thirty nights straight. 2 a.m. on the dot.
+Dialogue: 0,0:00:16.80,0:00:22.74,TH,,0,0,0,,{\fad(80,120)}สงสัยแกล้งไรเดอร์… หรือไม่ก็… ผีนะแก
+Dialogue: 0,0:00:16.80,0:00:22.74,EN,,0,0,0,,{\fad(80,120)}She's messing with riders… or maybe… she's a ghost.
+Dialogue: 0,0:00:36.90,0:00:40.23,TH,,0,0,0,,{\fad(80,120)}มาแล้วเหรอลูก ฝนตกหนักไหม
+Dialogue: 0,0:00:36.90,0:00:40.23,EN,,0,0,0,,{\fad(80,120)}You made it, dear. Is it raining hard?
+Dialogue: 0,0:00:40.20,0:00:42.70,TH,,0,0,0,,{\fad(80,120)}นิดหน่อยครับยาย เจ็ดบาทครับ
+Dialogue: 0,0:00:40.20,0:00:42.70,EN,,0,0,0,,{\fad(80,120)}Just a little. That's seven baht.
+Dialogue: 0,0:00:42.70,0:00:47.15,TH,,0,0,0,,{\fad(80,120)}จ้ะ… หนึ่ง… สอง… สาม…
+Dialogue: 0,0:00:42.70,0:00:47.15,EN,,0,0,0,,{\fad(80,120)}Okay… one… two… three…
+Dialogue: 0,0:00:47.10,0:00:49.53,TH,,0,0,0,,{\fad(80,120)}ยายครับ ผมมีออเดอร์ต่อนะครับ
+Dialogue: 0,0:00:47.10,0:00:49.53,EN,,0,0,0,,{\fad(80,120)}Ma'am, I've got another order waiting.
+Dialogue: 0,0:00:49.50,0:00:53.60,TH,,0,0,0,,{\fad(80,120)}จ้ะ ๆ ขับรถดี ๆ นะลูก กินข้าวหรือยัง
+Dialogue: 0,0:00:49.50,0:00:53.60,EN,,0,0,0,,{\fad(80,120)}Yes, yes. Ride safe, dear. Have you eaten?
+Dialogue: 0,0:01:06.90,0:01:09.51,TH,,0,0,0,,{\fad(80,120)}กินแล้วครับยาย วันนี้ข้าวมันไก่
+Dialogue: 0,0:01:06.90,0:01:09.51,EN,,0,0,0,,{\fad(80,120)}I have. Chicken rice tonight.
+Dialogue: 0,0:01:09.50,0:01:10.92,TH,,0,0,0,,{\fad(80,120)}ดีจ้ะ
+Dialogue: 0,0:01:09.50,0:01:10.92,EN,,0,0,0,,{\fad(80,120)}Good.
+Dialogue: 0,0:01:18.90,0:01:22.56,TH,,0,0,0,,{\fad(80,120)}ดีแล้วไง คืนนี้ไม่ต้องไปส่งน้ำขวดเดียว
+Dialogue: 0,0:01:18.90,0:01:22.56,EN,,0,0,0,,{\fad(80,120)}Lucky you. No one-bottle run tonight.
+Dialogue: 0,0:01:25.90,0:01:28.07,TH,,0,0,0,,{\fad(80,120)}ยายไม่เคยพลาดเลยนะ
+Dialogue: 0,0:01:25.90,0:01:28.07,EN,,0,0,0,,{\fad(80,120)}She's never missed a night.
+Dialogue: 0,0:01:41.70,0:01:43.67,TH,,0,0,0,,{\fad(80,120)}ยายครับ! ยาย!
+Dialogue: 0,0:01:41.70,0:01:43.67,EN,,0,0,0,,{\fad(80,120)}Ma'am! Ma'am!
+Dialogue: 0,0:01:47.70,0:01:50.84,TH,,0,0,0,,{\fad(80,120)}ห้องนี้ยายแกอยู่คนเดียวนะ
+Dialogue: 0,0:01:47.70,0:01:50.84,EN,,0,0,0,,{\fad(80,120)}She lives alone in there.
+Dialogue: 0,0:01:53.90,0:01:58.76,TH,,0,0,0,,{\fad(80,120)}ฮัลโหล 1669 ใช่ไหมครับ! มีคนแก่ล้มหมดสติ ห้อง 1204 ครับ!
+Dialogue: 0,0:01:53.90,0:01:58.76,EN,,0,0,0,,{\fad(80,120)}Hello, 1669? An elderly woman's collapsed. Room 1204!
+Dialogue: 0,0:02:14.90,0:02:17.31,TH,,0,0,0,,{\fad(80,120)}ยายไม่ได้หิวน้ำหรอกลูก
+Dialogue: 0,0:02:14.90,0:02:17.31,EN,,0,0,0,,{\fad(80,120)}I was never thirsty, dear.
+Dialogue: 0,0:02:17.90,0:02:24.02,TH,,0,0,0,,{\fad(80,120)}ยายแค่อยากรู้… ถ้าคืนไหนยายไม่เปิดประตู… จะมีใครรู้ไหม
+Dialogue: 0,0:02:17.90,0:02:24.02,EN,,0,0,0,,{\fad(80,120)}I just wanted to know… if one night I didn't open the door… would anyone notice?
+Dialogue: 0,0:02:25.90,0:02:27.71,TH,,0,0,0,,{\fad(80,120)}ผมรู้ครับยาย
+Dialogue: 0,0:02:25.90,0:02:27.71,EN,,0,0,0,,{\fad(80,120)}I noticed.
+Dialogue: 0,0:02:40.40,0:02:42.75,TH,,0,0,0,,{\fad(80,120)}คืนนี้ผมไม่รีบครับ
+Dialogue: 0,0:02:40.40,0:02:42.75,EN,,0,0,0,,{\fad(80,120)}I'm in no rush tonight.
+Dialogue: 0,0:00:01.20,0:00:06.80,ENF,,0,0,0,,{\fad(120,160)}NEW ORDER · Room 1204 · Drinking water ×1 (฿7) · Delivery ฿25
+Dialogue: 0,0:02:33.00,0:02:37.80,ENF,,0,0,0,,{\fad(120,160)}Room 1204 · Drinking water ×1 · Note: “No rush, dear.”
+Dialogue: 0,0:02:50.00,0:02:57.50,ENF,,0,0,0,,{\fad(120,160)}About 1 in 8 Thai seniors lives alone. (National Statistical Office, 2024)

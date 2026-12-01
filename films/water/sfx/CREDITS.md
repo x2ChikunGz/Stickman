@@ -1,0 +1,17 @@
+- `knock.mp3`: "Knock on Door/Wood | Knocking 3 Times on Wood.mp3" by sukondi (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/sukondi/sounds/553297/
+- `knock4.mp3`: "4 Door Knocks" by prueslove (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/prueslove/sounds/586974/
+- `coins.mp3`: "handful-of-coins-008" by ilyaShevelev (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/ilyaShevelev/sounds/847351/
+- `moto.mp3`: "Motorcycle - Ducati" by Vrymaa (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Vrymaa/sounds/737755/
+- `siren.mp3`: "Ambulance Sirene Spain Almeria" by Lommacat (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Lommacat/sounds/724014/
+- `fridge.mp3`: "Open_Fridge.wav" by ken788 (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/ken788/sounds/386772/
+- `keys.mp3`: "Jingling of Keys" by Jarebear1223 (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Jarebear1223/sounds/618539/
+- `ding.mp3`: "Phone.ogg" by egomassive (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/egomassive/sounds/536748/
+- `bodyfall.mp3`: "Falling body hits the floor" by courtneyeck (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/courtneyeck/sounds/673424/
+- `rain.mp3`: "heavy_rain_outside" by Gustavo_C (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Gustavo_C/sounds/768870/
+- `fluor.mp3`: "SFX-Room Light, Fluroscent, Hum" by soundandmelodies (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/soundandmelodies/sounds/776265/
+- `monitor.mp3`: "beeps for heart monitor.wav" by vestibule-door (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/vestibule-door/sounds/668978/
+- `crickets.mp3`: "Quiet summer night tone with steady close crickets and other animal calls 1" by leonelmail (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/leonelmail/sounds/579572/
+- `bottlecap.mp3`: "Open_a_plastic_bottle.wav" by martingunchev (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/martingunchev/sounds/346060/
+- `doorclose.mp3`: "Door closing, modern apartment, springy #02" by JapanYoshiTheGamer (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/JapanYoshiTheGamer/sounds/648806/
+- `motopass.mp3`: "Small Motorbike Passing By" by IENBA (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/IENBA/sounds/828204/
+- `vespa.mp3`: "Vespa Driveby Tunnel" by qubodup (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/qubodup/sounds/861358/

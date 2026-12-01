@@ -12,15 +12,15 @@
     "semantic_hash": ""
   },
   "memory/facts.md": {
-    "mtime": 1796106707.039136,
-    "seen": 1796106707.9354844,
-    "ast_hash": "c3c120d36b93d00f688bfb56dc0816bf",
+    "mtime": 1796110675.3835156,
+    "seen": 1796110695.2622297,
+    "ast_hash": "d273648b2319e36a2c9b717ba4347eb1",
     "semantic_hash": ""
   },
   "memory/log.md": {
-    "mtime": 1796106707.0386252,
-    "seen": 1796106707.9354856,
-    "ast_hash": "4b170eb4d756c5cc63d1deefca978175",
+    "mtime": 1796107668.7354224,
+    "seen": 1796110695.2622309,
+    "ast_hash": "92b41c04635f1845f74687aa92cb65a4",
     "semantic_hash": ""
   },
   "tools/openverse_sfx.py": {
@@ -597,6 +597,366 @@
     "mtime": 1796106356.766369,
     "seen": 1796106707.9355757,
     "ast_hash": "cd055340aa4ace63e59bd6ea22a9f724",
+    "semantic_hash": ""
+  },
+  "films/water/audio_mix.py": {
+    "mtime": 1796110642.021478,
+    "seen": 1796110695.2621737,
+    "ast_hash": "969f23946698e44c3047ce9fba94b4f2",
+    "semantic_hash": ""
+  },
+  "films/water/chars.js": {
+    "mtime": 1796025235.0000124,
+    "seen": 1796110695.2621756,
+    "ast_hash": "0132879728826b2c3f92de8b5b6aefc2",
+    "semantic_hash": ""
+  },
+  "films/water/core.js": {
+    "mtime": 1796025235.000027,
+    "seen": 1796110695.2621768,
+    "ast_hash": "75a10212a3608b35e9163bbdcce21ef5",
+    "semantic_hash": ""
+  },
+  "films/water/film.js": {
+    "mtime": 1796110642.0222108,
+    "seen": 1796110695.262178,
+    "ast_hash": "1703796436511d84f04d0b690759906f",
+    "semantic_hash": ""
+  },
+  "films/water/lines.js": {
+    "mtime": 1796110014.7073505,
+    "seen": 1796110695.2621791,
+    "ast_hash": "56c9a259b9c1888efaed8cd76fc9fc1e",
+    "semantic_hash": ""
+  },
+  "films/water/motion.js": {
+    "mtime": 1796025235.000045,
+    "seen": 1796110695.2622035,
+    "ast_hash": "c577e281a02eec55bdf2064f1e00b1ae",
+    "semantic_hash": ""
+  },
+  "films/water/props.js": {
+    "mtime": 1796025235.0000541,
+    "seen": 1796110695.2622046,
+    "ast_hash": "4a965aeafd1859203ed04269d0c94e90",
+    "semantic_hash": ""
+  },
+  "films/water/sets/cafe.js": {
+    "mtime": 1796025235.0000792,
+    "seen": 1796110695.2622066,
+    "ast_hash": "0c53183c33c69b3821432c44acb58597",
+    "semantic_hash": ""
+  },
+  "films/water/sets/room.js": {
+    "mtime": 1796025235.0000923,
+    "seen": 1796110695.2622077,
+    "ast_hash": "1d10d79cc8f07d6c4a2a09e26010421e",
+    "semantic_hash": ""
+  },
+  "films/water/sets/street.js": {
+    "mtime": 1796025235.0001042,
+    "seen": 1796110695.2622092,
+    "ast_hash": "bdafb5f80fc1a85e314aeb9df27aed6e",
+    "semantic_hash": ""
+  },
+  "films/water/sets/symbolic.js": {
+    "mtime": 1796025235.0001154,
+    "seen": 1796110695.2622104,
+    "ast_hash": "e982254c0676045b8c4c4da611fd7987",
+    "semantic_hash": ""
+  },
+  "films/water/timeline.py": {
+    "mtime": 1796110012.6441894,
+    "seen": 1796110695.262211,
+    "ast_hash": "90cec81efb7252d641ee8201926df2b6",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines.json": {
+    "mtime": 1796109956.5412676,
+    "seen": 1796110695.262212,
+    "ast_hash": "d01efc8a625523357cf41bd81b7f76a9",
+    "semantic_hash": ""
+  },
+  "films/water/vo/split.py": {
+    "mtime": 1796109954.7006824,
+    "seen": 1796110695.2622135,
+    "ast_hash": "59bc07c9f1c664a55d4ed4ba52ec7579",
+    "semantic_hash": ""
+  },
+  "films/water/TOPIC.md": {
+    "mtime": 1796109523.4641602,
+    "seen": 1796110695.2622242,
+    "ast_hash": "31ea4a9f801ba49642585e304d1e11d3",
+    "semantic_hash": ""
+  },
+  "films/water/index.html": {
+    "mtime": 1796110014.7142642,
+    "seen": 1796110695.2622252,
+    "ast_hash": "c1e65ecf7a6834cdc25c4b6940104a10",
+    "semantic_hash": ""
+  },
+  "films/water/music/CREDITS.md": {
+    "mtime": 1796110686.3507037,
+    "seen": 1796110695.262226,
+    "ast_hash": "d0a28b938e9bd0d9084734ff0c1154c3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/CREDITS.md": {
+    "mtime": 1796110558.1202219,
+    "seen": 1796110695.2622273,
+    "ast_hash": "04feb70489ee3679ecc97340b8047dfd",
+    "semantic_hash": ""
+  },
+  "films/water/music/bittersweet.mp3": {
+    "mtime": 1796109605.124165,
+    "seen": 1796110695.2622395,
+    "ast_hash": "de87d3dae565ba2e55a2e4a779fbd565",
+    "semantic_hash": ""
+  },
+  "films/water/music/emotional.mp3": {
+    "mtime": 1796109743.3961732,
+    "seen": 1796110695.2622402,
+    "ast_hash": "1ceb5ba060b8d34c88119d622751bbbb",
+    "semantic_hash": ""
+  },
+  "films/water/music/melancholic.mp3": {
+    "mtime": 1796109724.2001722,
+    "seen": 1796110695.2622416,
+    "ast_hash": "3979beb5549beaec645bc193cabde848",
+    "semantic_hash": ""
+  },
+  "films/water/music/sleepy.mp3": {
+    "mtime": 1796109664.3161685,
+    "seen": 1796110695.262243,
+    "ast_hash": "15dc3896a74916356aba1dbe5192de00",
+    "semantic_hash": ""
+  },
+  "films/water/music/uncertain.mp3": {
+    "mtime": 1796109691.6561704,
+    "seen": 1796110695.2622437,
+    "ast_hash": "24b26f687d07887e40afc5dc0d8cf14a",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/bodyfall.mp3": {
+    "mtime": 1796110514.5682192,
+    "seen": 1796110695.262245,
+    "ast_hash": "53efd6c902f6bfba9ae4a89b241135e3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/bottlecap.mp3": {
+    "mtime": 1796110547.1682212,
+    "seen": 1796110695.2622457,
+    "ast_hash": "31f5a5274176ff777af2c60ac7e92cd3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/coins.mp3": {
+    "mtime": 1796110505.1882186,
+    "seen": 1796110695.2622466,
+    "ast_hash": "ae219d63a02fa2b5a4d77ce4faf926ee",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/crickets.mp3": {
+    "mtime": 1796110546.1762211,
+    "seen": 1796110695.2622473,
+    "ast_hash": "3631b7d646cd9f8252b49bf4a0d3d0c6",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/ding.mp3": {
+    "mtime": 1796110513.632219,
+    "seen": 1796110695.2622488,
+    "ast_hash": "c563c1d9a1a24c7b6ba88222a33cda08",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/doorclose.mp3": {
+    "mtime": 1796110547.992221,
+    "seen": 1796110695.26225,
+    "ast_hash": "c7d688297fe993a582fad1a43798ea06",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/fluor.mp3": {
+    "mtime": 1796110530.4322202,
+    "seen": 1796110695.262251,
+    "ast_hash": "a16711e39031d688eaaf84f224bf62b8",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/fridge.mp3": {
+    "mtime": 1796110511.8682191,
+    "seen": 1796110695.2622519,
+    "ast_hash": "e8315d153e98f64c816783fcf63d41c3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/keys.mp3": {
+    "mtime": 1796110512.872219,
+    "seen": 1796110695.2622528,
+    "ast_hash": "34d92d277b667c56bf3b771c7c080a48",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/knock.mp3": {
+    "mtime": 1796110503.3762186,
+    "seen": 1796110695.2622535,
+    "ast_hash": "106366d610872d98dec8466b15bb0a08",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/knock4.mp3": {
+    "mtime": 1796110504.4002185,
+    "seen": 1796110695.2622545,
+    "ast_hash": "f8c2448a597ec99d22b2a8d64688e591",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/monitor.mp3": {
+    "mtime": 1796110531.2522202,
+    "seen": 1796110695.2622557,
+    "ast_hash": "69461ebbd6af5b450c594b0cd579a972",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/moto.mp3": {
+    "mtime": 1796110506.9362187,
+    "seen": 1796110695.2622564,
+    "ast_hash": "cd13442e76acb3ead8020f39e9eb67c7",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/motopass.mp3": {
+    "mtime": 1796110553.2402215,
+    "seen": 1796110695.262257,
+    "ast_hash": "19b8b4118b989e00916e2f1f1cc3af07",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/rain.mp3": {
+    "mtime": 1796110522.4602196,
+    "seen": 1796110695.2622578,
+    "ast_hash": "685ca798f88c47574e1ce80d1186af19",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/siren.mp3": {
+    "mtime": 1796110510.928219,
+    "seen": 1796110695.262259,
+    "ast_hash": "e3ac18e336a4ccd1d2fa63210cec4168",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/vespa.mp3": {
+    "mtime": 1796110558.1202219,
+    "seen": 1796110695.2622597,
+    "ast_hash": "40776c27f233a799089007886a0c59db",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird1.wav": {
+    "mtime": 1796109956.288186,
+    "seen": 1796110695.2622604,
+    "ast_hash": "1c08d1b4b285c685a9da622aeb118513",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird2.wav": {
+    "mtime": 1796109956.344186,
+    "seen": 1796110695.2622612,
+    "ast_hash": "5c2309816c1ecc37f1ef1c13b132d2fd",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird3.wav": {
+    "mtime": 1796109956.400186,
+    "seen": 1796110695.262262,
+    "ast_hash": "8508cd8280782eea875e9786196ee724",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/guard1.wav": {
+    "mtime": 1796109956.536186,
+    "seen": 1796110695.2622628,
+    "ast_hash": "1fa594c3e72f4443aaef48d63c9c7caa",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton1.wav": {
+    "mtime": 1796109955.020186,
+    "seen": 1796110695.2622638,
+    "ast_hash": "1f95f4e6f0a9bd0737c6e321f765405e",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton10.wav": {
+    "mtime": 1796109955.568186,
+    "seen": 1796110695.2622647,
+    "ast_hash": "0c0d37c753cc8ca2988e52c6cbed54c4",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton2.wav": {
+    "mtime": 1796109955.096186,
+    "seen": 1796110695.2622657,
+    "ast_hash": "120ae151500044b60b0c0ba1246268f8",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton3.wav": {
+    "mtime": 1796109955.152186,
+    "seen": 1796110695.2622666,
+    "ast_hash": "605ebdb17a2a2ea361f890c197364bb0",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton4.wav": {
+    "mtime": 1796109955.224186,
+    "seen": 1796110695.2622674,
+    "ast_hash": "94689b01c0735e1a4d079feab310c0e5",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton5.wav": {
+    "mtime": 1796109955.276186,
+    "seen": 1796110695.2622683,
+    "ast_hash": "dfacb20083e899efe49530197e0d8cb3",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton6.wav": {
+    "mtime": 1796109955.328186,
+    "seen": 1796110695.2622693,
+    "ast_hash": "d6c0255e95684034b912e5d6a68a19cf",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton7.wav": {
+    "mtime": 1796109955.368186,
+    "seen": 1796110695.2622702,
+    "ast_hash": "8a79c3ab6db9b64e01dced1766a78936",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton8.wav": {
+    "mtime": 1796109955.444186,
+    "seen": 1796110695.262271,
+    "ast_hash": "bdf9d4b1b0015644d2c46268dade8c36",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton9.wav": {
+    "mtime": 1796109955.500186,
+    "seen": 1796110695.262272,
+    "ast_hash": "8422041a0e37ddd12d7e2f0b9a93407c",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai1.wav": {
+    "mtime": 1796109955.792186,
+    "seen": 1796110695.2622728,
+    "ast_hash": "e03289f7087ad32ad1e92db8f2f3876d",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai2.wav": {
+    "mtime": 1796109955.852186,
+    "seen": 1796110695.262274,
+    "ast_hash": "f0d972e8107fd18ecf548d7bb3612291",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai3.wav": {
+    "mtime": 1796109955.912186,
+    "seen": 1796110695.2622747,
+    "ast_hash": "5c48c6389c7593e0638558fc25dcc780",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai4.wav": {
+    "mtime": 1796109955.960186,
+    "seen": 1796110695.2622757,
+    "ast_hash": "d8febfa208666cd11e33d9adf2401a69",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai5.wav": {
+    "mtime": 1796109956.020186,
+    "seen": 1796110695.2622764,
+    "ast_hash": "e768724000d197ddeda579c941721b5f",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai6.wav": {
+    "mtime": 1796109956.088186,
+    "seen": 1796110695.2622774,
+    "ast_hash": "f29d34384481d40f726d6d1226afe2cf",
     "semantic_hash": ""
   }
 }
