@@ -40,7 +40,7 @@
 - 1:26.0 | ต้น (ไรเดอร์) | ยายไม่เคยพลาดเลยนะ | She's never missed a night.
 - 1:41.8 | ต้น (ไรเดอร์) | ยายครับ! ยาย! | Ma'am! Ma'am!
 - 1:47.8 | ยาม | ห้องนี้ยายแกอยู่คนเดียวนะ | She lives alone in there.
-- 1:54.0 | ต้น (ไรเดอร์) | ฮัลโหล 1669 ใช่ไหมครับ! มีคนแก่ล้มหมดสติ ห้อง 1204 ครับ! | Hello, 1669? An elderly woman's collapsed. Room 1204!
+- 1:56.6 | ต้น (ไรเดอร์) | ฮัลโหล 1669 ใช่ไหมครับ! มีคนแก่ล้มหมดสติ ห้อง 1204 ครับ! | Hello, 1669? An elderly woman's collapsed. Room 1204!
 - 2:15.0 | ยาย | ยายไม่ได้หิวน้ำหรอกลูก | I was never thirsty, dear.
 - 2:18.0 | ยาย | ยายแค่อยากรู้… ถ้าคืนไหนยายไม่เปิดประตู… จะมีใครรู้ไหม | I just wanted to know… if one night I didn't open the door… would anyone notice?
 - 2:26.0 | ต้น (ไรเดอร์) | ผมรู้ครับยาย | I noticed.
