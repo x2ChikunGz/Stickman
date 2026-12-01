@@ -185,7 +185,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    const x0=L.gnd.getContext("2d");
    const bp=sitPose(1180,SOI_Y,.66,-1,{breath:t*2,look:-.45,lookY:.05,blink:blinkAt(t,[9.4,15.2,20.1,80.3,84.4]),brow:0,sad:-.1,mouth:s===1?.4:.2,open:mouthOf('bird',t),tilt:-.04});
    const lg=t>17.0&&t<18.6;if(lg){bp.laugh=true;bp.bend=.12*Math.sin((t-17)*9)+.1;bp.tilt=.15;bp.hands={l:toRig(bp,[1180-80,SOI_Y-120])};bp.showH={l:true}}
-   else bp.hands={l:[-110,200],r:[-60,210]};
+   else bp.hands={l:[-110,195],r:[-15,195]};
    if(s===5&&t>79&&t<82.3){bp.hands={l:[-150,60]};bp.showH={l:true}}
    stool(x0,1186,SOI_Y,.72);softShadow(a,1180,SOI_Y,80,9);actor(a,'bird',BIRD,bp,cam,'rgba(255,214,150,1)',-1);
    let p;const ots=C_.ots==='ton';
@@ -293,8 +293,8 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
     const tp=sitPose(1235,CF,.62,-1,{breath:t*1.8,look:-.5,lookY:.05,blink:blinkAt(t,[159.6,166.2]),brow:0,sad:-.2,mouth:.5,open:mouthOf('ton',t),bend:-.04+(drinkT?.06:0),tilt:drinkT?.18:0});
     const yp=sitPose(800,CF,.56,1,{breath:t*1.6,look:.55,lookY:.05,blink:blinkAt(t,[161.3,165.4]),brow:.05,sad:-.2,mouth:.75,tilt:drinkY?-.12:.06,headY:6,bend:.1,knee:10});
     const kt=drinkT?ease(seg(t,163.2,163.6))*(1-ease(seg(t,165.4,165.8))):0,ky=drinkY?ease(seg(t,163.6,164))*(1-ease(seg(t,165.8,166.2))):0;
-    tp.hands={r:[lerp(-90,-55,kt),lerp(200,-70,kt)],l:[-100,205]};tp.showH={r:true};
-    yp.hands={r:[lerp(95,55,ky),lerp(200,-70,ky)],l:[90,205]};yp.showH={r:true};
+    tp.hands={r:[lerp(-60,-55,kt),lerp(190,-70,kt)],l:[-100,200]};tp.showH={r:true};
+    yp.hands={r:[lerp(70,55,ky),lerp(185,-70,ky)],l:[40,185]};yp.showH={r:true};
     seatChair(a,tp.x+6,CF,SEAT_H*.62,-1);seatChair(a,yp.x-6,CF,SEAT_H*.56,1);softShadow(a,tp.x,CF,100,10);softShadow(a,yp.x,CF,90,10);
     actor(a,'ton',TON,tp,cam,'rgba(255,214,150,1)',-1);actor(a,'yai',YAI,yp,cam,'rgba(255,214,150,1)',1);
     const th=h2wB(tp,'r'),yh=h2wB(yp,'r');bottle(a,th[0]-4,th[1]+38,.48);bottle(a,yh[0]+4,yh[1]+36,.44);contact('bottleT',th,th);contact('bottleY',yh,yh);
@@ -343,9 +343,9 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    x.fillStyle='#9DB3AE';x.fillRect(-200,60,700,8);for(let i=0;i<7;i++){const g=x.createLinearGradient(-180+i*60,0,-130+i*60,0);g.addColorStop(0,'#C9DDD6');g.addColorStop(1,'#A9C3BB');x.fillStyle=g;x.fillRect(-180+i*60,68,62,820)}
    const M=[660,562];const ry=ease(seg(t,146.8,147.6)),rt=ease(seg(t,147.2,147.9));
    const yp={x:YAI_BX,y:470,s:.56,face:1,breath:t*1.4,noLegs:true,look:kf(t,[[133,.2],[134.6,.6]]),lookY:.1,blink:blinkAt(t,[136.8,143.9,148.4]),brow:.4,sad:.55,mouth:t>146.8?.55:.0,open:mouthOf('yai',t),tilt:.14,headY:8,bend:.05};
-   const yRest=[100,215],yT=toRig(yp,M);yp.hands={r:[lerp(yRest[0],yT[0],ry),lerp(yRest[1],yT[1],ry)],l:[60,215]};yp.showH={r:ry>.05};
+   const yRest=[60,200],yT=toRig(yp,M);yp.hands={r:[lerp(yRest[0],yT[0],ry),lerp(yRest[1],yT[1],ry)],l:[20,190]};yp.showH={r:ry>.05};
    const tp=sitPose(780,880,.66,-1,{breath:t*1.9,look:-.6,lookY:t>146.4&&t<149.6?.5:.2,blink:blinkAt(t,[134.9,141.5,150.2]),brow:.6,sad:.8,mouth:t>148?.2:-.3,open:mouthOf('ton',t),tilt:t>143.8?.12:.04,bend:-.08-.1*rt});
-   const tRest=[-100,205],tT=toRig(tp,[M[0]+6,M[1]-8]);tp.hands={l:[lerp(tRest[0],tT[0],rt),lerp(tRest[1],tT[1],rt)],r:[-90,210]};tp.showH={l:rt>.05};
+   const tRest=[-100,205],tT=toRig(tp,[M[0]+6,M[1]-8]);tp.hands={l:[lerp(tRest[0],tT[0],rt),lerp(tRest[1],tT[1],rt)],r:[-30,190]};tp.showH={l:rt>.05};
    if(!(C_.ots==='yai'))actor(a,'yai',YAI,yp,cam,'rgba(255,236,200,1)',1);
    const f=layer('fg',cam);bedFront(f);
    const f2=layer('fg2',cam);seatChair(f2,tp.x+6,880,SEAT_H*.66,-1,'#8E96A0');softShadow(f2,tp.x,880,110,12);if(C_.ots!=='ton')actor(f2,'ton',TON,tp,cam,'rgba(255,236,200,1)',-1);
