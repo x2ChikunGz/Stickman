@@ -75,6 +75,7 @@ for t in EV.get("fridge", []): play("sfx/fridge.mp3", t, .7, .2)
 for t in EV.get("reveal", []): play(f"{LIB}/heart/heart_boom_wav_135357.mp3", t, .35, 0, 1500, wet=.4)
 for t in EV.get("cap", []): play("sfx/bottlecap.mp3", t, .5, .1, dur=1.0)
 for t in EV.get("card", []): play(f"{LIB}/whoosh/whoosh_swinging_staff_whoosh_low_03_wav_422495.mp3", t - .2, .3)
+for t in EV.get("setup", []): play(f"{LIB}/whoosh/whoosh_jacket_cloth_rustle_3_494789.mp3", t - .06, .14, .2, 7000, dur=.5, fout=.2)
 # accents on cuts that have no event of their own
 for i, c in enumerate(SC[1:-1], 1):
     if i in (1, 3, 5, 7, 10, 12): play(f"{LIB}/whoosh/whoosh_jacket_cloth_rustle_3_494789.mp3", c - .1, .25, .3 if i % 2 else -.3)

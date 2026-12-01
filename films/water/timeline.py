@@ -20,7 +20,7 @@ SCRIPT = [
     ("ton6", 86.0, "ยายไม่เคยพลาดเลยนะ", "She's never missed a night."),
     ("ton7", 101.8, "ยายครับ! ยาย!", "Ma'am! Ma'am!"),
     ("guard1", 107.8, "ห้องนี้ยายแกอยู่คนเดียวนะ", "She lives alone in there."),
-    ("ton8", 114.0, "ฮัลโหล 1669 ใช่ไหมครับ! มีคนแก่ล้มหมดสติ ห้อง 1204 ครับ!", "Hello, 1669? An elderly woman's collapsed. Room 1204!"),
+    ("ton8", 116.6, "ฮัลโหล 1669 ใช่ไหมครับ! มีคนแก่ล้มหมดสติ ห้อง 1204 ครับ!", "Hello, 1669? An elderly woman's collapsed. Room 1204!"),
     ("yai5", 135.0, "ยายไม่ได้หิวน้ำหรอกลูก", "I was never thirsty, dear."),
     ("yai6", 138.0, "ยายแค่อยากรู้… ถ้าคืนไหนยายไม่เปิดประตู… จะมีใครรู้ไหม", "I just wanted to know… if one night I didn't open the door… would anyone notice?"),
     ("ton9", 146.0, "ผมรู้ครับยาย", "I noticed."),
