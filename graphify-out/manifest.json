@@ -12,15 +12,15 @@
     "semantic_hash": ""
   },
   "memory/facts.md": {
-    "mtime": 1796105881.3690794,
-    "seen": 1796105885.573517,
-    "ast_hash": "0e1588d992c5d16521c1e82d9fd600c2",
+    "mtime": 1796106707.039136,
+    "seen": 1796106707.9354844,
+    "ast_hash": "c3c120d36b93d00f688bfb56dc0816bf",
     "semantic_hash": ""
   },
   "memory/log.md": {
-    "mtime": 1796105881.3696432,
-    "seen": 1796105885.573518,
-    "ast_hash": "e8e67e3672700a3abe73e476db640e83",
+    "mtime": 1796106707.0386252,
+    "seen": 1796106707.9354856,
+    "ast_hash": "4b170eb4d756c5cc63d1deefca978175",
     "semantic_hash": ""
   },
   "tools/openverse_sfx.py": {
@@ -135,6 +135,468 @@
     "mtime": 1796105867.5475507,
     "seen": 1796105885.5735102,
     "ast_hash": "f6a6de42274436c1113f71fc86d1efd2",
+    "semantic_hash": ""
+  },
+  "films/ceo/audio_mix_v2.py": {
+    "mtime": 1796106631.4343855,
+    "seen": 1796106707.93545,
+    "ast_hash": "6675c09cc757a36328cde66be90c0115",
+    "semantic_hash": ""
+  },
+  "films/ceo/make_v2.sh": {
+    "mtime": 1796106637.145123,
+    "seen": 1796106707.9354615,
+    "ast_hash": "77c42dadb1e04ec382d06a9cb0f60f39",
+    "semantic_hash": ""
+  },
+  "tools/build_sfxlib.py": {
+    "mtime": 1796106346.4914365,
+    "seen": 1796106707.9354732,
+    "ast_hash": "9b6841c3f19702d4fe8c210dfd2c6630",
+    "semantic_hash": ""
+  },
+  "sfxlib/CREDITS.md": {
+    "mtime": 1796106488.426377,
+    "seen": 1796106707.9354868,
+    "ast_hash": "465691d6b5d343b8e18e63a7f9568df4",
+    "semantic_hash": ""
+  },
+  "films/ceo/no-shortcut-v2.mp4": {
+    "mtime": 1796106675.412462,
+    "seen": 1796106707.9354897,
+    "ast_hash": "22655dc94e06521d28a14dff762d6152",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_13_inch_sharp_linytron_tv_circa__784207.mp3": {
+    "mtime": 1796106448.5903747,
+    "seen": 1796106707.9354954,
+    "ast_hash": "beba5ab1f2effbcde172c9f616a6e1ad",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_car10_wav_658778.mp3": {
+    "mtime": 1796106436.554374,
+    "seen": 1796106707.9354968,
+    "ast_hash": "7054a4ed9dafa70977630affe5c4b9cf",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_car15_wav_658784.mp3": {
+    "mtime": 1796106434.5183737,
+    "seen": 1796106707.9354978,
+    "ast_hash": "e94be8630fd7c45d730e420478670495",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_horrorroomtone_wav_672086.mp3": {
+    "mtime": 1796106439.054374,
+    "seen": 1796106707.9354987,
+    "ast_hash": "25ea18a7902f8519cc29920c67b2cf23",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_room_ambience_in_a_huge_skyscrap_457567.mp3": {
+    "mtime": 1796106455.346375,
+    "seen": 1796106707.9354997,
+    "ast_hash": "558a6d5c7ca26881a96a280ac8d2dc1a",
+    "semantic_hash": ""
+  },
+  "sfxlib/ambience/ambience_turn_over_the_book_page_2_457916.mp3": {
+    "mtime": 1796106456.730375,
+    "seen": 1796106707.935501,
+    "ast_hash": "bce0552e4c42846d88335d04de75bc3e",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_affirmative_decision_chime_405547.mp3": {
+    "mtime": 1796106390.5263712,
+    "seen": 1796106707.935502,
+    "ast_hash": "2da0f3dac2860e139785db1bf3b7fb2e",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_doorbell_834128.mp3": {
+    "mtime": 1796106392.1743712,
+    "seen": 1796106707.935503,
+    "ast_hash": "84568163dd794a9b6a9f18a66dede1bc",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_gasp_chimes_success_2_wav_541981.mp3": {
+    "mtime": 1796106400.2983718,
+    "seen": 1796106707.9355042,
+    "ast_hash": "11c8f684a78eb2ec818f7d5e05e28753",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_monophonic_synth_fanfare_sound_751890.mp3": {
+    "mtime": 1796106398.7743716,
+    "seen": 1796106707.9355052,
+    "ast_hash": "1902c34229ac566cd0b4b367babc647e",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_old_elevator_chime_737948.mp3": {
+    "mtime": 1796106393.8063715,
+    "seen": 1796106707.9355063,
+    "ast_hash": "b4562be5189667905f9e2ecb2ace702b",
+    "semantic_hash": ""
+  },
+  "sfxlib/chime/chime_ui_toast_notification_878254.mp3": {
+    "mtime": 1796106396.5183716,
+    "seen": 1796106707.9355075,
+    "ast_hash": "f25a167d54d9eff83d0afcc56f556050",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_alarm_1_669792.mp3": {
+    "mtime": 1796106488.426377,
+    "seen": 1796106707.9355087,
+    "ast_hash": "03fcc327d3ca981922c59b55cc6403bf",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_alarm_clock_beep_182351.mp3": {
+    "mtime": 1796106485.846377,
+    "seen": 1796106707.93551,
+    "ast_hash": "623dead277731eb888b45d0843fbe5b1",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_clock_128_bpm_half_speed_wav_342299.mp3": {
+    "mtime": 1796106484.2743769,
+    "seen": 1796106707.9355109,
+    "ast_hash": "755350572d208597f7f9e7669fda0a2c",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_downclockwork_wav_457539.mp3": {
+    "mtime": 1796106482.7743766,
+    "seen": 1796106707.935513,
+    "ast_hash": "8b6bb0df6b05918671d139786c74a86a",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_jh_alarm_clock_1_wav_697897.mp3": {
+    "mtime": 1796106487.1463768,
+    "seen": 1796106707.9355142,
+    "ast_hash": "7f361bac5dbc04023bc9a4082fef93e6",
+    "semantic_hash": ""
+  },
+  "sfxlib/clock/clock_recharge_sound_455385.mp3": {
+    "mtime": 1796106481.3583765,
+    "seen": 1796106707.9355152,
+    "ast_hash": "9043e3ff7544a5389c89301e818a26d6",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_anime_concert_crowd_cheering_sou_728544.mp3": {
+    "mtime": 1796106469.7463758,
+    "seen": 1796106707.935516,
+    "ast_hash": "031a1ceaafdfa886d51391385792713f",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_applause_in_church_716568.mp3": {
+    "mtime": 1796106461.5903754,
+    "seen": 1796106707.9355175,
+    "ast_hash": "abfb690b09eedb36414f8d80ff68b4d2",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_berlingamescene_com_crowd_cheer__267246.mp3": {
+    "mtime": 1796106459.3503752,
+    "seen": 1796106707.9355185,
+    "ast_hash": "b8f747c8524a5ba8ddeb31c4e43e0e06",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_cheer_4_yas_kween_get_it_girl_wa_333410.mp3": {
+    "mtime": 1796106466.2343757,
+    "seen": 1796106707.9355197,
+    "ast_hash": "7e3d0d9a3727b00a4569934de8084212",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_medium_crowd_clapping_4_432327.mp3": {
+    "mtime": 1796106463.8583755,
+    "seen": 1796106707.9355206,
+    "ast_hash": "d28b373d502c409417650afef58a560c",
+    "semantic_hash": ""
+  },
+  "sfxlib/crowd/crowd_voice_crowd_small_expression_che_752708.mp3": {
+    "mtime": 1796106467.5943758,
+    "seen": 1796106707.9355218,
+    "ast_hash": "7652730f0413e89e3bc6d50a31175e31",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_66_puertaabri_ndose2_wav_471923.mp3": {
+    "mtime": 1796106429.0983734,
+    "seen": 1796106707.9355228,
+    "ast_hash": "40ca64e7e1ab5f9f8b65a931861db7d2",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_cloth_and_shoes_on_concrete_22_778502.mp3": {
+    "mtime": 1796106425.5423732,
+    "seen": 1796106707.935524,
+    "ast_hash": "937a92a5d2de2c68abfb0db7b235f8fd",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_leather_stress_3_short_501013.mp3": {
+    "mtime": 1796106430.5863736,
+    "seen": 1796106707.935525,
+    "ast_hash": "213fbbf48af8e963289aa3ce3ed38b76",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_leather_stress_4_long_501012.mp3": {
+    "mtime": 1796106431.9823737,
+    "seen": 1796106707.935526,
+    "ast_hash": "6ae0810f94c5c79338f0115a6efe8928",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_metal_door_squeaking_8_medium_700705.mp3": {
+    "mtime": 1796106427.6503735,
+    "seen": 1796106707.9355268,
+    "ast_hash": "3cd5547342d81beeb5be7e3866b7a302",
+    "semantic_hash": ""
+  },
+  "sfxlib/foley/foley_walkc_ogg_536739.mp3": {
+    "mtime": 1796106424.0583732,
+    "seen": 1796106707.9355283,
+    "ast_hash": "11fe0b8c0e296e3ac54ed0a5c98ef518",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_boom_wav_135357.mp3": {
+    "mtime": 1796106476.4703763,
+    "seen": 1796106707.9355292,
+    "ast_hash": "f1a923f361fd3f00d4264e55786958f7",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_heartbeat_loop_73_146_bpm_wav_701100.mp3": {
+    "mtime": 1796106473.5263762,
+    "seen": 1796106707.9355302,
+    "ast_hash": "5c8427b46aca1b2a0e122c61a66fdaa1",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_machination_dry_wav_338869.mp3": {
+    "mtime": 1796106479.0463765,
+    "seen": 1796106707.935531,
+    "ast_hash": "cedb98b5cf48c75fee0145374e428b71",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_owl_plonk_stretched_tenfold_725408.mp3": {
+    "mtime": 1796106474.8223763,
+    "seen": 1796106707.935532,
+    "ast_hash": "d3491d9093c142b0f107ce6218937726",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_rwheart_wav_232481.mp3": {
+    "mtime": 1796106472.3303761,
+    "seen": 1796106707.9355333,
+    "ast_hash": "2330bcf767ff4bbe7f41af987d8877fd",
+    "semantic_hash": ""
+  },
+  "sfxlib/heart/heart_techno_kick_heavy_low_end_boom_787668.mp3": {
+    "mtime": 1796106477.8463764,
+    "seen": 1796106707.9355345,
+    "ast_hash": "b14c3e79d2ba91da119503d82856c395",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_hit_5_676465.mp3": {
+    "mtime": 1796106366.5303698,
+    "seen": 1796106707.9355357,
+    "ast_hash": "620471ff95e23f904e69ebf623a536b3",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_kamen_rider_style_smack_punch_im_770176.mp3": {
+    "mtime": 1796106364.9383698,
+    "seen": 1796106707.9355369,
+    "ast_hash": "f63779d58a3b307887a3682574b83cd6",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_riser_hit_sfx_097_754771.mp3": {
+    "mtime": 1796106360.4303694,
+    "seen": 1796106707.9355378,
+    "ast_hash": "c54f85098e314fe764f44eac6966883e",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_sound_design_elements_impact_sfx_755054.mp3": {
+    "mtime": 1796106358.9063692,
+    "seen": 1796106707.9355392,
+    "ast_hash": "95a6349d0937464fb0c22d96809429f0",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_sound_design_elements_impact_sfx_812709.mp3": {
+    "mtime": 1796106361.6783695,
+    "seen": 1796106707.9355404,
+    "ast_hash": "a452cbde3e299de31756ff8985a9f2e1",
+    "semantic_hash": ""
+  },
+  "sfxlib/hit/hit_sound_design_elements_impact_sfx_812750.mp3": {
+    "mtime": 1796106362.9543695,
+    "seen": 1796106707.9355414,
+    "ast_hash": "c758245e4b7e05d2938452a7547b9c5e",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_button_on_parade_670266.mp3": {
+    "mtime": 1796106409.4663723,
+    "seen": 1796106707.9355426,
+    "ast_hash": "66089270cc7b14e122bf115a34f246d3",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_classic_click_671105.mp3": {
+    "mtime": 1796106408.0103722,
+    "seen": 1796106707.9355435,
+    "ast_hash": "435f3f52435a7de42f3e0b31072f22e5",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_click_9_872341.mp3": {
+    "mtime": 1796106410.7623725,
+    "seen": 1796106707.9355445,
+    "ast_hash": "c0392f8fe59fc4791991a593edba2499",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_keyboard_click_679319.mp3": {
+    "mtime": 1796106402.246372,
+    "seen": 1796106707.9355457,
+    "ast_hash": "77dda966b800bfc2d74c95bfca65dd7c",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_mechanical_key_soft_wav_378083.mp3": {
+    "mtime": 1796106403.706372,
+    "seen": 1796106707.9355469,
+    "ast_hash": "0ef2c686ff2bf33c3d0877ff50725332",
+    "semantic_hash": ""
+  },
+  "sfxlib/keys/keys_pressing_spacebar_256438.mp3": {
+    "mtime": 1796106405.358372,
+    "seen": 1796106707.9355478,
+    "ast_hash": "a2d8cfbceec3298208cc1e8343292d4f",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_book_drop_4_484900.mp3": {
+    "mtime": 1796106412.6983726,
+    "seen": 1796106707.935549,
+    "ast_hash": "eadb986871de0b61724e0c6759e0bab2",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_book_drop_8_484904.mp3": {
+    "mtime": 1796106414.0023725,
+    "seen": 1796106707.93555,
+    "ast_hash": "f35aacd69b6531d1bd4d647faf7bdfc0",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_hits_bathroomstomp1_wav_113152.mp3": {
+    "mtime": 1796106420.146373,
+    "seen": 1796106707.9355512,
+    "ast_hash": "6a80a8deac63221423a37a830444346f",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_paper_shuffling_mp3_642770.mp3": {
+    "mtime": 1796106416.0463727,
+    "seen": 1796106707.9355526,
+    "ast_hash": "63e0a6757c5bc1e635313ce34b1ec2a5",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_rip_9_long_676626.mp3": {
+    "mtime": 1796106417.4623728,
+    "seen": 1796106707.9355536,
+    "ast_hash": "28a02dd8f2678536f91c96d06640dc7c",
+    "semantic_hash": ""
+  },
+  "sfxlib/paper/paper_thump_mp3_683031.mp3": {
+    "mtime": 1796106421.590373,
+    "seen": 1796106707.9355545,
+    "ast_hash": "053178164ae92a18dd8805a7d11453ac",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_bubble_pop_6_744144.mp3": {
+    "mtime": 1796106388.6983712,
+    "seen": 1796106707.935556,
+    "ast_hash": "96e5f417863d1f7b322ce0f8d31d73d8",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_cccrack_wav_217760.mp3": {
+    "mtime": 1796106387.490371,
+    "seen": 1796106707.935557,
+    "ast_hash": "364298bedb63bf7691059b39dc28ec69",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_cut_reed_corners_with_knife_wav_329355.mp3": {
+    "mtime": 1796106385.994371,
+    "seen": 1796106707.935558,
+    "ast_hash": "fee28635d84b1dd0314edbf800964b40",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_mouth_pop4_wav_323738.mp3": {
+    "mtime": 1796106382.7463708,
+    "seen": 1796106707.9355595,
+    "ast_hash": "cd261e6465bc7784e7eaf79d5a224db8",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_pop_sfx_neutral_776016.mp3": {
+    "mtime": 1796106383.8103707,
+    "seen": 1796106707.9355617,
+    "ast_hash": "128648a76717054f17ce31eeae0b0ad8",
+    "semantic_hash": ""
+  },
+  "sfxlib/pop/pop_ppop_wav_527522.mp3": {
+    "mtime": 1796106384.9343708,
+    "seen": 1796106707.935563,
+    "ast_hash": "1d073bb1cc670f8a006223798dd74199",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_basic_riser_one_806664.mp3": {
+    "mtime": 1796106369.60237,
+    "seen": 1796106707.935564,
+    "ast_hash": "f6823c069a1b00820886f5311ef96cd5",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_e5_02_aif_185772.mp3": {
+    "mtime": 1796106375.7383704,
+    "seen": 1796106707.935565,
+    "ast_hash": "182e51faf03a2a015ca1853209b0e9f8",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_mcpulse_677185.mp3": {
+    "mtime": 1796106377.7903705,
+    "seen": 1796106707.9355662,
+    "ast_hash": "203154472128f8336513dbebbf2427f6",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_r_panned_wind_4bar_wav_275478.mp3": {
+    "mtime": 1796106374.0623703,
+    "seen": 1796106707.9355674,
+    "ast_hash": "a116741d568e7ab9013d1789346e408a",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_rise5_wav_334525.mp3": {
+    "mtime": 1796106381.1383708,
+    "seen": 1796106707.9355683,
+    "ast_hash": "c59b59f31fdc65e93f671085fa9a3e74",
+    "semantic_hash": ""
+  },
+  "sfxlib/riser/riser_simple_power_up_wav_455857.mp3": {
+    "mtime": 1796106371.1663702,
+    "seen": 1796106707.9355695,
+    "ast_hash": "bd8c653579f161f7e3928c4e9bb12702",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_jacket_cloth_rustle_3_494789.mp3": {
+    "mtime": 1796106349.7383687,
+    "seen": 1796106707.9355705,
+    "ast_hash": "a6227b3595e6d6290404e9161c75b23e",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_power_up_683185.mp3": {
+    "mtime": 1796106353.834369,
+    "seen": 1796106707.9355714,
+    "ast_hash": "e371c811ecafaf18e7046cac95d95d55",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_swinging_staff_whoosh_low_03_wav_422495.mp3": {
+    "mtime": 1796106351.098369,
+    "seen": 1796106707.9355724,
+    "ast_hash": "eeadb9a000873bf2d66681cb9121c8e7",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_swishes_9_hill_curve_stronger_wa_614169.mp3": {
+    "mtime": 1796106355.586369,
+    "seen": 1796106707.9355736,
+    "ast_hash": "56c0bbf8554bcbdffdb295b14de0fbf4",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_wooden_stick_swing_1_2_485277.mp3": {
+    "mtime": 1796106352.522369,
+    "seen": 1796106707.9355748,
+    "ast_hash": "68132da216d7b0743d3a38b7a55c4702",
+    "semantic_hash": ""
+  },
+  "sfxlib/whoosh/whoosh_woosh_plastic_perforated_steak_s_742903.mp3": {
+    "mtime": 1796106356.766369,
+    "seen": 1796106707.9355757,
+    "ast_hash": "cd055340aa4ace63e59bd6ea22a9f724",
     "semantic_hash": ""
   }
 }

@@ -17,6 +17,9 @@
 - earshot 1.0 (+listen extra, CPU): `earshot describe/match/rank/critique <file>` ให้ "ฟัง" เสียงแทนเรา (ทดสอบแล้ว: applause → Applause 0.89), `earshot make "<คำอธิบาย>"` สร้างเสียง. สกิล earshot, real-sound (ซาวด์ดีไซน์จากเสียงจริงมีไลเซนส์), real-sfx (ต้องมีคลังเสียง ตอนนี้มีแค่ uisfx 78 เสียง)
 - Freesound API: คีย์เก็บใน network secrets ของ environment (proxy ใส่ header `Authorization: Token` ให้เอง ไม่มี env var) ใช้ `python3 tools/freesound_sfx.py search "<english>" --max-sec 3 [--license cc0|by|any]` แล้ว `get <id> --out <dir>/sfx --name x` (HQ mp3 + CREDITS.md)
 
+- sfxlib/: คลังเสียงหลักของ real-sfx (สร้าง/ขยายด้วย `python3 tools/build_sfxlib.py sfxlib`, แก้ PLAN ในไฟล์เพื่อเพิ่มหมวด)
+- เวิร์กโฟลว์เสียง: ทำมิกซ์ → `earshot critique film.mp4` → แก้ตาม FIX FIRST → critique ซ้ำ (เป้า: 23/23, -14 LUFS สำหรับเว็บ)
+
 ## Network gotchas
 - edge-tts ใช้ไม่ได้ (speech.platform.bing.com ถูก proxy บล็อก)
 - github.com/raw ถูกบล็อก 403 → ใช้ cdn.jsdelivr.net/gh/... แทน

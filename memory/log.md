@@ -1,5 +1,12 @@
 # Work log
 
+## 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด"
+- สร้าง sfxlib/ (72 เสียง CC0 จาก Freesound, 12 หมวด, catalog.csv + CREDITS.md) ด้วย tools/build_sfxlib.py แล้วลงทะเบียนเป็น main library ของ real-sfx
+- บางไฟล์ในคลังผิดหมวด (ค้นแล้วเพี้ยน) → ใช้ `earshot rank "<คำอธิบาย>" files` เลือกก่อนใช้เสมอ
+- earshot critique v1: 17/23 (เสียงโล่ง, 13/21 จุดตัดไม่มีเสียง, -17 LUFS, ช่วง 20-24 ฟังสังเคราะห์, เบสบาง)
+- v2 (แยกไฟล์ ไม่แตะ v1): films/ceo/audio_mix_v2.py + make_v2.sh → no-shortcut-v2.mp4; เสียงจริงแทนเสียงสังเคราะห์, whoosh ทุกคัท, คลิกตามจังหวะมอนทาจ, stop-down ก่อน 25s, เบส, HPF 35Hz, -14 LUFS
+- ผล v2: 23/23 launch-grade, realness 0.86; เหลือ tip 11.00 / 13.40 ยังไม่มีเสียงตรงคัท
+
 ## 2026-12-01 — ติดตั้ง earshot, real-sound, real-sfx, Freesound
 - earshot CLI + listen (torch CPU) ฟังเสียงได้จริง; สกิล earshot/real-sound/real-sfx ใน ~/.claude/skills (ติดตั้งซ้ำผ่าน install-skills.sh)
 - ผู้ใช้ใส่คีย์ Freesound ผ่าน request_credential แล้ว ทดสอบค้น/โหลดได้; เพิ่ม tools/freesound_sfx.py
