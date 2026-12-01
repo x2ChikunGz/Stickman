@@ -60,7 +60,7 @@ for t in EV.get("ding2", []): play(f"{LIB}/chime/chime_ui_toast_notification_878
 for t in EV.get("helmet", []): play(f"{LIB}/foley/foley_leather_stress_3_short_501013.mp3", t, .45, .2)
 for t in EV.get("bike", []): play("sfx/moto.mp3", t, .45, .3, 6000, dur=2.6, fout=.8)
 play("sfx/motopass.mp3", SC[2] - .2, .7, 0, 9000, fin=.2, fout=.6)                       # first ride
-play("sfx/vespa.mp3", SC[6] - .2, .8, 0, 9000, dur=SC[7] - SC[6] + .2, fin=.1, fout=.4)   # the fast ride
+play("sfx/vespa.mp3", SC[6] - .2, .42, 0, 9000, dur=SC[7] - SC[6] + .2, fin=.1, fout=.4)   # the fast ride
 for t in EV.get("knock", []): play("sfx/knock.mp3", t, .55, -.2, dur=.25, fout=.05)
 for t in EV.get("knockhard", []): play("sfx/knock.mp3", t, .9, -.2, dur=.25, fout=.05, rate=1.08)
 for t in EV.get("door", []): m.door_open(t, pan=-.2)

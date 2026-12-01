@@ -1,17 +1,17 @@
 # Graph Report - Stickman  (2026-12-01)
 
 ## Corpus Check
-- 38 files · ~12,134 words
+- 39 files · ~12,369 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 17 file(s) not represented in the graph (top: .npy 11, (none) 2, .srt 2)
+- Unclassified: 29 file(s) not represented in the graph (top: .npy 23, (none) 2, .srt 2)
 
 ## Summary
-- 361 nodes · 464 edges · 30 communities (13 shown, 17 thin omitted)
-- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 1 edges (avg confidence: 0.55)
+- 364 nodes · 467 edges · 30 communities (13 shown, 17 thin omitted)
+- Extraction: 100% EXTRACTED · 0% INFERRED · 0% AMBIGUOUS · INFERRED: 2 edges (avg confidence: 0.53)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `659a9a98`
+- Built from commit: `0ad1f1a8`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -40,14 +40,14 @@
 ## God Nodes (most connected - your core abstractions)
 1. `draw()` - 25 edges
 2. `draw()` - 11 edges
-3. `hangout()` - 9 edges
-4. `Work log` - 8 edges
+3. `Work log` - 9 edges
+4. `hangout()` - 9 edges
 5. `clamp()` - 5 edges
-6. `TOPIC — โหมด topic (story-engine) · 1 ธ.ค. 2569` - 5 edges
-7. `Facts` - 5 edges
-8. `fetch()` - 5 edges
-9. `get()` - 5 edges
-10. `get()` - 5 edges
+6. `fetch()` - 5 edges
+7. `get()` - 5 edges
+8. `get()` - 5 edges
+9. `clamp()` - 5 edges
+10. `Facts` - 5 edges
 
 ## Surprising Connections (you probably didn't know these)
 - None detected - all connections are within the same source files.
@@ -62,12 +62,12 @@ Cohesion: 0.33
 Nodes (5): Facts, Network gotchas, Setup, Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin), User preferences
 
 ### Community 2 - "Work log"
-Cohesion: 0.22
-Nodes (8): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด", 2026-12-01 — ติดตั้ง earshot, real-sound, real-sfx, Freesound, 2026-12-01 — สกิล story-engine (หาหัวข้อ/บทสตอรี่/ตรวจบท) — branch test/story-engine, Work log
+Cohesion: 0.20
+Nodes (9): 2026-11-30 — Openverse SFX, 2026-11-30 — คลิปตัวอย่าง "ไม่มีทางลัด" (จนสู่ CEO, 30 วิ, ไม่มีเสียงพูด), 2026-11-30 — ตั้งค่าสกิลและ Graphify, 2026-11-30 — ติดตั้งเครื่องมือทำคลิป, 2026-12-01 — คลังเสียง sfxlib + ซาวด์ v2 ของ "ไม่มีทางลัด", 2026-12-01 — คลิปยาว "น้ำเปล่าขวดเดียว" (2:58, พากย์ไทย ElevenLabs + ซับไทย/อังกฤษ) — branch test/story-engine, 2026-12-01 — ติดตั้ง earshot, real-sound, real-sfx, Freesound, 2026-12-01 — สกิล story-engine (หาหัวข้อ/บทสตอรี่/ตรวจบท) — branch test/story-engine (+1 more)
 
 ### Community 4 - "openverse_sfx.py"
-Cohesion: 0.13
-Nodes (8): dur(), fetch(), fetch(), get(), search(), fetch(), get(), search()
+Cohesion: 0.12
+Nodes (9): make_final.sh script, dur(), fetch(), fetch(), get(), search(), fetch(), get() (+1 more)
 
 ### Community 5 - "core.js"
 Cohesion: 0.11
@@ -116,7 +116,7 @@ Nodes (5): Fact bank, TOPIC — โหมด topic (story-engine) · 1 ธ.ค. 
 _Questions this graph is uniquely positioned to answer:_
 
 - **Should `openverse_sfx.py` be split into smaller, more focused modules?**
-  _Cohesion score 0.12903225806451613 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11742424242424243 - nodes in this community are weakly interconnected._
 - **Should `core.js` be split into smaller, more focused modules?**
   _Cohesion score 0.10826210826210826 - nodes in this community are weakly interconnected._
 - **Should `film.js` be split into smaller, more focused modules?**

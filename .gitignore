@@ -8,3 +8,4 @@ graphify-out/cache/hook_sessions/
 films/*/vo/raw/
 films/*/vo/asr/
 films/*/*_raw.mp4
+films/*/*-clean.mp4
