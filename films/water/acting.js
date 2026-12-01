@@ -44,7 +44,7 @@ function cov(s,t){
   if(t<114.4)return {x:lerp(820,760,seg(t,113,114.4)),y:690,z:lerp(1.2,1.3,seg(t,113,114.4))};
   if(t<115.3)return {x:1150,y:560,z:2.8};
   if(t<116.6)return {x:lerp(980,820,seg(t,115.3,116.6)),y:700,z:1.35};
-  return {x:lerp(690,700,seg(t,116.6,121)),y:lerp(790,770,seg(t,116.6,121)),z:lerp(2.1,2.3,ease(seg(t,116.6,121)))}}
+  return {x:lerp(690,700,seg(t,116.6,121)),y:lerp(745,730,seg(t,116.6,121)),z:lerp(2.0,2.15,ease(seg(t,116.6,121)))}}
  if(s===9){ // the fridge (kept: wide walk-in, then the slow push)
   if(t<124.4)return {x:lerp(700,1150,ease(seg(t,121,124))),y:600,z:1.0};
   if(t<127.6)return {x:1300,y:lerp(600,575,seg(t,124.4,127.6)),z:lerp(1.05,1.3,ease(seg(t,124.4,127.6)))};
@@ -53,7 +53,7 @@ function cov(s,t){
  if(s===10){ // hospital: two-shot, Yai CU, Ton CU, hands insert, two-shot
   if(t<137.6)return {x:lerp(760,730,seg(t,133,137.6)),y:600,z:lerp(1.35,1.45,seg(t,133,137.6))};
   if(t<143.9)return {x:580,y:lerp(440,430,seg(t,137.6,143.9)),z:lerp(2.5,2.7,seg(t,137.6,143.9)),ots:'ton',side:1};
-  if(t<146.4)return {x:840,y:580,z:2.6};
+  if(t<146.4)return {x:860,y:548,z:2.55};
   if(t<149.6)return {x:700,y:545,z:lerp(2.6,2.75,seg(t,146.4,149.6))};
   return {x:lerp(720,760,seg(t,149.6,152)),y:600,z:lerp(1.6,1.35,ease(seg(t,149.6,152)))}}
  if(s===12){ // ending: medium two-shot, then the long pull-out

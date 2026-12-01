@@ -1,5 +1,18 @@
 # Work log
 
+## 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test
+- New repo-local engine: engine/vendor/stickman (upstream MIT engine+scripts+sfx, builds no longer need ~/.claude/skills) + engine/shared:
+  rig.js (p.behind arm layering, p.kneeDir per-knee, p.turn 3/4), pose.js (soft reach, leanToReach, sit/crouch/kneel/lying, feetShadow),
+  actions.js (beat = anticipation/action/follow-through/settle; idle listen speak look turn react knock give pickUp sit stand crouch kneel help reach drink run stop),
+  camera.js (shot sizes EWS..ECU, high/low, ots, track, pushIn, schedule, qaCam), environment.js (LIGHT presets, grade, dof, materials), props.js (drawHeld on forearm, phone/bottle/coins), qa.py
+- films/water + films/ceo now load the shared engine (copies removed). ceo verified pixel-identical (PSNR inf) on stills and on a rebuilt shot.
+- tools/build_film.sh, tools/qa_film.sh, engine/README.md (deps + build + QA + delivery rules)
+- water: emergency rebuilt with actions (freeze → actReact → recognition look → anticipation dip → actRun → actStop → actKneel → actHelp shake, phone via drawHeld); flashes cut to 15–30%
+  hospital hands reach each other's actual hand (contact 9px), ending uses actDrink/actListen/actSpeak + laugh; subtitles moved inside 90% title-safe (TH MarginV 160, EN 112, forced top 64)
+- QA (rendered, 98–168s): reach pass except fridge ton.r (shot 9 not re-rendered, code fixed), contacts ≤9px, no foot skate, no flicker outside cuts, subtitles safe + no face under subs
+- Test: films/water/test/test30-master.mp4 (1920x1080 30fps) + test30-delivery.mp4; only shots 7,8,10,12 re-rendered (others are v2 renders)
+- Left: shots 1-6, 9, 11 not re-rendered with the new engine; Yai's hair touches frame top at 2:26; full 3/4 body turn (torso) not implemented, only head
+
 ## 2026-12-01 — "น้ำเปล่าขวดเดียว" v2: อัปเกรดภาพ (ตามรีวิวจาก ChatGPT)
 - โครงใหม่ films/water/acting.js: cov() แบ่งช็อตเป็นหลายมุมตามเวลา (wide/MCU/CU/insert/OTS), otsShoulder() ไหล่ฉากหน้าเบลอ, sitPose/crouchPose/stance (ขา-เข่า-สะโพกผ่าน IK จริง), toRig/h2wB (มือถึงจุดในโลกแม้ตัวเอน), seatChair, doorShaft, ฉากหน้า parallax + reflect พื้น
 - ฉากยายล้มทำใหม่ (1:53–2:01 ไม่ใช่ 1:16 ตามที่รีวิวเขียน): ยายนอนราบติดพื้น+เงา, ต้นชะงัก (ซูม CU) → anticipation → วิ่ง → ย่อตัวลงจับไหล่ + โทร 1669 (ย้ายบท ton8 ไป 116.6)

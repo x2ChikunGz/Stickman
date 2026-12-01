@@ -5,6 +5,12 @@
 - Graphify (`graphifyy` บน PyPI) เป็นสมองหลัก ความจำอยู่ใน `memory/`
 - Branch หลักของ repo: `claude/charming-edison-n0hu6z`
 
+## Engine (ใช้อันนี้ทำหนังทุกเรื่อง)
+- เอนจินอยู่ในรีโป: engine/vendor/stickman (ต้นฉบับ MIT) + engine/shared (rig/pose/actions/camera/environment/props/qa) อ่าน engine/README.md
+- build: `tools/build_film.sh <film> [--shots N..] --jobs 4` · QA: `tools/qa_film.sh <film> <mp4> --from --to --motion a:b --times ... --subs subs/x.ass` ต้องดูชีตเองทุกครั้ง
+- ฟิล์มใหม่: index.html โหลด vendor → shared → ไฟล์ของฟิล์ม (ดู films/water/index.html) · เรียก qaCam(cam) ต้น draw
+- กฎผู้ใช้: งานภาพห้ามอ้างว่าผ่านถ้าไม่ได้เรนเดอร์+ดูภาพจริง · เทสให้เรนเดอร์สั้น (~30 วิ) ไม่ต้องเต็มเรื่องถ้าไม่สั่ง
+
 ## Tools (ติดตั้งผ่าน install-skills.sh, อยู่ใน ~/.local/bin)
 - agent-reach 1.6.1: อ่าน YouTube/Reddit/X/GitHub/เว็บ (ห้ามลงจาก PyPI ใช้ GitHub release เท่านั้น)
 - yt-dlp: ดาวน์โหลดวิดีโอ/เสียง

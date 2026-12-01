@@ -35,7 +35,7 @@ def main():
     ap.add_argument("--from", dest="t0", type=float, default=0); ap.add_argument("--to", dest="t1", type=float, default=1e9)
     ap.add_argument("--motion", default=""); ap.add_argument("--times", default=""); ap.add_argument("--subs", default="")
     o = ap.parse_args(); F = Path(o.folder); out = F / "qa"; out.mkdir(exist_ok=True)
-    info = json.load(open(F / "film.json")); cuts = info["cuts"]
+    info = json.load(open(F / "film.json")); cuts = info["cuts"] + [round(e["t"] * FPS) for e in info.get("events", []) if e.get("k") == "setup"]   # in-shot camera set-ups count as cuts
     S = []
     for p in sorted(glob.glob(str(F / "shots" / "st_*.json"))): S += json.load(open(p))
     S = [s for s in S if o.t0 <= s["t"] <= o.t1]; S.sort(key=lambda s: s["f"])
@@ -128,7 +128,7 @@ def main():
         ff("-framerate", "1", "-i", str(tmp / "%03d.jpg"), "-vf", f"tile={cols}x{rows_}", "-frames:v", "1", str(out / name))
         for p in fs: p.unlink()
         tmp.rmdir()
-    shots = [((cuts[i] + cuts[i+1]) / 2) / FPS for i in range(len(cuts) - 1) if o.t0 <= cuts[i+1] / FPS and cuts[i] / FPS <= o.t1]
+    C0 = info["cuts"]; shots = [((C0[i] + C0[i+1]) / 2) / FPS for i in range(len(C0) - 1) if o.t0 <= C0[i+1] / FPS and C0[i] / FPS <= o.t1]
     sheet(shots, "shots_sheet.jpg")
     for rg in filter(None, o.motion.split(",")):
         a, b = map(float, rg.split(":")); n = max(5, int((b - a) * 5)); sheet([a + (b - a) * i / (n - 1) for i in range(n)], f"motion_{a:g}_{b:g}.jpg", cols=5, w=384)

@@ -156,7 +156,7 @@ const KNOCK1=[34.0,34.35,34.7],KNOCK2=[100.3,100.62,100.94,104.4,104.7],MONT=[58
 
 // a Yai pose standing in the doorway (slight stoop, weight on the frame side)
 function yaiDoor(t,o={}){return Object.assign({x:1000,y:standY(CF,.56),s:.56,face:1,breath:t*1.6,look:.55,lookY:.05,blink:blinkAt(t,[38.2,44.9,50.8,55.2]),brow:.2,sad:.35,mouth:.25,tilt:.08,headY:6,bend:.08,feet:{l:[-40,STANDY],r:[52,STANDY-2]}},o)}
-const wRush=makeWalk({pts:[[1150,RF],[790,RF]],t0:115.45,t1:116.3,steps:3,s:.66,r:.06});
+const wRush=makeWalk({pts:[[1150,RF],[772,RF]],t0:115.45,t1:116.3,steps:3,s:.66,r:.06});
 const YX=560,YY=RF-62; // Yai on the floor: pivot of the lying figure
 FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
  cam(s,u,t){const c=cov(s,t);if(c)return c;return [
@@ -312,13 +312,13 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
      const go=beat(t,115.45,{ant:.15,dur:.01,ft:0,settle:0});if(go.ant>0)crouchPose(p,.2*go.ant)}               // anticipation: a dip before the run
     else if(t<116.3){p={x:q.c[0],y:standY(q.c[1],q.s),s:q.s,face:-1,breath:t*5,look:-.7,lookY:.6,brow:1,sad:.85,mouth:-.4,open:.35};actRun(p,q)}
     else{ // drop to one knee beside her, hand on her shoulder (shake), then to her cheek; phone to the ear
-     p={x:790,y:standY(RF,.66),s:.66,face:-1,breath:t*4.2,look:-.75,lookY:.7,blink:blinkAt(t,[118.9]),brow:1,sad:.9,mouth:-.45,open:mouthOf('ton',t),tilt:.14};
+     p={x:772,y:standY(RF,.66),s:.66,face:-1,breath:t*4.2,look:-.75,lookY:.7,blink:blinkAt(t,[118.9]),brow:1,sad:.9,mouth:-.45,open:mouthOf('ton',t),tilt:.14};
      actStop(p,t,116.3);actKneel(p,t,116.3,.5);
-     const tgt=t<118.6?lie.shoulder:[lie.head[0]+40,lie.head[1]-20];actHelp(p,t,tgt,'l',t<118.6?1:.2);
+     const tgt=t<118.6?lie.shoulder:[lie.shoulder[0]-28,lie.shoulder[1]+6];actHelp(p,t,tgt,'l',t<118.6?1:.35);
      const ph=ease(seg(t,116.45,116.9));p.hands.r=soft('r',[lerp(-40,-58,ph),lerp(150,-96,ph)]);p.showH.r=true}
     feetShadow(a,p,RF);actor(a,'ton',TON,p,cam,'rgba(220,255,240,1)',-1);
     if(t>=116.3)drawHeld(a,p,'r',propPhone,{grip:'fixed',rot:0,name:'phone'});
-    if(t>=116.8)contact('shoulder',h2wB(p,'l'),t<118.6?lie.shoulder:[lie.head[0]+40,lie.head[1]-20]);
+    if(t>=116.8)contact('shoulder',h2wB(p,'l'),t<118.6?lie.shoulder:[lie.shoulder[0]-28,lie.shoulder[1]+6]);
     comp([['bg',2],['act',0]]);grade('night_indoor');
     const sir=seg(t,119.5,121);if(sir>0){ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.globalCompositeOperation='screen';ctx.fillStyle=Math.sin(t*12)>0?`rgba(255,60,60,${.2*sir})`:`rgba(60,120,255,${.2*sir})`;ctx.fillRect(0,0,W,H);ctx.restore()}
     flash(.15*(1-seg(t,113,113.25)),'230,255,245');return}
@@ -326,7 +326,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    const q=wFridge.at(t);let p;
    if(t<123.7){p={x:q.c[0],y:standY(RF,.66),s:.66,face:1,breath:t*1.8,look:.5,lookY:0,blink:blinkAt(t,[122.6]),brow:.4,sad:.6,mouth:-.25};walkPose(p,q)}
    else{const shock=seg(t,125.4,126.2);p={x:1020,y:standY(RF,.66),s:.66,face:1,breath:t*(1.8+shock),look:.6,lookY:.15,blink:blinkAt(t,[129.4]),brow:.4+shock*.5,sad:.6+shock*.3,mouth:-.25,open:shock*.2*(1-seg(t,128,129)),wide:shock,tilt:-.04,bend:-.06*shock,
-     hands:{r:t<125.5?toRig({x:1020,y:standY(RF,.66),s:.66,bend:0},[FX-130,RF-330]):[90,190]},showH:{r:t<125.5}};
+     hands:{r:t<125.5?soft('r',toRig({x:1020,y:standY(RF,.66),s:.66,bend:0},[FX-130,RF-330])):[90,190]},showH:{r:t<125.5}};
      if(t>127.6&&t<130){p.hands={l:[60,120]};p.showH={l:true};p.lookY=.35;p.look=.4}
      stance(p,t,.4)}
    softShadow(a,p.x,RF,110,12);actor(a,'ton',TON,p,cam,morning?'rgba(255,214,170,1)':'rgba(255,190,120,1)',1);
@@ -346,7 +346,8 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    if(t>146.6){const sq=t>148.2?Math.sin((t-148.2)*3)*4:0;actReach(yp,t,146.6,[M[0]-4,M[1]+sq],'r',.7)}else{actListen(yp,t);actSpeak(yp,t,LN.yai5,null);actSpeak(yp,t,LN.yai6,null)}
    const tp=sitPose(780,880,.66,-1,{breath:t*1.9,look:-.6,lookY:t>146.4&&t<149.6?.5:.2,blink:blinkAt(t,[134.9,141.5,150.2]),brow:.6,sad:.8,mouth:t>148?.2:-.3,open:mouthOf('ton',t),tilt:t>143.8?.12:.04,bend:-.06});
    tp.hands={l:soft('l',[-95,200]),r:soft('r',[-30,190])};
-   if(t>147.0){const sq=t>148.2?Math.sin((t-148.2)*3)*4:0;actReach(tp,t,147.0,[M[0]+8,M[1]-6+sq],'l',.75)}else actListen(tp,t,1.3);
+   const yh=t>146.6?(()=>{const q=Object.assign({},yp);drawPerson(layer('tmp2',cam),YAI,q);return h2wB(q,'r')})():M;
+   if(t>147.0){actReach(tp,t,147.0,[yh[0]+8,yh[1]-4],'l',.75)}else actListen(tp,t,1.3);
    if(t>149.0){const k=ease(seg(t,149.0,149.7));const base=rig2w(tp,[-40,190]);handTo(tp,'r',[lerp(base[0],M[0]+16,k),lerp(base[1],M[1]-14,k)])}
    if(!(C_.ots==='yai'))actor(a,'yai',YAI,yp,cam,'rgba(255,236,200,1)',1);
    const f=layer('fg',cam);bedFront(f);
