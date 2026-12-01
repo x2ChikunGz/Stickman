@@ -5,6 +5,13 @@ const TON={skin:'#F2D7B0',cloth:'#F08A24',hood:'#C9661A',hand:'#F2D7B0',face:INK
 const BIRD={skin:'#8A5A3C',cloth:'#2FA35B',hood:'#1F7A43',hand:'#8A5A3C',face:'#FFFFFF',leg:'#2C2A49',shoe:'#17141F',finger:'#5b5468'};
 const YAI={skin:'#EAD2B4',cloth:'#9A6FB0',hood:'#6E4A86',hand:'#EAD2B4',face:INK,leg:'#4A3B5C',shoe:'#17141F',finger:INK,hair:'#DCD6E2'};
 const GUARD={skin:'#D9B48C',cloth:'#3B4A6B',hood:'#26314A',hand:'#D9B48C',face:INK,leg:'#1E2436',shoe:'#0f0d15',finger:INK};
+// ---- our channel look (engine/shared/style_ink.js). Set false to get the previous flat style back. ----
+const INK_STYLE=true;
+if(INK_STYLE){
+ Object.assign(TON,{style:'ink',skin:'#FBF4E8',cloth:'#F08A24',hood:'#B85E14',hair:'#2A2430',hairStyle:'messy',shoe:'#2A2430',line:'#1c1a2b',collar:true,collarCol:'#F6A24A'});
+ Object.assign(BIRD,{style:'ink',skin:'#F3E3CF',cloth:'#2FA35B',hood:'#1F6E40',hair:'#1E1A24',hairStyle:'spiky',shoe:'#2A2430',line:'#1c1a2b',print:'RIDE'});
+ Object.assign(YAI,{style:'ink',skin:'#FBF2EA',cloth:'#9A6FB0',hood:'#6E4A86',hair:'#D9D4DE',hairStyle:'bun',shoe:'#5A4A6A',line:'#1c1a2b'});
+ Object.assign(GUARD,{style:'ink',skin:'#F6E8D6',cloth:'#3B4A6B',hood:'#26314A',hair:'#26314A',hairStyle:'cap',shoe:'#1E2436',line:'#1c1a2b',collar:true,collarCol:'#56658A'});}
 const C=[0,210,735,915,1740,2220,2790,2940,3390,3630,3990,4560,4740,5040,5340];
 
 // ---------- dialogue helpers (LINES from lines.js) ----------
@@ -17,7 +24,7 @@ function dark(a){if(a<=0)return;ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.fil
 function stamp(str,a){if(a<=0)return;ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.globalAlpha=clamp(a);ctx.fillStyle='rgba(10,5,20,.55)';ctx.beginPath();ctx.roundRect(70,60,250,84,16);ctx.fill();ctx.fillStyle='#FFD58E';ctx.font=`800 54px ${FONT}`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(str,195,104);ctx.restore()}
 
 // ---------- props ----------
-function helmet(x,p,col='#F08A24'){const f=p.face||1;x.save();x.translate(p.x,p.y);x.scale(p.s,p.s);if(p.bend){x.translate(0,TH-14);x.rotate(p.bend);x.translate(0,-(TH-14))}x.translate(p.headX||0,-HR-20+(p.headY||0)+Math.sin(p.breath||0)*3);x.rotate(p.tilt||0);
+function helmet(x,p,col='#F08A24'){if(INK_STYLE){inkHelmetOver(x,p,col);return}const f=p.face||1;x.save();x.translate(p.x,p.y);x.scale(p.s,p.s);if(p.bend){x.translate(0,TH-14);x.rotate(p.bend);x.translate(0,-(TH-14))}x.translate(p.headX||0,-HR-20+(p.headY||0)+Math.sin(p.breath||0)*3);x.rotate(p.tilt||0);
  x.fillStyle=col;x.beginPath();x.arc(0,-34,HR+14,Math.PI*1.0,Math.PI*2.0);x.lineTo(HR+14,-30);x.lineTo(-HR-14,-30);x.closePath();x.fill();
  x.fillStyle='rgba(255,255,255,.25)';x.beginPath();x.ellipse(-34*f,-96,38,13,-.3*f,0,7);x.fill();x.fillStyle='#1A1626';x.beginPath();x.roundRect(-HR-16,-40,2*HR+32,14,7);x.fill();x.fillStyle='#1A1626';x.fillRect(f*(HR-6),-30,10,60);x.restore()}
 function stool(x,cx,fy,s=1,col='#D6413C'){x.save();x.translate(cx,fy);x.scale(s,s);x.fillStyle=col;x.beginPath();x.roundRect(-70,-150,140,22,8);x.fill();x.beginPath();x.moveTo(-62,-130);x.lineTo(-74,0);x.lineTo(-54,0);x.lineTo(-40,-130);x.fill();x.beginPath();x.moveTo(62,-130);x.lineTo(74,0);x.lineTo(54,0);x.lineTo(40,-130);x.fill();x.fillStyle='rgba(0,0,0,.18)';x.fillRect(-60,-128,120,8);x.restore()}
@@ -193,6 +200,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    if(p&&!p.walk&&!ots&&!(t>21.2&&s===1)&&!(s===5&&t>88.4)){const hw=h2wB(p,'r');a.fillStyle='#101018';a.beginPath();a.roundRect(hw[0]-6,hw[1]-46,34,60,6);a.fill();a.fillStyle=s===5?'rgba(160,200,230,.9)':'rgba(255,200,140,.9)';a.fillRect(hw[0]-2,hw[1]-42,26,48);contact('phone',hw,hw)}
    const rn=layer('rain',cam);if(s===1)drawRain(rn,t,.55,700,cam.x-1300,-300,1500);groundHits(rn,t,KERB+40,SOI_Y+60,s===1?30:12);
    const fg=layer('fg',cam,1.35);soiFG(fg,t);
+   if(INK_STYLE){inkGrit(L.shops.getContext('2d'),cam,5,.9);inkGrit(L.gnd.getContext('2d'),cam,7,.7)}
    comp([['sky',3],['shops',1.5],['gnd',0]]);reflect('act',SOI_Y+8,cam,.16,5);blit(ctx,L.act,0);blit(ctx,L.rain,0);blit(ctx,L.fg,7);
    if(C_.ots)otsShoulder(C_.ots,C_.side);
    if(s===5){const m=Math.floor(kf(t,[[74,59],[76,60],[80.5,67],[84.5,76],[88,79]]));const hh=m>=60?2:1,mm=m%60;stamp(`0${hh}:${String(mm).padStart(2,'0')}`,seg(t,74.3,74.8));}
@@ -291,6 +299,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
     drawHeld(a,tp,'r',propBottle(.48),{grip:'fixed',rot:t>163.2&&t<165.8?-.9*Math.sin(seg(t,163.2,165.8)*Math.PI):0,name:'bottleT'});
     drawHeld(a,yp,'r',propBottle(.44),{grip:'fixed',rot:t>163.6&&t<166.2?.9*Math.sin(seg(t,163.6,166.2)*Math.PI):0,name:'bottleY'});
    }
+   if(INK_STYLE){for(const [dx] of DOORS){inkRect(x,dx-128,CF-540,256,540,INK,7);inkRect(dl,dx-110,CF-522,220,522,INK,5)}inkGrit(x,cam,2,.9)}
    const fg=layer('fg',cam,1.3);corridorFG(fg);
    comp([['bg',s===12?2:1],['door',0]]);reflect('door',CF+2,cam,.08,6);reflect('act',CF+2,cam,.1,6);blit(ctx,L.act,0);blit(ctx,L.fg,8);
    if(C_.ots)otsShoulder(C_.ots,C_.side,1,!(s===4&&t>64.4)&&s!==12&&!(s===7&&t>104));
@@ -299,7 +308,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    if(s===12)flash(.25*(1-seg(t,158,158.6)),'255,226,180');
    return}
   if(s===8||s===9){ // ---------- Yai's room ----------
-   const morning=s===9;let x=layer('bg',cam);yaiRoom(x,t,morning?1:0);fridge(x,morning?ease(seg(t,124.4,125.6)):0);
+   const morning=s===9;let x=layer('bg',cam);yaiRoom(x,t,morning?1:0);fridge(x,morning?ease(seg(t,124.4,125.6)):0);if(INK_STYLE){inkRect(x,FX-150,RF-560,300,560,INK,7);inkGrit(x,cam,9,.9)}
    const a=layer('act',cam);
    if(s===8){ // the emergency: surprise -> recognition -> urgency -> action (all through the shared action library)
     x.fillStyle='rgba(8,6,20,.42)';x.fillRect(-900,-300,3800,1600);doorShaft(x,300,1500,RF-420,RF+60,.55);
@@ -336,7 +345,7 @@ FILM={dur:178,cuts:C,fadeIn:.4,fadeOut:1.2,
    const d=layer('dust',cam);const r=rng(5);for(let i=0;i<40;i++){const px=200+r()*900,py=200+((r()*700+t*12*(.5+r()))%700);d.fillStyle=`rgba(255,240,210,${.15+.2*r()})`;d.beginPath();d.arc(px+Math.sin(t+i)*8,py,2+r()*2,0,7);d.fill()}
    comp([['bg',1]]);reflect('act',RF+2,cam,.06,8);blit(ctx,L.act,0);blit(ctx,L.dust,1);flash(.3*(1-seg(t,121,121.5)),'255,236,210');return}
   if(s===10){ // ---------- hospital ----------
-   let x=layer('bg',cam);ward(x,t);bedBack(x);const a=layer('act',cam);
+   let x=layer('bg',cam);ward(x,t);bedBack(x);if(INK_STYLE)inkGrit(x,cam,11,.6);const a=layer('act',cam);
    // curtain on its rail (soft fabric folds) frames the left of the bed
    x.fillStyle='#9DB3AE';x.fillRect(-200,60,700,8);for(let i=0;i<7;i++){const g=x.createLinearGradient(-180+i*60,0,-130+i*60,0);g.addColorStop(0,'#C9DDD6');g.addColorStop(1,'#A9C3BB');x.fillStyle=g;x.fillRect(-180+i*60,68,62,820)}
    // hands meet over the blanket: both lean in from the hips and shoulders (no locked arms); after contact a small squeeze, then Ton's other hand covers hers

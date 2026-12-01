@@ -1,5 +1,12 @@
 # Work log
 
+## 2026-12-01 — rea-video + reanimate, ref นายจ๋อง, our "ink" character style
+- Installed rea-video (CLI via uv py3.12 + skill) and reanimate (skill + bun deps + chromium headless shell); persisted in .claude/hooks/install-skills.sh
+- นายจ๋อง = YouTube channel UCsMCNQZp2Sxht7cBuxzzXuA; search finds 1 public video (r4uM3eFLxng, 429K views). Video download blocked (YouTube bot check) → analysed the public thumbnail only; did not try to bypass the bot check
+- Style read-out + our rules: engine/STYLE_INK.md. New engine/shared/style_ink.js (opt-in style:'ink'): big pale inked head, hair presets, shirt torso + stick limbs, mitten hands, comic marks, ink helmet, grit texture, ink edges, OTS for ink
+- water: INK_STYLE flag in film.js switches all 4 characters; stills checked (mirrored fringe bug fixed)
+- Pending: run rea-video/reanimate on a real reference clip when the user uploads one
+
 ## 2026-12-01 — Visual engine upgrade (shared engine) + One Bottle emergency/hospital/ending, 30 s test
 - New repo-local engine: engine/vendor/stickman (upstream MIT engine+scripts+sfx, builds no longer need ~/.claude/skills) + engine/shared:
   rig.js (p.behind arm layering, p.kneeDir per-knee, p.turn 3/4), pose.js (soft reach, leanToReach, sit/crouch/kneel/lying, feetShadow),

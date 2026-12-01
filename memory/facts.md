@@ -32,10 +32,14 @@
 - เพลงประกอบจริง: Freesound CC0 (ค้น `--max-sec 180 --sort rating`) แล้ว `earshot rank "<อารมณ์>" music/*.mp3` เลือก
 - unslop-writing ใช้ตรวจบท/ข้อความทุกครั้งในขั้น critic ของ story-engine
 
+- rea-video (`rea-video survey|decompose <mp4> -o out/x --lang en`) และ reanimate (สกิล, bun) ติดตั้งแล้ว ใช้แกะคลิปอ้างอิง ต้องมีไฟล์วิดีโอในเครื่อง
+- สไตล์ตัวละครของช่อง = ink (engine/STYLE_INK.md) ได้แรงบันดาลใจจากนายจ๋อง แต่หน้า/ผม/สี/ฟอนต์เป็นของเราเอง ห้ามลอก
+
 ## Network gotchas
 - edge-tts ใช้ไม่ได้ (speech.platform.bing.com ถูก proxy บล็อก)
 - github.com/raw ถูกบล็อก 403 → ใช้ cdn.jsdelivr.net/gh/... แทน
 - apt ใช้ไม่ได้
+- ดาวน์โหลดวิดีโอ YouTube จากเครื่องนี้ไม่ได้ (โดนเช็กบอท) ห้ามพยายามเลี่ยง → ขอให้ผู้ใช้อัปโหลดไฟล์ หรือใช้ภาพปก i.ytimg.com
 
 ## User preferences
 - ชอบให้รีเสิร์จ → วางแผน → ลงมือทำ ตามลำดับ

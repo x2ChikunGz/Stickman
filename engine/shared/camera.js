@@ -22,7 +22,7 @@ function schedule(t,list){let cur=list[0];for(const s of list)if(t>=s.t)cur=s;co
 function qaCam(c){if(typeof REPORT!=='undefined'&&REPORT)REPORT.cam={x:c.x,y:c.y,z:c.z}}
 const w2s=(c,w)=>[(w[0]-c.x)*c.z+W/2,(w[1]-c.y)*c.z+H/2];
 
-function otsShoulder(who,side,a=1,helm=true){const o=layer('ots',null);o.setTransform(1,0,0,1,0,0);const sx=side>0?W-170:170,sy=H+40;
+function otsShoulder(who,side,a=1,helm=true){const CH=who==='ton'?TON:who==='yai'?YAI:GUARD;if(CH.style==='ink'&&typeof otsShoulderInk==='function')return otsShoulderInk(CH,side,a,who==='ton'&&helm?'#F08A24':null);const o=layer('ots',null);o.setTransform(1,0,0,1,0,0);const sx=side>0?W-170:170,sy=H+40;
  const ch=who==='ton'?TON:who==='yai'?YAI:GUARD;o.globalAlpha=a;o.fillStyle=ch.hood;o.beginPath();o.ellipse(sx,sy,330,250,0,0,7);o.fill();o.fillStyle=ch.cloth;o.beginPath();o.ellipse(sx+side*10,sy+20,300,230,0,0,7);o.fill();
  if(who==='ton'&&helm){o.fillStyle='#F08A24';o.beginPath();o.arc(sx-side*20,sy-290,190,Math.PI,0);o.lineTo(sx-side*20+190,sy-260);o.lineTo(sx-side*20-190,sy-260);o.fill();o.fillStyle='#1A1626';o.fillRect(sx-side*20-196,sy-300,392,22)}
  else{o.fillStyle=ch.skin;o.beginPath();o.arc(sx-side*10,sy-300,170,0,7);o.fill();o.fillStyle=ch.hair||'#2A2222';o.beginPath();o.arc(sx-side*10,sy-310,178,Math.PI*1.0,Math.PI*2.05);o.fill();o.beginPath();o.arc(sx-side*10+side*60,sy-300,150,0,7);o.fill()}
