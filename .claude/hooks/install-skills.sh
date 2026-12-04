@@ -25,6 +25,9 @@ command -v agent-reach >/dev/null || { uv tool install -q https://github.com/Pan
 command -v earshot >/dev/null || uv tool install -q "earshot[listen,measure,images] @ git+https://github.com/Leonxlnx/earshot" --index https://download.pytorch.org/whl/cpu --index-strategy unsafe-best-match
 if [ ! -f "$D/earshot/SKILL.md" ] || [ ! -f "$D/real-sound/SKILL.md" ]; then T=$(mktemp -d); git clone -q --depth 1 https://github.com/Leonxlnx/earshot "$T/e" && cp -r "$T/e/skills/earshot" "$T/e/skills/real-sound" "$D/"; rm -rf "$T"; fi
 if [ ! -f "$D/real-sfx/SKILL.md" ]; then T=$(mktemp -d); git clone -q --depth 1 https://github.com/Clipwing/skills "$T/c" && cp -r "$T/c/skills/real-sfx" "$D/" && (cd "$D/real-sfx" && python3 scripts/setup.py init --uisfx --index >/dev/null 2>&1); rm -rf "$T"; fi
+# rea-video (Apache-2.0: reverse-engineer a video shot by shot) and reanimate (MIT: clone + verify animation frame by frame)
+command -v rea-video >/dev/null || uv tool install -q -p 3.12 "rea-video[ocr] @ git+https://github.com/JuneYaooo/rea-video" 2>/dev/null
+if [ ! -f "$D/rea-video/SKILL.md" ] || [ ! -f "$D/reanimate/SKILL.md" ]; then T=$(mktemp -d); git clone -q --depth 1 https://github.com/JuneYaooo/rea-video "$T/r" && cp -r "$T/r/skills/rea-video" "$D/"; git clone -q --depth 1 https://github.com/NiazMorshed2007/reanimate "$T/n" && cp -r "$T/n/skills/reanimate" "$D/" && (cd "$D/reanimate/scripts" && bash setup.sh >/dev/null 2>&1); rm -rf "$T"; fi
 # Thai fonts
 F="$HOME/.local/share/fonts"; mkdir -p "$F"
 for f in sarabun/Sarabun-Regular sarabun/Sarabun-Bold kanit/Kanit-Regular kanit/Kanit-Bold prompt/Prompt-Bold; do

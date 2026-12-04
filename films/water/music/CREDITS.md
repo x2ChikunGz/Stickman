@@ -1,0 +1,5 @@
+- `bittersweet.mp3`: "Bittersweet Piano #1 (With Intro/Outro) (A Major)" by kanaizo (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/kanaizo/sounds/755823/
+- `sleepy.mp3`: "Sleepy Upright Piano Seamless Loop" by blankie.rest (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/blankie.rest/sounds/859607/
+- `uncertain.mp3`: "Background music of uncertainty" by Destructo20 (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Destructo20/sounds/774883/
+- `melancholic.mp3`: "Melancholic Piano Loop" by Jadis0x (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/Jadis0x/sounds/761294/
+- `emotional.mp3`: "Realistic Emotional Piano Melody Beautiful.wav" by iliyabylich04 (Freesound), http://creativecommons.org/publicdomain/zero/1.0/ — https://freesound.org/people/iliyabylich04/sounds/641077/

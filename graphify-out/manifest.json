@@ -12,15 +12,15 @@
     "semantic_hash": ""
   },
   "memory/facts.md": {
-    "mtime": 1796106707.039136,
-    "seen": 1796106707.9354844,
-    "ast_hash": "c3c120d36b93d00f688bfb56dc0816bf",
+    "mtime": 1796167250.5693336,
+    "seen": 1796167367.539785,
+    "ast_hash": "77c43162514b9aa2f3785d8c262c984d",
     "semantic_hash": ""
   },
   "memory/log.md": {
-    "mtime": 1796106707.0386252,
-    "seen": 1796106707.9354856,
-    "ast_hash": "4b170eb4d756c5cc63d1deefca978175",
+    "mtime": 1796167250.5699487,
+    "seen": 1796167367.5397866,
+    "ast_hash": "b2a02227b2be2803134cfdef3bff9cc5",
     "semantic_hash": ""
   },
   "tools/openverse_sfx.py": {
@@ -35,64 +35,16 @@
     "ast_hash": "ab81910f49133a3dca1067060f0590fd",
     "semantic_hash": ""
   },
-  "films/ceo/chars.js": {
-    "mtime": 1796025235.0000124,
-    "seen": 1796059078.9973662,
-    "ast_hash": "0132879728826b2c3f92de8b5b6aefc2",
-    "semantic_hash": ""
-  },
-  "films/ceo/core.js": {
-    "mtime": 1796025235.000027,
-    "seen": 1796059078.997369,
-    "ast_hash": "75a10212a3608b35e9163bbdcce21ef5",
-    "semantic_hash": ""
-  },
   "films/ceo/film.js": {
     "mtime": 1796058987.1106513,
     "seen": 1796059078.9973707,
     "ast_hash": "12dbb19d66aeaae8ee1f5651f048ea86",
     "semantic_hash": ""
   },
-  "films/ceo/motion.js": {
-    "mtime": 1796025235.000045,
-    "seen": 1796059078.9973724,
-    "ast_hash": "c577e281a02eec55bdf2064f1e00b1ae",
-    "semantic_hash": ""
-  },
-  "films/ceo/props.js": {
-    "mtime": 1796025235.0000541,
-    "seen": 1796059078.997374,
-    "ast_hash": "4a965aeafd1859203ed04269d0c94e90",
-    "semantic_hash": ""
-  },
-  "films/ceo/sets/cafe.js": {
-    "mtime": 1796025235.0000792,
-    "seen": 1796059078.9973755,
-    "ast_hash": "0c53183c33c69b3821432c44acb58597",
-    "semantic_hash": ""
-  },
-  "films/ceo/sets/room.js": {
-    "mtime": 1796025235.0000923,
-    "seen": 1796059078.997377,
-    "ast_hash": "1d10d79cc8f07d6c4a2a09e26010421e",
-    "semantic_hash": ""
-  },
-  "films/ceo/sets/street.js": {
-    "mtime": 1796025235.0001042,
-    "seen": 1796059078.9973783,
-    "ast_hash": "bdafb5f80fc1a85e314aeb9df27aed6e",
-    "semantic_hash": ""
-  },
-  "films/ceo/sets/symbolic.js": {
-    "mtime": 1796025235.0001154,
-    "seen": 1796059078.9973798,
-    "ast_hash": "e982254c0676045b8c4c4da611fd7987",
-    "semantic_hash": ""
-  },
   "films/ceo/index.html": {
-    "mtime": 1796025235.000037,
-    "seen": 1796059078.9973905,
-    "ast_hash": "d38b22ed528789d9e4a71a37950a975d",
+    "mtime": 1796144944.0017943,
+    "seen": 1796146777.6789076,
+    "ast_hash": "668f232ca52cffba9c160fa57a29997e",
     "semantic_hash": ""
   },
   "films/ceo/sfx/CREDITS.md": {
@@ -102,8 +54,8 @@
     "semantic_hash": ""
   },
   "films/ceo/contact_sheet.jpg": {
-    "mtime": 1796059058.4367454,
-    "seen": 1796059078.9974008,
+    "mtime": 1796146749.913859,
+    "seen": 1796146777.6789227,
     "ast_hash": "a4cb761042c1dd16571d42d1735fd282",
     "semantic_hash": ""
   },
@@ -144,9 +96,9 @@
     "semantic_hash": ""
   },
   "films/ceo/make_v2.sh": {
-    "mtime": 1796106637.145123,
-    "seen": 1796106707.9354615,
-    "ast_hash": "77c42dadb1e04ec382d06a9cb0f60f39",
+    "mtime": 1796145133.397012,
+    "seen": 1796146777.6788826,
+    "ast_hash": "cea28acae1ebbb7c7988d6d93703d182",
     "semantic_hash": ""
   },
   "tools/build_sfxlib.py": {
@@ -597,6 +549,1434 @@
     "mtime": 1796106356.766369,
     "seen": 1796106707.9355757,
     "ast_hash": "cd055340aa4ace63e59bd6ea22a9f724",
+    "semantic_hash": ""
+  },
+  "films/water/audio_mix.py": {
+    "mtime": 1796131365.7635005,
+    "seen": 1796133286.743268,
+    "ast_hash": "9b75f30bccc1e51450359ce17095ec6f",
+    "semantic_hash": ""
+  },
+  "films/water/film.js": {
+    "mtime": 1796166284.2508261,
+    "seen": 1796167079.2578373,
+    "ast_hash": "442bf4ec7dadc1a030b568ccc119cd12",
+    "semantic_hash": ""
+  },
+  "films/water/lines.js": {
+    "mtime": 1796166889.8441954,
+    "seen": 1796167079.257839,
+    "ast_hash": "0f955dc703beb9026467f93d83566b1f",
+    "semantic_hash": ""
+  },
+  "films/water/timeline.py": {
+    "mtime": 1796145101.5348444,
+    "seen": 1796146777.6788926,
+    "ast_hash": "5ff10234444709d8665735f67b76c24a",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines.json": {
+    "mtime": 1796109956.5412676,
+    "seen": 1796110695.262212,
+    "ast_hash": "d01efc8a625523357cf41bd81b7f76a9",
+    "semantic_hash": ""
+  },
+  "films/water/vo/split.py": {
+    "mtime": 1796109954.7006824,
+    "seen": 1796110695.2622135,
+    "ast_hash": "59bc07c9f1c664a55d4ed4ba52ec7579",
+    "semantic_hash": ""
+  },
+  "films/water/TOPIC.md": {
+    "mtime": 1796109523.4641602,
+    "seen": 1796110695.2622242,
+    "ast_hash": "31ea4a9f801ba49642585e304d1e11d3",
+    "semantic_hash": ""
+  },
+  "films/water/index.html": {
+    "mtime": 1796162217.470741,
+    "seen": 1796163502.9163206,
+    "ast_hash": "227fbb07f3d1e15dca719527d2af5d2d",
+    "semantic_hash": ""
+  },
+  "films/water/music/CREDITS.md": {
+    "mtime": 1796110686.3507037,
+    "seen": 1796110695.262226,
+    "ast_hash": "d0a28b938e9bd0d9084734ff0c1154c3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/CREDITS.md": {
+    "mtime": 1796110558.1202219,
+    "seen": 1796110695.2622273,
+    "ast_hash": "04feb70489ee3679ecc97340b8047dfd",
+    "semantic_hash": ""
+  },
+  "films/water/music/bittersweet.mp3": {
+    "mtime": 1796109605.124165,
+    "seen": 1796110695.2622395,
+    "ast_hash": "de87d3dae565ba2e55a2e4a779fbd565",
+    "semantic_hash": ""
+  },
+  "films/water/music/emotional.mp3": {
+    "mtime": 1796109743.3961732,
+    "seen": 1796110695.2622402,
+    "ast_hash": "1ceb5ba060b8d34c88119d622751bbbb",
+    "semantic_hash": ""
+  },
+  "films/water/music/melancholic.mp3": {
+    "mtime": 1796109724.2001722,
+    "seen": 1796110695.2622416,
+    "ast_hash": "3979beb5549beaec645bc193cabde848",
+    "semantic_hash": ""
+  },
+  "films/water/music/sleepy.mp3": {
+    "mtime": 1796109664.3161685,
+    "seen": 1796110695.262243,
+    "ast_hash": "15dc3896a74916356aba1dbe5192de00",
+    "semantic_hash": ""
+  },
+  "films/water/music/uncertain.mp3": {
+    "mtime": 1796109691.6561704,
+    "seen": 1796110695.2622437,
+    "ast_hash": "24b26f687d07887e40afc5dc0d8cf14a",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/bodyfall.mp3": {
+    "mtime": 1796110514.5682192,
+    "seen": 1796110695.262245,
+    "ast_hash": "53efd6c902f6bfba9ae4a89b241135e3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/bottlecap.mp3": {
+    "mtime": 1796110547.1682212,
+    "seen": 1796110695.2622457,
+    "ast_hash": "31f5a5274176ff777af2c60ac7e92cd3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/coins.mp3": {
+    "mtime": 1796110505.1882186,
+    "seen": 1796110695.2622466,
+    "ast_hash": "ae219d63a02fa2b5a4d77ce4faf926ee",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/crickets.mp3": {
+    "mtime": 1796110546.1762211,
+    "seen": 1796110695.2622473,
+    "ast_hash": "3631b7d646cd9f8252b49bf4a0d3d0c6",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/ding.mp3": {
+    "mtime": 1796110513.632219,
+    "seen": 1796110695.2622488,
+    "ast_hash": "c563c1d9a1a24c7b6ba88222a33cda08",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/doorclose.mp3": {
+    "mtime": 1796110547.992221,
+    "seen": 1796110695.26225,
+    "ast_hash": "c7d688297fe993a582fad1a43798ea06",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/fluor.mp3": {
+    "mtime": 1796110530.4322202,
+    "seen": 1796110695.262251,
+    "ast_hash": "a16711e39031d688eaaf84f224bf62b8",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/fridge.mp3": {
+    "mtime": 1796110511.8682191,
+    "seen": 1796110695.2622519,
+    "ast_hash": "e8315d153e98f64c816783fcf63d41c3",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/keys.mp3": {
+    "mtime": 1796110512.872219,
+    "seen": 1796110695.2622528,
+    "ast_hash": "34d92d277b667c56bf3b771c7c080a48",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/knock.mp3": {
+    "mtime": 1796110503.3762186,
+    "seen": 1796110695.2622535,
+    "ast_hash": "106366d610872d98dec8466b15bb0a08",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/knock4.mp3": {
+    "mtime": 1796110504.4002185,
+    "seen": 1796110695.2622545,
+    "ast_hash": "f8c2448a597ec99d22b2a8d64688e591",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/monitor.mp3": {
+    "mtime": 1796110531.2522202,
+    "seen": 1796110695.2622557,
+    "ast_hash": "69461ebbd6af5b450c594b0cd579a972",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/moto.mp3": {
+    "mtime": 1796110506.9362187,
+    "seen": 1796110695.2622564,
+    "ast_hash": "cd13442e76acb3ead8020f39e9eb67c7",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/motopass.mp3": {
+    "mtime": 1796110553.2402215,
+    "seen": 1796110695.262257,
+    "ast_hash": "19b8b4118b989e00916e2f1f1cc3af07",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/rain.mp3": {
+    "mtime": 1796110522.4602196,
+    "seen": 1796110695.2622578,
+    "ast_hash": "685ca798f88c47574e1ce80d1186af19",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/siren.mp3": {
+    "mtime": 1796110510.928219,
+    "seen": 1796110695.262259,
+    "ast_hash": "e3ac18e336a4ccd1d2fa63210cec4168",
+    "semantic_hash": ""
+  },
+  "films/water/sfx/vespa.mp3": {
+    "mtime": 1796110558.1202219,
+    "seen": 1796110695.2622597,
+    "ast_hash": "40776c27f233a799089007886a0c59db",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird1.wav": {
+    "mtime": 1796109956.288186,
+    "seen": 1796110695.2622604,
+    "ast_hash": "1c08d1b4b285c685a9da622aeb118513",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird2.wav": {
+    "mtime": 1796109956.344186,
+    "seen": 1796110695.2622612,
+    "ast_hash": "5c2309816c1ecc37f1ef1c13b132d2fd",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/bird3.wav": {
+    "mtime": 1796109956.400186,
+    "seen": 1796110695.262262,
+    "ast_hash": "8508cd8280782eea875e9786196ee724",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/guard1.wav": {
+    "mtime": 1796109956.536186,
+    "seen": 1796110695.2622628,
+    "ast_hash": "1fa594c3e72f4443aaef48d63c9c7caa",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton1.wav": {
+    "mtime": 1796109955.020186,
+    "seen": 1796110695.2622638,
+    "ast_hash": "1f95f4e6f0a9bd0737c6e321f765405e",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton10.wav": {
+    "mtime": 1796109955.568186,
+    "seen": 1796110695.2622647,
+    "ast_hash": "0c0d37c753cc8ca2988e52c6cbed54c4",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton2.wav": {
+    "mtime": 1796109955.096186,
+    "seen": 1796110695.2622657,
+    "ast_hash": "120ae151500044b60b0c0ba1246268f8",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton3.wav": {
+    "mtime": 1796109955.152186,
+    "seen": 1796110695.2622666,
+    "ast_hash": "605ebdb17a2a2ea361f890c197364bb0",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton4.wav": {
+    "mtime": 1796109955.224186,
+    "seen": 1796110695.2622674,
+    "ast_hash": "94689b01c0735e1a4d079feab310c0e5",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton5.wav": {
+    "mtime": 1796109955.276186,
+    "seen": 1796110695.2622683,
+    "ast_hash": "dfacb20083e899efe49530197e0d8cb3",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton6.wav": {
+    "mtime": 1796109955.328186,
+    "seen": 1796110695.2622693,
+    "ast_hash": "d6c0255e95684034b912e5d6a68a19cf",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton7.wav": {
+    "mtime": 1796109955.368186,
+    "seen": 1796110695.2622702,
+    "ast_hash": "8a79c3ab6db9b64e01dced1766a78936",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton8.wav": {
+    "mtime": 1796109955.444186,
+    "seen": 1796110695.262271,
+    "ast_hash": "bdf9d4b1b0015644d2c46268dade8c36",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/ton9.wav": {
+    "mtime": 1796109955.500186,
+    "seen": 1796110695.262272,
+    "ast_hash": "8422041a0e37ddd12d7e2f0b9a93407c",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai1.wav": {
+    "mtime": 1796109955.792186,
+    "seen": 1796110695.2622728,
+    "ast_hash": "e03289f7087ad32ad1e92db8f2f3876d",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai2.wav": {
+    "mtime": 1796109955.852186,
+    "seen": 1796110695.262274,
+    "ast_hash": "f0d972e8107fd18ecf548d7bb3612291",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai3.wav": {
+    "mtime": 1796109955.912186,
+    "seen": 1796110695.2622747,
+    "ast_hash": "5c48c6389c7593e0638558fc25dcc780",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai4.wav": {
+    "mtime": 1796109955.960186,
+    "seen": 1796110695.2622757,
+    "ast_hash": "d8febfa208666cd11e33d9adf2401a69",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai5.wav": {
+    "mtime": 1796109956.020186,
+    "seen": 1796110695.2622764,
+    "ast_hash": "e768724000d197ddeda579c941721b5f",
+    "semantic_hash": ""
+  },
+  "films/water/vo/lines/yai6.wav": {
+    "mtime": 1796109956.088186,
+    "seen": 1796110695.2622774,
+    "ast_hash": "f29d34384481d40f726d6d1226afe2cf",
+    "semantic_hash": ""
+  },
+  "films/water/make_final.sh": {
+    "mtime": 1796114440.1721408,
+    "seen": 1796115031.9986005,
+    "ast_hash": "9dc1c7afd4edd8ccb80617b66191307f",
+    "semantic_hash": ""
+  },
+  "films/water/one-bottle.mp4": {
+    "mtime": 1796167039.9154828,
+    "seen": 1796167079.2581482,
+    "ast_hash": "e5851297712c6a8d0b4fea24304de945",
+    "semantic_hash": ""
+  },
+  "films/water/acting.js": {
+    "mtime": 1796146190.495176,
+    "seen": 1796146777.678884,
+    "ast_hash": "8b7da6d80ebb2efa93f98aad761afbe2",
+    "semantic_hash": ""
+  },
+  "films/water/REVIEW_FOR_CHATGPT.md": {
+    "mtime": 1796143771.6927252,
+    "seen": 1796146777.6789098,
+    "ast_hash": "90c213a562ec67908b9ce76e15e94f96",
+    "semantic_hash": ""
+  },
+  "films/water/contact_sheet.jpg": {
+    "mtime": 1796166889.6474738,
+    "seen": 1796167079.2579274,
+    "ast_hash": "a67a4090b937fd193f437f113186a774",
+    "semantic_hash": ""
+  },
+  "films/water/qa/before_after.jpg": {
+    "mtime": 1796133187.051115,
+    "seen": 1796133286.7433157,
+    "ast_hash": "bbc4b9d6dd7bb8cc454942b731bd5c1f",
+    "semantic_hash": ""
+  },
+  "films/water/qa/motion_collapse.jpg": {
+    "mtime": 1796133187.4151566,
+    "seen": 1796133286.7433162,
+    "ast_hash": "95a24361ce095131a937fb99c605de63",
+    "semantic_hash": ""
+  },
+  "films/water/qa/motion_hands.jpg": {
+    "mtime": 1796133187.6362448,
+    "seen": 1796133286.7433174,
+    "ast_hash": "495a96a00c9e3971fcff3be1ae77538e",
+    "semantic_hash": ""
+  },
+  "films/water/one-bottle-10mb.mp4": {
+    "mtime": 1796133282.2392313,
+    "seen": 1796133286.7433293,
+    "ast_hash": "515f2568fdcf1d1f659337c9f33dab3b",
+    "semantic_hash": ""
+  },
+  "engine/shared/actions.js": {
+    "mtime": 1796162575.3290408,
+    "seen": 1796163502.9162064,
+    "ast_hash": "0509d71f9bcb00415969abcf1f753aa8",
+    "semantic_hash": ""
+  },
+  "engine/shared/camera.js": {
+    "mtime": 1796147645.2985148,
+    "seen": 1796147717.2901535,
+    "ast_hash": "53b5edf3402bdf4a091da5dc03ba45d8",
+    "semantic_hash": ""
+  },
+  "engine/shared/environment.js": {
+    "mtime": 1796144935.305794,
+    "seen": 1796146777.6788425,
+    "ast_hash": "13d80ad34f482984c7341a55274e4a71",
+    "semantic_hash": ""
+  },
+  "engine/shared/pose.js": {
+    "mtime": 1796166284.2500699,
+    "seen": 1796167079.2577817,
+    "ast_hash": "5ad765045a1f46db9270800f4c0f4f23",
+    "semantic_hash": ""
+  },
+  "engine/shared/props.js": {
+    "mtime": 1796144935.305794,
+    "seen": 1796146777.6788461,
+    "ast_hash": "d9206f80a75d02eea724a7379bcc26d4",
+    "semantic_hash": ""
+  },
+  "engine/shared/qa.py": {
+    "mtime": 1796145692.1371255,
+    "seen": 1796146777.6788476,
+    "ast_hash": "48807f1369810672e8926ce9706b2bbd",
+    "semantic_hash": ""
+  },
+  "engine/shared/rig.js": {
+    "mtime": 1796144751.2613013,
+    "seen": 1796146777.6788483,
+    "ast_hash": "ac8d89b0e4de64a043e979110168f2b9",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/chars.js": {
+    "mtime": 1796144723.4012816,
+    "seen": 1796146777.6788495,
+    "ast_hash": "0132879728826b2c3f92de8b5b6aefc2",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/core.js": {
+    "mtime": 1796144723.401511,
+    "seen": 1796146777.6788504,
+    "ast_hash": "75a10212a3608b35e9163bbdcce21ef5",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/motion.js": {
+    "mtime": 1796144723.4017606,
+    "seen": 1796146777.6788518,
+    "ast_hash": "c577e281a02eec55bdf2064f1e00b1ae",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/props.js": {
+    "mtime": 1796144723.4018538,
+    "seen": 1796146777.6788528,
+    "ast_hash": "4a965aeafd1859203ed04269d0c94e90",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/sets/cafe.js": {
+    "mtime": 1796144723.4018967,
+    "seen": 1796146777.678854,
+    "ast_hash": "0c53183c33c69b3821432c44acb58597",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/sets/room.js": {
+    "mtime": 1796144723.4020724,
+    "seen": 1796146777.678855,
+    "ast_hash": "1d10d79cc8f07d6c4a2a09e26010421e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/sets/street.js": {
+    "mtime": 1796144723.402147,
+    "seen": 1796146777.6788561,
+    "ast_hash": "bdafb5f80fc1a85e314aeb9df27aed6e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/sets/symbolic.js": {
+    "mtime": 1796144723.4022555,
+    "seen": 1796146777.6788576,
+    "ast_hash": "e982254c0676045b8c4c4da611fd7987",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/align.py": {
+    "mtime": 1796144723.466963,
+    "seen": 1796146777.6788585,
+    "ast_hash": "514af82abfbe65c2029a0be32871a280",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/audio_kit.py": {
+    "mtime": 1796144723.4669857,
+    "seen": 1796146777.6788592,
+    "ast_hash": "a23d542f35e7d07961cfacf3c35e49de",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/audit.py": {
+    "mtime": 1796144723.467005,
+    "seen": 1796146777.6788604,
+    "ast_hash": "509935374d488c07a1c58752fcb63114",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/build.py": {
+    "mtime": 1796144723.467017,
+    "seen": 1796146777.678865,
+    "ast_hash": "1b54abb396dd0f91ea48a527952ccc4f",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/bundle_player.py": {
+    "mtime": 1796144723.4671125,
+    "seen": 1796146777.678866,
+    "ast_hash": "ee399b14778283421069e8a05559d48b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/common.py": {
+    "mtime": 1796144723.4671254,
+    "seen": 1796146777.6788669,
+    "ast_hash": "f998a8de7452403aeabcee7b84a359bd",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/doctor.py": {
+    "mtime": 1796144723.4671946,
+    "seen": 1796146777.678868,
+    "ast_hash": "e45caefe227a9ee3a68278a790f60153",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/new_film.py": {
+    "mtime": 1796144723.4672484,
+    "seen": 1796146777.6788685,
+    "ast_hash": "c2ace2803c6badd49c6eedeaafecdc74",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/stills.py": {
+    "mtime": 1796144723.4672966,
+    "seen": 1796146777.6788695,
+    "ast_hash": "77ec692f955ad285f8f9f144bc1a8c4d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/storyboard.py": {
+    "mtime": 1796144723.4673555,
+    "seen": 1796146777.6788702,
+    "ast_hash": "094e1b092a4694370be6a6ddfa5feeba",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/scripts/tts.py": {
+    "mtime": 1796144723.467425,
+    "seen": 1796146777.6788714,
+    "ast_hash": "77c0b888707900186a003a070ddf9381",
+    "semantic_hash": ""
+  },
+  "films/water/make_test30.sh": {
+    "mtime": 1796145562.6569068,
+    "seen": 1796146777.678891,
+    "ast_hash": "cb8b68460984524e4cac933152b2481b",
+    "semantic_hash": ""
+  },
+  "tools/build_film.sh": {
+    "mtime": 1796145133.4026406,
+    "seen": 1796146777.6788957,
+    "ast_hash": "7e691168ec614de1ad6ab1ed53b63741",
+    "semantic_hash": ""
+  },
+  "tools/qa_film.sh": {
+    "mtime": 1796145133.4038377,
+    "seen": 1796146777.6789002,
+    "ast_hash": "8d818400e1945626323f15ae1bc7a611",
+    "semantic_hash": ""
+  },
+  "engine/README.md": {
+    "mtime": 1796145147.8618016,
+    "seen": 1796146777.678903,
+    "ast_hash": "0b3c0d0cf845eddf40c90aa57ce861ab",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/UPSTREAM.txt": {
+    "mtime": 1796144723.467425,
+    "seen": 1796146777.678904,
+    "ast_hash": "7a2c0e8fa5aec9cd90effd2746ace8ca",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/engine/index.html": {
+    "mtime": 1796144723.4015884,
+    "seen": 1796146777.6789048,
+    "ast_hash": "d38b22ed528789d9e4a71a37950a975d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/CREDITS.txt": {
+    "mtime": 1796144723.4023368,
+    "seen": 1796146777.678906,
+    "ast_hash": "bd115085fa5f427af82224d4c6056492",
+    "semantic_hash": ""
+  },
+  "films/water/qa/report.md": {
+    "mtime": 1796148243.362364,
+    "seen": 1796163502.9163249,
+    "ast_hash": "29e62be83f546b1d757e07b279f84648",
+    "semantic_hash": ""
+  },
+  "films/water/qa/motion_113_117.4.jpg": {
+    "mtime": 1796148240.4298306,
+    "seen": 1796163502.9163425,
+    "ast_hash": "2aaf1d9e4c7d5e148228dcdf478c5043",
+    "semantic_hash": ""
+  },
+  "films/water/qa/motion_146.5_150.jpg": {
+    "mtime": 1796146671.141181,
+    "seen": 1796146777.678927,
+    "ast_hash": "86f750a06d5988fbb62d346162f878ca",
+    "semantic_hash": ""
+  },
+  "films/water/qa/review_sheet.jpg": {
+    "mtime": 1796148243.3581452,
+    "seen": 1796163502.916349,
+    "ast_hash": "4d7e1b2204eebab3d0f1215ae5255970",
+    "semantic_hash": ""
+  },
+  "films/water/qa/shots_sheet.jpg": {
+    "mtime": 1796148237.2877164,
+    "seen": 1796163502.9163506,
+    "ast_hash": "6f464d388d3cda78c33facc8ba865f9b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/bookplace1.ogg": {
+    "mtime": 1796144723.402547,
+    "seen": 1796146777.6789324,
+    "ast_hash": "0679f9268d0182d98f946fbd3b23ad2b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/chop.ogg": {
+    "mtime": 1796144723.4026194,
+    "seen": 1796146777.6789331,
+    "ast_hash": "8f357819da0d5101a67a5e46be6de1ab",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/cloth1.ogg": {
+    "mtime": 1796144723.402693,
+    "seen": 1796146777.678934,
+    "ast_hash": "3c4786f48407df7594b6b61c3ab8a108",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/cloth2.ogg": {
+    "mtime": 1796144723.402762,
+    "seen": 1796146777.6789348,
+    "ast_hash": "c5088752a8b01837d294d6c687957f67",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/cloth3.ogg": {
+    "mtime": 1796144723.4028327,
+    "seen": 1796146777.6789355,
+    "ast_hash": "7bb086582f50adf131d662d839d25071",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/cloth4.ogg": {
+    "mtime": 1796144723.4029,
+    "seen": 1796146777.6789362,
+    "ast_hash": "7419241aec89f62472f1171073662217",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/creak1.ogg": {
+    "mtime": 1796144723.4029822,
+    "seen": 1796146777.6789372,
+    "ast_hash": "983491662cb14781dd0b08ce0191e3d6",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/creak2.ogg": {
+    "mtime": 1796144723.4030497,
+    "seen": 1796146777.678938,
+    "ast_hash": "6c1a5859e223844e7fb5fdfb1210bf1a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/creak3.ogg": {
+    "mtime": 1796144723.4031186,
+    "seen": 1796146777.6789389,
+    "ast_hash": "f319fa326b96e6148a1b91fe47ab649a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/doorclose-1.ogg": {
+    "mtime": 1796144723.4031875,
+    "seen": 1796146777.6789398,
+    "ast_hash": "724d7f96cd26a77d950423af5c4f9e97",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/doorclose-2.ogg": {
+    "mtime": 1796144723.4032633,
+    "seen": 1796146777.6789408,
+    "ast_hash": "393846ffd2207ca685d328a6728efcc4",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/dooropen-1.ogg": {
+    "mtime": 1796144723.4033346,
+    "seen": 1796146777.678942,
+    "ast_hash": "3c72451feefdd22bc5a2dd98b92f06ac",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/dooropen-2.ogg": {
+    "mtime": 1796144723.403432,
+    "seen": 1796146777.6789427,
+    "ast_hash": "d034fb2d9181e4235e11bfacc299e82a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/drawknife1.ogg": {
+    "mtime": 1796144723.403507,
+    "seen": 1796146777.6789436,
+    "ast_hash": "64ff6a9adb50be59d7f592c09e15f53b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/dropleather.ogg": {
+    "mtime": 1796144723.403572,
+    "seen": 1796146777.6789446,
+    "ast_hash": "51a385ff2dabea049afda90535554828",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-carpet-000.ogg": {
+    "mtime": 1796144723.4036386,
+    "seen": 1796146777.6789453,
+    "ast_hash": "41b243dadad1a916ee08a4759c86624a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-carpet-001.ogg": {
+    "mtime": 1796144723.4041028,
+    "seen": 1796146777.678946,
+    "ast_hash": "2a89a6e80694a91336210a88a303b64b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-carpet-002.ogg": {
+    "mtime": 1796144723.4042118,
+    "seen": 1796146777.6789467,
+    "ast_hash": "2a89a6e80694a91336210a88a303b64b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-carpet-003.ogg": {
+    "mtime": 1796144723.404277,
+    "seen": 1796146777.6789477,
+    "ast_hash": "d8bdb6e2fc9e41c55448eb6920c618cf",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-carpet-004.ogg": {
+    "mtime": 1796144723.4043643,
+    "seen": 1796146777.6789489,
+    "ast_hash": "d8bdb6e2fc9e41c55448eb6920c618cf",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-concrete-000.ogg": {
+    "mtime": 1796144723.4044716,
+    "seen": 1796146777.6789494,
+    "ast_hash": "1a54419c397fd9c1bdb087bf0fff7919",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-concrete-001.ogg": {
+    "mtime": 1796144723.404594,
+    "seen": 1796146777.67895,
+    "ast_hash": "26fc6ee64072ac9e564297c61d8ee9be",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-concrete-002.ogg": {
+    "mtime": 1796144723.4047465,
+    "seen": 1796146777.6789513,
+    "ast_hash": "9ea5a861dc000861f60b26f47cdd9988",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-concrete-003.ogg": {
+    "mtime": 1796144723.404818,
+    "seen": 1796146777.678952,
+    "ast_hash": "4cd1c38becd337a09644104c9e905a2a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-concrete-004.ogg": {
+    "mtime": 1796144723.4048831,
+    "seen": 1796146777.678953,
+    "ast_hash": "bae0d3886cd2ffdc8d1510f79c5bc3f6",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-grass-000.ogg": {
+    "mtime": 1796144723.4049506,
+    "seen": 1796146777.678954,
+    "ast_hash": "c093e23e647821ea7bfc451541476d5a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-grass-001.ogg": {
+    "mtime": 1796144723.4050252,
+    "seen": 1796146777.6789548,
+    "ast_hash": "c12f296eb7db4fe1dda3b3d2b6ba0ad3",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-grass-002.ogg": {
+    "mtime": 1796144723.4050915,
+    "seen": 1796146777.6789558,
+    "ast_hash": "ebbfae271d23bbdb77d9371477e13dac",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-grass-003.ogg": {
+    "mtime": 1796144723.4051752,
+    "seen": 1796146777.6789565,
+    "ast_hash": "4a0b671b14cf708d59cadb6d28ec474d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-grass-004.ogg": {
+    "mtime": 1796144723.4052346,
+    "seen": 1796146777.6789572,
+    "ast_hash": "f007e368647e726606037bfc576226bb",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-wood-000.ogg": {
+    "mtime": 1796144723.4052968,
+    "seen": 1796146777.6789582,
+    "ast_hash": "1e91d5054c6cdb4c645663b3f5ec6714",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-wood-001.ogg": {
+    "mtime": 1796144723.4053605,
+    "seen": 1796146777.6789591,
+    "ast_hash": "1dc1d1fe14ea394762e2a257f17bc9be",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-wood-002.ogg": {
+    "mtime": 1796144723.4054234,
+    "seen": 1796146777.6789598,
+    "ast_hash": "867570424c17c12831bb732d1b1a7cc4",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-wood-003.ogg": {
+    "mtime": 1796144723.4054859,
+    "seen": 1796146777.6789606,
+    "ast_hash": "561ca94213bb5f5f266435b3cc92d9e1",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/footstep-wood-004.ogg": {
+    "mtime": 1796144723.4055505,
+    "seen": 1796146777.6789615,
+    "ast_hash": "189e8a973fd4a4057d43b3ec213b6aed",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactbell-heavy-000.ogg": {
+    "mtime": 1796144723.4056158,
+    "seen": 1796146777.6789622,
+    "ast_hash": "59698e3609b413aedcd7d96c27badd4d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactbell-heavy-001.ogg": {
+    "mtime": 1796144723.4056866,
+    "seen": 1796146777.678963,
+    "ast_hash": "c7910283d3b4d2d02915ab05c3846c5e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactbell-heavy-002.ogg": {
+    "mtime": 1796144723.405756,
+    "seen": 1796146777.6789637,
+    "ast_hash": "e723afb8a348215a7eb212ba1d70e636",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactbell-heavy-003.ogg": {
+    "mtime": 1796144723.4058223,
+    "seen": 1796146777.6789644,
+    "ast_hash": "c9762ab28fc9c6690ff4e2ac0ade34af",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactbell-heavy-004.ogg": {
+    "mtime": 1796144723.4058924,
+    "seen": 1796146777.6789653,
+    "ast_hash": "98e3ab9ab5d9d0e26cdf5f872a83e73c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-heavy-000.ogg": {
+    "mtime": 1796144723.405956,
+    "seen": 1796146777.678966,
+    "ast_hash": "6da762efede1d9e94b42b9b0c01290ef",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-heavy-001.ogg": {
+    "mtime": 1796144723.4060192,
+    "seen": 1796146777.678967,
+    "ast_hash": "baf45d026c5454a1f8a345988f5137bc",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-heavy-002.ogg": {
+    "mtime": 1796144723.4060829,
+    "seen": 1796146777.6789675,
+    "ast_hash": "cfea3ec685520431afb70b1c927af359",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-heavy-003.ogg": {
+    "mtime": 1796144723.4061458,
+    "seen": 1796146777.6789687,
+    "ast_hash": "cf0e6b7324d267dcac3caf5921fff1df",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-heavy-004.ogg": {
+    "mtime": 1796144723.4062257,
+    "seen": 1796146777.6789694,
+    "ast_hash": "7f1f8b03a6f8a293942b0f3f61887d9b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-light-000.ogg": {
+    "mtime": 1796144723.4062989,
+    "seen": 1796146777.67897,
+    "ast_hash": "bfe961851857bd0385bec6bb3a2f8cf4",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-light-001.ogg": {
+    "mtime": 1796144723.4063635,
+    "seen": 1796146777.6789708,
+    "ast_hash": "a2a4923a52fe7539f1ad6117233fed58",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-light-002.ogg": {
+    "mtime": 1796144723.4064271,
+    "seen": 1796146777.678972,
+    "ast_hash": "66961bf5a5335759c75450d932ed8ab5",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-light-003.ogg": {
+    "mtime": 1796144723.4064927,
+    "seen": 1796146777.6789727,
+    "ast_hash": "ca5c9002d1882dc0f7eae4e456498c68",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-light-004.ogg": {
+    "mtime": 1796144723.4065547,
+    "seen": 1796146777.6789737,
+    "ast_hash": "64be02ebe868abbb3a555461457f0236",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-medium-000.ogg": {
+    "mtime": 1796144723.4066172,
+    "seen": 1796146777.6789744,
+    "ast_hash": "1bedc0ad4696b6986c3fdecb82f9d7f3",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-medium-001.ogg": {
+    "mtime": 1796144723.4066806,
+    "seen": 1796146777.6789753,
+    "ast_hash": "09c8fe60ace6d390ff0098179f1c164b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-medium-002.ogg": {
+    "mtime": 1796144723.4067545,
+    "seen": 1796146777.6789763,
+    "ast_hash": "b7aa9b2eb68d882bd822898c362bb4b3",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-medium-003.ogg": {
+    "mtime": 1796144723.406819,
+    "seen": 1796146777.678977,
+    "ast_hash": "c226ccd263c1e6ab60157f91dc92db62",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactglass-medium-004.ogg": {
+    "mtime": 1796144723.4068835,
+    "seen": 1796146777.6789777,
+    "ast_hash": "3fce32a7d0561d8b35497a981ced9a7d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-heavy-000.ogg": {
+    "mtime": 1796144723.4069474,
+    "seen": 1796146777.6789784,
+    "ast_hash": "7e54f01fa9104a0bbf7b15edb96785bd",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-heavy-001.ogg": {
+    "mtime": 1796144723.4070086,
+    "seen": 1796146777.6789796,
+    "ast_hash": "365e865981118657bf9356b949f7481b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-heavy-002.ogg": {
+    "mtime": 1796144723.4070716,
+    "seen": 1796146777.6789804,
+    "ast_hash": "3d9328c2fffaa3409bca2f8820dfb045",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-heavy-003.ogg": {
+    "mtime": 1796144723.4071324,
+    "seen": 1796146777.678981,
+    "ast_hash": "7e9fb969990c336b8f3b21271d009bad",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-heavy-004.ogg": {
+    "mtime": 1796144723.4071963,
+    "seen": 1796146777.6789818,
+    "ast_hash": "2d7c3cf7f738e1e5243c819c7434c8eb",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-light-000.ogg": {
+    "mtime": 1796144723.4072604,
+    "seen": 1796146777.6789827,
+    "ast_hash": "8d59a44c9cac50e00e25a66205ec5742",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-light-001.ogg": {
+    "mtime": 1796144723.407323,
+    "seen": 1796146777.6789834,
+    "ast_hash": "19cd99c29f0ea7bbbcdefa954124a3d9",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-light-002.ogg": {
+    "mtime": 1796144723.4073894,
+    "seen": 1796146777.6789842,
+    "ast_hash": "82d0dd5724258fd3146faf030ee2984f",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-light-003.ogg": {
+    "mtime": 1796144723.407449,
+    "seen": 1796146777.678985,
+    "ast_hash": "6dd88a92281148855a670f7cd36e21d2",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-light-004.ogg": {
+    "mtime": 1796144723.4075108,
+    "seen": 1796146777.678986,
+    "ast_hash": "ffe066d3993d30d2191265184abfb511",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-medium-000.ogg": {
+    "mtime": 1796144723.4075732,
+    "seen": 1796146777.6789868,
+    "ast_hash": "81990e0b141b2bea91517dd22aec13b5",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-medium-001.ogg": {
+    "mtime": 1796144723.4076357,
+    "seen": 1796146777.6789875,
+    "ast_hash": "c603ac726af6e32f97351bb6d0f2f0f8",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-medium-002.ogg": {
+    "mtime": 1796144723.4077024,
+    "seen": 1796146777.6789882,
+    "ast_hash": "5ca6a1f3f780a62b9d5991bbb435fa19",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-medium-003.ogg": {
+    "mtime": 1796144723.4077637,
+    "seen": 1796146777.6789892,
+    "ast_hash": "3ab07627f0aca5d7ad6ecf874e2d7367",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactmetal-medium-004.ogg": {
+    "mtime": 1796144723.4078271,
+    "seen": 1796146777.6789901,
+    "ast_hash": "49d26a9c07c04b77385b0febfb74f8e6",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplank-medium-000.ogg": {
+    "mtime": 1796144723.4078898,
+    "seen": 1796146777.6789908,
+    "ast_hash": "bd9c1dad0b8dee7c0ef113b53324b40b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplank-medium-001.ogg": {
+    "mtime": 1796144723.407958,
+    "seen": 1796146777.6789918,
+    "ast_hash": "e04a19a6d192543542669c7849f398ce",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplank-medium-002.ogg": {
+    "mtime": 1796144723.408025,
+    "seen": 1796146777.6789927,
+    "ast_hash": "2ba8c58d6654b6606276b17a9e0ee430",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplank-medium-003.ogg": {
+    "mtime": 1796144723.4080853,
+    "seen": 1796146777.6789937,
+    "ast_hash": "32b0cd6ae52ab7e3ad46779ff04a4423",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplank-medium-004.ogg": {
+    "mtime": 1796144723.4081414,
+    "seen": 1796146777.6789944,
+    "ast_hash": "ca1a469d52255db553a685c2b2ae36d8",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-light-000.ogg": {
+    "mtime": 1796144723.4082165,
+    "seen": 1796146777.6789951,
+    "ast_hash": "1947e83d084b368fac8deba03a822e9b",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-light-001.ogg": {
+    "mtime": 1796144723.4082785,
+    "seen": 1796146777.678996,
+    "ast_hash": "e27b7dce6467defb35b975fdc4f6b4ba",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-light-002.ogg": {
+    "mtime": 1796144723.4083369,
+    "seen": 1796146777.6789968,
+    "ast_hash": "3e63dc7ee83f8ef7feb191d13e30d9f6",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-light-003.ogg": {
+    "mtime": 1796144723.4084074,
+    "seen": 1796146777.6789975,
+    "ast_hash": "fe84dc895083990f2498f849d95c855a",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-light-004.ogg": {
+    "mtime": 1796144723.4085133,
+    "seen": 1796146777.6789982,
+    "ast_hash": "51933ab4eb10f07e3dadc4d163109cb1",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-medium-000.ogg": {
+    "mtime": 1796144723.4085832,
+    "seen": 1796146777.678999,
+    "ast_hash": "661d51072d99eea1f4fb952d8ffa1904",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-medium-001.ogg": {
+    "mtime": 1796144723.4086556,
+    "seen": 1796146777.6790001,
+    "ast_hash": "f50de95ce9bd80c125a6829181d55de3",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-medium-002.ogg": {
+    "mtime": 1796144723.408723,
+    "seen": 1796146777.6790009,
+    "ast_hash": "2506d200e49f3e3eb0c8f1e564a1c4a5",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-medium-003.ogg": {
+    "mtime": 1796144723.4087903,
+    "seen": 1796146777.6790013,
+    "ast_hash": "982863bfb97a3b6911abbed44ae53a91",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactplate-medium-004.ogg": {
+    "mtime": 1796144723.4088552,
+    "seen": 1796146777.679002,
+    "ast_hash": "06944ce3acf235f295effb7607468d58",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-heavy-000.ogg": {
+    "mtime": 1796144723.4089203,
+    "seen": 1796146777.6790028,
+    "ast_hash": "ca11d4171148a6f1fa0441fb0db4db5c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-heavy-001.ogg": {
+    "mtime": 1796144723.408987,
+    "seen": 1796146777.6790037,
+    "ast_hash": "03f1dfb0b38a87c0406552af533c20d7",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-heavy-002.ogg": {
+    "mtime": 1796144723.409063,
+    "seen": 1796146777.6790047,
+    "ast_hash": "4edf5276c44bae5d98032235180c202c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-heavy-003.ogg": {
+    "mtime": 1796144723.4091308,
+    "seen": 1796146777.6790054,
+    "ast_hash": "8e8c01806b17f09e9d04b8439caa97db",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-heavy-004.ogg": {
+    "mtime": 1796144723.4092317,
+    "seen": 1796146777.6790059,
+    "ast_hash": "12e9ee86cbf28b63f0c6d88e3cbc6cae",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-medium-000.ogg": {
+    "mtime": 1796144723.4093041,
+    "seen": 1796146777.6790068,
+    "ast_hash": "b15360076f8b90ba46aad48e3c230972",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-medium-001.ogg": {
+    "mtime": 1796144723.4093711,
+    "seen": 1796146777.6790075,
+    "ast_hash": "46698d923f81e1b84bfeee31496a67ff",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-medium-002.ogg": {
+    "mtime": 1796144723.4094393,
+    "seen": 1796146777.6790082,
+    "ast_hash": "1f8b75d8a51261a5fdb4d795a7b9be69",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-medium-003.ogg": {
+    "mtime": 1796144723.4095008,
+    "seen": 1796146777.679009,
+    "ast_hash": "930d683b6e03b681d17ac536a2043b1d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactpunch-medium-004.ogg": {
+    "mtime": 1796144723.4095745,
+    "seen": 1796146777.6790097,
+    "ast_hash": "b61a66415f7c92d4ee1ca662191f972d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-heavy-000.ogg": {
+    "mtime": 1796144723.409635,
+    "seen": 1796146777.6790106,
+    "ast_hash": "acd27374cc64829184819560e550e8cd",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-heavy-001.ogg": {
+    "mtime": 1796144723.409701,
+    "seen": 1796146777.6790113,
+    "ast_hash": "923bb6cc607e94bbaef712af28e8ccb4",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-heavy-002.ogg": {
+    "mtime": 1796144723.4098325,
+    "seen": 1796146777.679012,
+    "ast_hash": "06709b65f67a89ef9c1caba76a3a9125",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-heavy-003.ogg": {
+    "mtime": 1796144723.4098918,
+    "seen": 1796146777.6790128,
+    "ast_hash": "dd7ef79d3375cada5208494ff1898531",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-heavy-004.ogg": {
+    "mtime": 1796144723.4099498,
+    "seen": 1796146777.6790137,
+    "ast_hash": "2f466905632aa5bf7b6c650de2f0be1d",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-medium-000.ogg": {
+    "mtime": 1796144723.4100063,
+    "seen": 1796146777.6790144,
+    "ast_hash": "2b2e19808f152829f08db07595a19fa2",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-medium-001.ogg": {
+    "mtime": 1796144723.4100702,
+    "seen": 1796146777.6790152,
+    "ast_hash": "daf869c83db8d9799689a01836439d2c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-medium-002.ogg": {
+    "mtime": 1796144723.4101717,
+    "seen": 1796146777.6790156,
+    "ast_hash": "e5e0935d430fe5a46e269899debedf4c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-medium-003.ogg": {
+    "mtime": 1796144723.4102294,
+    "seen": 1796146777.6790164,
+    "ast_hash": "544f03b7af6b7471160dfcbfd4eb3772",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactsoft-medium-004.ogg": {
+    "mtime": 1796144723.4103026,
+    "seen": 1796146777.6790173,
+    "ast_hash": "5119c34ade28df3f040667f3597e7396",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impacttin-medium-000.ogg": {
+    "mtime": 1796144723.4103749,
+    "seen": 1796146777.679018,
+    "ast_hash": "1782448fd597736262818a22fb04cd60",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impacttin-medium-001.ogg": {
+    "mtime": 1796144723.4104395,
+    "seen": 1796146777.6790187,
+    "ast_hash": "a9eeae6c550e250b82642bcc84a5f720",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impacttin-medium-002.ogg": {
+    "mtime": 1796144723.4105034,
+    "seen": 1796146777.6790192,
+    "ast_hash": "2afb6dbae31307997e671266036fc34c",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impacttin-medium-003.ogg": {
+    "mtime": 1796144723.410617,
+    "seen": 1796146777.67902,
+    "ast_hash": "6356fa4a93ce6f55cf0fbd434dbb42f5",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impacttin-medium-004.ogg": {
+    "mtime": 1796144723.4106832,
+    "seen": 1796146777.679021,
+    "ast_hash": "8a7cd69f75def50dc62befca3ae90e3e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-heavy-000.ogg": {
+    "mtime": 1796144723.4107642,
+    "seen": 1796146777.6790216,
+    "ast_hash": "87e4ce8a211b6e9529649cf9f2f0a083",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-heavy-001.ogg": {
+    "mtime": 1796144723.4108343,
+    "seen": 1796146777.6790226,
+    "ast_hash": "3f61b920daa19f2177406c8f421a146e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-heavy-002.ogg": {
+    "mtime": 1796144723.4108999,
+    "seen": 1796146777.6790233,
+    "ast_hash": "573ce1def562dd08d3d5117a4fcd2fbe",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-heavy-003.ogg": {
+    "mtime": 1796144723.4109612,
+    "seen": 1796146777.6790242,
+    "ast_hash": "7986353312c535db31469efd37515eb7",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-heavy-004.ogg": {
+    "mtime": 1796144723.4110243,
+    "seen": 1796146777.679025,
+    "ast_hash": "2c7a266c2a0a3121aa72e48113d8cfe3",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-medium-000.ogg": {
+    "mtime": 1796144723.4110878,
+    "seen": 1796146777.6790257,
+    "ast_hash": "417c08d96c23395ee4234d9f017b61a7",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-medium-001.ogg": {
+    "mtime": 1796144723.4111662,
+    "seen": 1796146777.6790264,
+    "ast_hash": "75d850dc5ce4ec8a63944d0dfc5c8d34",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-medium-002.ogg": {
+    "mtime": 1796144723.4112318,
+    "seen": 1796146777.6790273,
+    "ast_hash": "a406a977678371490e2e9e0abc1ba898",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-medium-003.ogg": {
+    "mtime": 1796144723.4577863,
+    "seen": 1796146777.679028,
+    "ast_hash": "9a8803307d01cff06f91abb911c7d380",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/impactwood-medium-004.ogg": {
+    "mtime": 1796144723.4632235,
+    "seen": 1796146777.6790287,
+    "ast_hash": "51bdd5e9f1e0edbdbf8f3b40f7e0bc6e",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/metalclick.ogg": {
+    "mtime": 1796144723.4633143,
+    "seen": 1796146777.6790295,
+    "ast_hash": "6dc5c586338228ac74f666078e261eed",
+    "semantic_hash": ""
+  },
+  "engine/vendor/stickman/sfx/metallatch.ogg": {
+    "mtime": 1796144723.463392,
+    "seen": 1796146777.6790302,
+    "ast_hash": "26762dc84bbcdda32d2a681bc49e3000",
+    "semantic_hash": ""
+  },
+  "films/water/test/test30-delivery.mp4": {
+    "mtime": 1796148170.8859098,
+    "seen": 1796163502.9168465,
+    "ast_hash": "7659b8977bb877e48f8cceb5d8234559",
+    "semantic_hash": ""
+  },
+  "films/water/test/test30-master.mp4": {
+    "mtime": 1796148160.0779092,
+    "seen": 1796163502.916848,
+    "ast_hash": "c2f6395d22061d2450088533860154e0",
+    "semantic_hash": ""
+  },
+  "engine/shared/style_ink.js": {
+    "mtime": 1796147663.9142532,
+    "seen": 1796147717.29017,
+    "ast_hash": "20bdf1ee014e27224adbe9ecde07d7eb",
+    "semantic_hash": ""
+  },
+  "engine/STYLE_INK.md": {
+    "mtime": 1796147689.4938924,
+    "seen": 1796147717.290233,
+    "ast_hash": "d879f986df18560aceb1823ffa6994af",
+    "semantic_hash": ""
+  },
+  "engine/shared/director.py": {
+    "mtime": 1796167250.5681245,
+    "seen": 1796167367.5396771,
+    "ast_hash": "c12c8ad595133838df1b15d57a3f259b",
+    "semantic_hash": ""
+  },
+  "engine/shared/report_ext.js": {
+    "mtime": 1796162161.1998372,
+    "seen": 1796163502.916234,
+    "ast_hash": "e571f1765926be265d74a069a2e2739a",
+    "semantic_hash": ""
+  },
+  "films/water/qa/director.json": {
+    "mtime": 1796167366.2031074,
+    "seen": 1796167367.5397482,
+    "ast_hash": "620b26b1bdb022d1284f0fdf789a539b",
+    "semantic_hash": ""
+  },
+  "engine/CHARACTER_DIRECTION.md": {
+    "mtime": 1796163468.9279149,
+    "seen": 1796163502.9163053,
+    "ast_hash": "4e4afa8261e38e804635cdfeb8675c84",
+    "semantic_hash": ""
+  },
+  "films/water/qa/director.md": {
+    "mtime": 1796167366.2027783,
+    "seen": 1796167367.5397792,
+    "ast_hash": "2784d31bf5ccda3a2aabe556b9417da2",
+    "semantic_hash": ""
+  },
+  "films/water/qa/director/example1.jpg": {
+    "mtime": 1796163438.4879131,
+    "seen": 1796163502.9163382,
+    "ast_hash": "0eb53e9308de3997b1cc1476730f1963",
+    "semantic_hash": ""
+  },
+  "films/water/qa/director/example2.jpg": {
+    "mtime": 1796163438.6159272,
+    "seen": 1796163502.9163392,
+    "ast_hash": "c366bb7ff6e24f2cc5780318b13183b9",
+    "semantic_hash": ""
+  },
+  "films/water/qa/director/example3.jpg": {
+    "mtime": 1796163438.739913,
+    "seen": 1796163502.91634,
+    "ast_hash": "3c90612fd7d54850179c1b58986c3ea8",
+    "semantic_hash": ""
+  },
+  "films/water/qa/ink_review_sheet.jpg": {
+    "mtime": 1796148259.0482807,
+    "seen": 1796163502.9163415,
+    "ast_hash": "4d7e1b2204eebab3d0f1215ae5255970",
+    "semantic_hash": ""
+  },
+  "films/water/make_test10.sh": {
+    "mtime": 1796167039.9396617,
+    "seen": 1796167079.2578425,
+    "ast_hash": "db9b4cdb358efd00fb731f60fb080899",
+    "semantic_hash": ""
+  },
+  "films/water/qa/test10_motion.jpg": {
+    "mtime": 1796167065.9354832,
+    "seen": 1796167079.2579548,
+    "ast_hash": "8245b527566d4d4cb41adf04f476b674",
+    "semantic_hash": ""
+  },
+  "films/water/test/test10-delivery.mp4": {
+    "mtime": 1796167065.2154841,
+    "seen": 1796167079.2581706,
+    "ast_hash": "98194220ecf9d8ac7774fcb2037742ac",
+    "semantic_hash": ""
+  },
+  "films/water/test/test10-master.mp4": {
+    "mtime": 1796167060.227484,
+    "seen": 1796167079.2581718,
+    "ast_hash": "0da86355061cfb260740be995b4e36ce",
     "semantic_hash": ""
   }
 }
